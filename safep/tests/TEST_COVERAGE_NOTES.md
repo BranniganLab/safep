@@ -41,3 +41,9 @@ Result: 3 passed, 2 failed in the `safep` conda environment.
 ## EXP convergence
 
 The user confirmed that the convergence plot should use the accumulated free energy difference and that forward and backward estimates must point in the same direction before averaging. Alchemlyb documents `fep-lambda` as the sampled state and columns as evaluated state energies: https://alchemlyb.readthedocs.io/en/latest/parsing/alchemlyb.parsing.namd.html. The analytical `test_exp_convergence_recovers_total_free_energy` exercises two and three states with constant offsets; it fails for both, returning zero instead of 2 or 3, respectively. For these inputs `get_exponential` returns opposite signs for forward and backward transitions, while `do_convergence` averages them directly. Also, `get_exponential` returns adjacent-window values (as corroborated by `do_estimation` accumulating them); its final element alone is not cumulative for the three-state case. The test checks the documented total rather than assuming a particular implementation. It overlaps the existing direct exponential estimator tests but does not supersede them.
+
+## RFEP and statistics
+
+All 5 tests in `test_rfep_priority.py` pass, checking coupling and decoupling gradient conversions, a quadratic endpoint, and trajectory path selection. The existing RFEP tests exercise one end-to-end case; these focused tests overlap it without superseding it.
+
+Both tests in `test_statistics_priority.py` pass, covering grouped means and standard deviations and rejection of an unknown bootstrap estimator. Before testing `get_empirical_CI`, the meaning of its `CI` parameter needs clarification: its current 0.95 setting selects approximately the 5th and 95th percentiles, and its docstring does not specify whether the interval should instead be central 95%.
