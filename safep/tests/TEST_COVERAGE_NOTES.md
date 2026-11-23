@@ -47,3 +47,7 @@ The user confirmed that the convergence plot should use the accumulated free ene
 All 5 tests in `test_rfep_priority.py` pass, checking coupling and decoupling gradient conversions, a quadratic endpoint, and trajectory path selection. The existing RFEP tests exercise one end-to-end case; these focused tests overlap it without superseding it.
 
 Three tests in `test_statistics_priority.py` pass, covering grouped means and standard deviations, rejection of an unknown bootstrap estimator, and EXP bootstrap estimates with known energy differences. `test_empirical_ci_contains_central_95_percent` fails: the lower bound for samples 0 through 200 is 10 rather than 5. The user confirmed that a 95% interval should use the 2.5th and 97.5th percentiles; the implementation currently selects approximately the 5th and 95th percentiles.
+
+## Diagnostics
+
+`test_diagnostics_priority.py` covers the moving-window slope and both PDF fitting modes. The linear slope and maximum-likelihood fit cases pass; `test_pdf_least_squares_returns_finite_fit` fails with `NameError: name 'cumFn' is not defined` in the default least-squares branch. These tests do not supersede the existing RFEP figure test, which exercises a different plotting path.
