@@ -51,3 +51,11 @@ Three tests in `test_statistics_priority.py` pass, covering grouped means and st
 ## Diagnostics
 
 `test_diagnostics_priority.py` covers the moving-window slope and both PDF fitting modes. The linear slope and maximum-likelihood fit cases pass; `test_pdf_least_squares_returns_finite_fit` fails with `NameError: name 'cumFn' is not defined` in the default least-squares branch. These tests do not supersede the existing RFEP figure test, which exercises a different plotting path.
+
+## Replica processing
+
+All 4 cases in `test_replicas_priority.py` pass. They cover cached, raw and missing replicas, plus reading with equilibrium detection enabled or disabled. They overlap the AFEP replica workflow fixture in `test_afep_parse.py` but do not supersede its end-to-end coverage.
+
+## Pending clarification
+
+The docstring for `do_per_lambda_convergence` describes forward/backward estimates and errors, while its implementation returns per-window differences between the latter and former trajectory halves with combined uncertainties. The intended result needs clarification before adding a behavior test.
