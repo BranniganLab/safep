@@ -25,3 +25,7 @@ Result: 3 passed, 2 failed in the `safep` conda environment.
 `test_ti_priority.py` checks analytical wall energies and derivatives for coupling and decoupling, and the exact integral of a linear gradient over a uniform schedule. It overlaps the existing RFEP end-to-end test but does not supersede it; the existing moving-wall tests exercise a different TI implementation.
 
 `test_process_ti_nonuniform_window_uncertainty` fails: for lambda [0, 0.2, 1], the final uncertainty is 0.565685 instead of 1.649242 because the implementation uses the first interval width for both intervals. The user confirmed that each contribution should use its corresponding interval width. The expected behavior for an unsampled final lambda and its zero-gradient endpoint assumption remains unresolved.
+
+## Sample preprocessing
+
+`test_processing_priority.py` checks preprocessing option selection, natural file ordering, decorrelation of each window, and percentile subsampling. All 6 cases pass in the `safep` environment. These focused checks overlap preprocessing indirectly exercised by `test_afep_parse.py` but do not supersede its replica workflow coverage.
