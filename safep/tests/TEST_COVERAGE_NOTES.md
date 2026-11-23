@@ -1,0 +1,27 @@
+# Test coverage notes
+
+## First round: estimator tests
+
+Run: `conda run -n safep python -m pytest -q -p no:cacheprovider --tb=short safep/tests/test_estimators_priority.py`
+
+Result: 3 passed, 2 failed in the `safep` conda environment.
+
+### Failures and uncertainty
+
+- `test_do_estimation_constant_state_offsets[BAR]` and `[both]`: PyMBAR raises `BoundsError: WARNING: Cannot determine bound on free energy` while fitting constant, perfectly overlapping energy differences; its false-position calculation also emits an invalid division warning. The analytical differences are known, but whether this degenerate input is intended to be supported by `do_estimation` is unresolved; the failure originates in the dependency and is not by itself evidence of a defect in SAFEP's calculation.
+- The passing `test_do_estimation_bar_output_and_sorting` uses a stand-in BAR result to check sorting, output layout, differences, and uncertainty propagation independently of that solver failure; it does not validate the numerical BAR fit.
+
+### Overlap with existing tests
+
+- `test_do_estimation_constant_state_offsets[EXP]` overlaps the constant-energy cases in `test_exponential.py`, but checks `do_estimation`'s assembled per-window and cumulative outputs, signs, and indexes; it does not supersede those direct `get_exponential` tests.
+- `test_afep_parse.py` exercises `do_estimation` indirectly through `FepRun` and its summary and cache tests. The new focused tests overlap that path but use known results and check individual output fields; they do not supersede the end-to-end tests.
+
+### Existing test issue
+
+- `test_rfep_parse.py::test_RFEP_figure` does not assert the return value of `matplotlib.testing.compare.compare_images`, so an image mismatch can pass silently. The existing test was not changed.
+
+## Second round: restraint TI
+
+`test_ti_priority.py` checks analytical wall energies and derivatives for coupling and decoupling, and the exact integral of a linear gradient over a uniform schedule. It overlaps the existing RFEP end-to-end test but does not supersede it; the existing moving-wall tests exercise a different TI implementation.
+
+`test_process_ti_nonuniform_window_uncertainty` fails: for lambda [0, 0.2, 1], the final uncertainty is 0.565685 instead of 1.649242 because the implementation uses the first interval width for both intervals. The user confirmed that each contribution should use its corresponding interval width. The expected behavior for an unsampled final lambda and its zero-gradient endpoint assumption remains unresolved.
