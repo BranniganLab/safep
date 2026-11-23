@@ -94,3 +94,26 @@ def test_subsample_selects_each_window_by_time(energies):
         (2, 1.0),
         (3, 1.0),
     ]
+
+
+def test_equilibrium_detection_aligns_energy_series_with_sorted_samples(
+    monkeypatch, energies
+):
+    """Given: Window samples in reverse time order and a duplicate sample.
+    When: Equilibrium detection receives each window.
+    Then: Its energy series has the same ordered index as the samples.
+    """
+    shuffled = pd.concat([energies.iloc[::-1], energies.iloc[[0]]])
+    calls = []
+
+    def check_alignment(group, series):
+        calls.append((group.index.tolist(), series.index.tolist()))
+        return group
+
+    monkeypatch.setattr(
+        processing.subsampling, "equilibrium_detection", check_alignment
+    )
+    processing.detect_equilibrium_u_nk(shuffled)
+    assert len(calls) == 2
+    for group_index, series_index in calls:
+        assert group_index == series_index

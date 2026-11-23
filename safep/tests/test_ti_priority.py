@@ -3,6 +3,7 @@
 import numpy as np
 import pandas as pd
 import pytest
+import warnings
 
 from safep.TI import harmonicWall_U, harmonicWall_dUdL, make_harmonicWall, process_TI
 
@@ -68,3 +69,18 @@ def test_process_ti_nonuniform_window_uncertainty():
     per_window, cumulative = process_TI(data, wall, [0, 0.2, 1])
     np.testing.assert_allclose(per_window.error, [2, 2, 2])
     np.testing.assert_allclose(cumulative.error, [0, 0.4, np.sqrt(0.4**2 + 1.6**2)])
+
+
+def test_process_ti_missing_endpoint_warns(capsys):
+    """Given: Samples stop before lambda one.
+    When: Thermodynamic integration processes the samples.
+    Then: A zero-gradient endpoint is added and a warning is issued.
+    """
+    wall = make_harmonicWall(FC=0, targetFC=4, upperWalls=1, decoupling=False)
+    data = pd.DataFrame({"L": [0, 0, 0.5, 0.5], "DBC": [2, 2, 2, 2]})
+    with warnings.catch_warnings(record=True) as emitted:
+        warnings.simplefilter("always")
+        per_window, _ = process_TI(data, wall, [0, 0.5, 1])
+    assert per_window.loc[1, "dGdL"] == 0
+    captured = capsys.readouterr()
+    assert emitted or "warning" in (captured.out + captured.err).lower()

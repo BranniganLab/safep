@@ -24,8 +24,20 @@ Result: 3 passed, 2 failed in the `safep` conda environment.
 
 `test_ti_priority.py` checks analytical wall energies and derivatives for coupling and decoupling, and the exact integral of a linear gradient over a uniform schedule. It overlaps the existing RFEP end-to-end test but does not supersede it; the existing moving-wall tests exercise a different TI implementation.
 
-`test_process_ti_nonuniform_window_uncertainty` fails: for lambda [0, 0.2, 1], the final uncertainty is 0.565685 instead of 1.649242 because the implementation uses the first interval width for both intervals. The user confirmed that each contribution should use its corresponding interval width. The expected behavior for an unsampled final lambda and its zero-gradient endpoint assumption remains unresolved.
+`test_process_ti_nonuniform_window_uncertainty` fails: for lambda [0, 0.2, 1], the final uncertainty is 0.565685 instead of 1.649242 because the implementation uses the first interval width for both intervals. The user confirmed that each contribution should use its corresponding interval width.
+
+`test_process_ti_missing_endpoint_warns` confirms the zero-gradient endpoint is added, but fails because no warning is emitted; the user confirmed a warning is expected.
 
 ## Sample preprocessing
 
 `test_processing_priority.py` checks preprocessing option selection, natural file ordering, decorrelation of each window, and percentile subsampling. All 6 cases pass in the `safep` environment. These focused checks overlap preprocessing indirectly exercised by `test_afep_parse.py` but do not supersede its replica workflow coverage.
+
+`test_equilibrium_detection_aligns_energy_series_with_sorted_samples` fails for reverse-ordered inputs: the energy series is passed in reverse time order while the data frame is sorted in ascending time order. A stand-in checks argument alignment without relying on Alchemlyb's behavior.
+
+## File input and cache
+
+`test_read_fepout_assigns_forward_and_backward_lambdas` fails with a `TypeError`: a parsed lambda is a string when passed to `numpy.isnan`. The three `read_UNK` and `save_UNK` tests pass, covering numeric round-trip, overwrite safety and missing files; the existing FepRun cache test exercises a separate serialization path and is not superseded.
+
+## Pending clarification
+
+The intended aggregation and sign conventions for `do_convergence` with EXP require clarification: the current implementation averages the final window's forward and backward estimates directly rather than summing windows and reversing the backward sign.
