@@ -38,6 +38,6 @@ Result: 3 passed, 2 failed in the `safep` conda environment.
 
 `test_read_fepout_assigns_forward_and_backward_lambdas` fails with a `TypeError`: a parsed lambda is a string when passed to `numpy.isnan`. The three `read_UNK` and `save_UNK` tests pass, covering numeric round-trip, overwrite safety and missing files; the existing FepRun cache test exercises a separate serialization path and is not superseded.
 
-## Pending clarification
+## EXP convergence
 
-The intended aggregation and sign conventions for `do_convergence` with EXP require clarification: the current implementation averages the final window's forward and backward estimates directly rather than summing windows and reversing the backward sign.
+The user clarified that convergence reports the final cumulative estimate and that forward and backward estimates must point in the same direction before averaging. Alchemlyb documents `fep-lambda` as the sampled state and columns as evaluated state energies: https://alchemlyb.readthedocs.io/en/latest/parsing/alchemlyb.parsing.namd.html. The analytical `test_exp_convergence_recovers_total_free_energy` exercises two and three states with constant offsets; it fails for both, returning zero instead of 2 or 3, respectively. For these inputs `get_exponential` returns opposite signs for forward and backward transitions, while `do_convergence` averages them directly. Also, `get_exponential` returns adjacent-window values (as corroborated by `do_estimation` accumulating them); its final element alone is not cumulative for the three-state case. The test checks the documented total rather than assuming a particular implementation. It overlaps the existing direct exponential estimator tests but does not supersede them.

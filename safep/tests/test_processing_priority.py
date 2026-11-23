@@ -117,3 +117,26 @@ def test_equilibrium_detection_aligns_energy_series_with_sorted_samples(
     assert len(calls) == 2
     for group_index, series_index in calls:
         assert group_index == series_index
+
+
+@pytest.mark.parametrize("offsets", [[0.0, 2.0], [0.0, 1.0, 3.0]])
+def test_exp_convergence_recovers_total_free_energy(offsets):
+    """Given: Well-converged states separated by known constant energy offsets.
+    When: EXP convergence is calculated from either end of the trajectory.
+    Then: Both estimates equal the total free energy and have zero discrepancy.
+    """
+    states = np.linspace(0, 1, len(offsets))
+    index = pd.MultiIndex.from_product([range(4), states], names=["time", "fep-lambda"])
+    state_offsets = dict(zip(states, offsets))
+    frame = pd.DataFrame(
+        [[offset - state_offsets[state] for offset in offsets] for _, state in index],
+        index=index,
+        columns=states,
+    )
+    forward, forward_error, backward, backward_error = processing.do_convergence(
+        frame, num_points=2, estimator="EXP"
+    )
+    np.testing.assert_allclose(forward, offsets[-1] - offsets[0])
+    np.testing.assert_allclose(backward, offsets[-1] - offsets[0])
+    np.testing.assert_allclose(forward_error, 0, atol=1e-12)
+    np.testing.assert_allclose(backward_error, 0, atol=1e-12)
