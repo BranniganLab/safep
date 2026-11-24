@@ -140,3 +140,35 @@ def test_exp_convergence_recovers_total_free_energy(offsets):
     np.testing.assert_allclose(backward, offsets[-1] - offsets[0])
     np.testing.assert_allclose(forward_error, 0, atol=1e-12)
     np.testing.assert_allclose(backward_error, 0, atol=1e-12)
+
+
+def test_per_lambda_convergence_compares_trajectory_halves(monkeypatch, energies):
+    """Given: Known per-window estimates for the first and last trajectory halves.
+    When: Per-lambda convergence is calculated.
+    Then: It reports last-minus-first differences and combined uncertainties.
+    """
+    estimates = iter(
+        [
+            pd.DataFrame(
+                {("BAR", "df"): [1.0, 2.0], ("BAR", "ddf"): [3.0, 5.0]},
+                index=[0.25, 0.75],
+            ),
+            pd.DataFrame(
+                {("BAR", "df"): [4.0, 1.0], ("BAR", "ddf"): [4.0, 12.0]},
+                index=[0.25, 0.75],
+            ),
+        ]
+    )
+    calls = []
+
+    def estimate(frame, method):
+        calls.append((frame.index.get_level_values("time").unique().tolist(), method))
+        return next(estimates), None
+
+    monkeypatch.setattr(processing, "do_estimation", estimate)
+    result = processing.do_per_lambda_convergence(energies)
+    assert [method for _, method in calls] == ["BAR", "BAR"]
+    assert min(calls[0][0]) < min(calls[1][0])
+    assert max(calls[0][0]) < max(calls[1][0])
+    np.testing.assert_allclose(result[("BAR", "df")], [3, -1])
+    np.testing.assert_allclose(result[("BAR", "ddf")], [5, 13])
