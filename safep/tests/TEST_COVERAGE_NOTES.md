@@ -81,3 +81,5 @@ Both cases in `test_reporting_priority.py` pass, checking conversion of replica 
 ## Restraint configuration
 
 All 3 cases in `test_restraint_config_priority.py` pass, covering default coupling/decoupling selection, conversion of Colvars values and schedules, and rejection of a wall acting on multiple coordinates. These complement existing RFEP end-to-end tests and do not supersede them.
+
+`test_bootstrap_bar_samples_each_window_at_requested_size` passes using a stand-in estimator to verify per-window resampling counts and output. `test_fep_run_uses_supplied_results_without_reestimating` passes and complements the existing FepRun serialization round trip by checking construction from complete precomputed results.

@@ -104,3 +104,37 @@ def test_read_and_decorrelate_saves_only_equilibrated_samples(
         assert calls == []
     assert (tmp_path / "replica_FEP_number_of_samples.pdf").is_file()
     fepruns.plt.close("all")
+
+
+def test_fep_run_uses_supplied_results_without_reestimating(monkeypatch):
+    """Given: Energy samples and complete precomputed replica results.
+    When: A FepRun is constructed.
+    Then: It retains the results without rerunning estimators.
+    """
+
+    def unexpected(*args, **kwargs):
+        pytest.fail("precomputed results should not trigger estimation")
+
+    monkeypatch.setattr(fepruns.safep, "do_estimation", unexpected)
+    monkeypatch.setattr(fepruns.safep, "do_convergence", unexpected)
+    monkeypatch.setattr(fepruns.safep, "do_per_lambda_convergence", unexpected)
+    energies = pd.DataFrame({"0.0": [0.0], "1.0": [1.0]})
+    per_window = pd.DataFrame({"df": [2.0]})
+    cumulative = pd.DataFrame({"f": [0.0, 2.0]})
+    convergence = pd.DataFrame({"df": [0.1]})
+    run = fepruns.FepRun(
+        energies,
+        per_window,
+        cumulative,
+        [1, 2],
+        [0.1, 0.2],
+        [2, 1],
+        [0.2, 0.1],
+        convergence,
+        "red",
+    )
+    assert run.u_nk.columns.tolist() == [0.0, 1.0]
+    pd.testing.assert_frame_equal(run.per_window, per_window)
+    pd.testing.assert_frame_equal(run.cumulative, cumulative)
+    assert run.forward.tolist() == [1, 2]
+    assert run.backward.tolist() == [2, 1]

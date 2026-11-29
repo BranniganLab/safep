@@ -4,6 +4,8 @@ import numpy as np
 import pandas as pd
 import pytest
 
+from safep import processing
+
 from safep.processing import bootstrap_estimate, get_empirical_CI, get_limits
 
 
@@ -61,3 +63,33 @@ def test_bootstrap_exp_with_constant_state_offsets():
     for result in (mean, forward, backward):
         assert result.groupby("variable").size().to_dict() == {50: 3, 100: 3}
         np.testing.assert_allclose(result.value, 2.0)
+
+
+def test_bootstrap_bar_samples_each_window_at_requested_size(monkeypatch):
+    """Given: Two windows with ten samples each and known BAR estimates.
+    When: BAR bootstraps are requested at two sample sizes.
+    Then: Each iteration draws the specified number from every window.
+    """
+    index = pd.MultiIndex.from_product(
+        [range(10), [0.0, 1.0]], names=["time", "fep-lambda"]
+    )
+    energies = pd.DataFrame({0.0: np.zeros(20), 1.0: np.ones(20)}, index=index)
+    sample_sizes = []
+
+    class KnownBAR:
+        def fit(self, frame):
+            sample_sizes.append(frame.groupby("fep-lambda").size().tolist())
+            return self
+
+    monkeypatch.setattr(processing, "BAR", KnownBAR)
+    monkeypatch.setattr(
+        processing,
+        "get_BAR",
+        lambda bar: (None, None, pd.Series([0, 2]), None, None, None),
+    )
+    result = bootstrap_estimate(
+        energies, estimator="BAR", iterations=2, schedule=[20, 50]
+    )
+    assert sample_sizes == [[2, 2], [2, 2], [5, 5], [5, 5]]
+    assert result.groupby("variable").size().to_dict() == {20: 2, 50: 2}
+    np.testing.assert_allclose(result.value, 2)
