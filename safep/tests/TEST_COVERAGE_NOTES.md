@@ -103,3 +103,9 @@ The focused RFEP selection tests pass for fixed and changing biases. `test_colva
 `test_equilibrium_detection_selects_neighboring_state_energies` passes using a stand-in equilibrium detector to check the two endpoint windows. It complements the existing AFEP integration fixture and does not supersede it.
 
 The combined run of the added tests with the workspace explicitly selected via `PYTHONPATH` had 60 passes and 16 failures before the endpoint-window case was added. A separate full-suite attempt from a temporary working directory accidentally imported a different installed checkout and its results are invalid; its generated untracked artifacts were removed.
+
+## Stage filtering and confidence interval sample counts
+
+The user confirmed that RFEP processing should discard the first sample of each stage. `test_ti_data_discards_first_sample_in_each_stage` fails: the implementation discards two initial rows and retains a later stage's first sample.
+
+The user confirmed that each confidence interval tail must have at least one sample, requiring at least 4 samples for 50% and 40 for 95%. `test_empirical_ci_rejects_insufficient_tail_samples` fails for both 3 samples at 50% and 39 at 95% because no error is raised. `test_empirical_ci_accepts_minimum_tail_samples` passes for 40 samples at 95% but fails for 4 at 50% because its lower bound exceeds the mean. The precise interpolation convention remains an open question.
