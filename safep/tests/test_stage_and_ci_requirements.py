@@ -48,3 +48,14 @@ def test_empirical_ci_accepts_minimum_tail_samples(confidence, count):
     samples = pd.DataFrame({"variable": [100] * count, "value": range(count)})
     upper, lower, means = get_empirical_CI(samples, CI=confidence)
     assert 0 <= lower[0] <= means[0] <= upper[0] <= count - 1
+
+
+def test_empirical_ci_uses_nearest_observation_between_percentiles():
+    """Given: Six ordered observations and a central 50 percent interval.
+    When: Percentile endpoints fall between observations.
+    Then: The nearest observations provide the interval bounds.
+    """
+    samples = pd.DataFrame({"variable": [100] * 6, "value": range(6)})
+    upper, lower, _ = get_empirical_CI(samples, CI=0.5)
+    assert lower == [1]
+    assert upper == [4]
