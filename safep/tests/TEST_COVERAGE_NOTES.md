@@ -67,3 +67,7 @@ The current percentile selection includes a midpoint sample in both halves: with
 `test_numerical_helpers_priority.py` covers reduced-potential scaling and equilibration filtering, normal distribution wrappers, and coefficient of determination. The conversion and normal cases pass; `test_r_squared_uses_variation_in_observations` fails because `get_Rsq` normalizes residuals using variation in `X`, yielding -11.5 rather than the expected 0.875 for the test data. These focused tests do not supersede existing tests.
 
 `test_read_files_combines_windows_and_computes_vdw_difference` passes using stand-in parsed records to check combining files and forwarding the stride; it does not exercise or supersede the failing raw `read_FEPOUT` case.
+
+## Moving-wall boundaries
+
+All 8 cases in `test_moving_wall_priority.py` pass. They cover required configuration fields, unsupported nonlinear schedules, force at and around the wall, and integration over nonuniform wall positions. These complement, but do not supersede, `test_TI.py`, which already tests moving-wall numerical and end-to-end examples.
