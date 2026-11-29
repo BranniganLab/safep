@@ -234,3 +234,25 @@ def test_bar_convergence_tracks_forward_and_backward_time(monkeypatch, energies)
     np.testing.assert_allclose(backward, [2.0, 1.5])
     np.testing.assert_allclose(forward_error, [0.2, 0.2])
     np.testing.assert_allclose(backward_error, [0.2, 0.2])
+
+
+def test_equilibrium_detection_selects_neighboring_state_energies(monkeypatch):
+    """Given: Endpoint windows with energy values for both neighboring states.
+    When: Equilibrium detection is applied to each window.
+    Then: Each window uses the other state's energies as its time series.
+    """
+    index = pd.MultiIndex.from_tuples(
+        [(0, 0.0), (1, 0.0), (0, 1.0), (1, 1.0)],
+        names=["time", "fep-lambda"],
+    )
+    energies = pd.DataFrame({0.0: [0, 0, -3, -4], 1.0: [1, 2, 0, 0]}, index=index)
+    observed = []
+
+    def detect(group, series):
+        observed.append(series.tolist())
+        return group
+
+    monkeypatch.setattr(processing.subsampling, "equilibrium_detection", detect)
+    result = processing.detect_equilibrium_u_nk(energies)
+    assert observed == [[1, 2], [-3, -4]]
+    pd.testing.assert_frame_equal(result, energies)

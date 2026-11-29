@@ -99,3 +99,7 @@ The focused RFEP selection tests pass for fixed and changing biases. `test_colva
 - Moving-wall stages include their lower bound and exclude their upper bound. `test_moving_wall_stage_boundaries_exclude_upper_bound` passes.
 
 `test_bar_convergence_tracks_forward_and_backward_time` passes using a stand-in BAR fit to check time selection, reported uncertainties, and agreement when all samples are included; it complements the indirect convergence exercise in the AFEP fixture without superseding it.
+
+`test_equilibrium_detection_selects_neighboring_state_energies` passes using a stand-in equilibrium detector to check the two endpoint windows. It complements the existing AFEP integration fixture and does not supersede it.
+
+The combined run of the added tests with the workspace explicitly selected via `PYTHONPATH` had 60 passes and 16 failures before the endpoint-window case was added. A separate full-suite attempt from a temporary working directory accidentally imported a different installed checkout and its results are invalid; its generated untracked artifacts were removed.
