@@ -85,3 +85,15 @@ All 3 cases in `test_restraint_config_priority.py` pass, covering default coupli
 `test_bootstrap_bar_samples_each_window_at_requested_size` passes using a stand-in estimator to verify per-window resampling counts and output. `test_fep_run_uses_supplied_results_without_reestimating` passes and complements the existing FepRun serialization round trip by checking construction from complete precomputed results.
 
 The focused RFEP selection tests pass for fixed and changing biases. `test_colvar_columns_are_read_from_header` fails: a normal header ending immediately after its last label loses that label, because `get_colvar_column_names` removes the last split element. These tests complement the existing RFEP end-to-end test, which uses a different header format, and do not supersede it.
+
+## Decisions from review
+
+- Functions not called internally are outside the current testing scope. `u_nk_from_DF` and `batch_process` were identified by the user as unused; their previously added tests remain in place. The documentation for `u_nk_from_DF` may be inaccurate, and `batch_process` is broken where it unpacks a DataFrame as two values.
+- RFEP trajectory processing should remove the first sample; whether this applies once or per stage remains in `TEST_QUESTIONS.md`.
+- `do_convergence` does not use its documented `tau` parameter; this is a known weakness.
+- Insufficient samples for a meaningful empirical confidence interval should raise an error; the threshold and interpolation remain open questions.
+- A harmonic wall at zero is valid in general. `test_harmonic_wall_at_zero_is_active` fails because the current truth-value check treats zero as absent.
+- `get_precomputed_gradients` must not change input data. `test_precomputed_gradients_do_not_change_input` fails because the endpoint is replaced in the input list.
+- An unknown `do_estimation` method should return empty DataFrames. `test_unknown_estimator_returns_empty_dataframes` fails with a pandas `TypeError` constructing an empty MultiIndex.
+- Multiple changing biases are unsupported. The earlier `test_changing_bias_selects_first_changing_restraint` covers an unsupported case and should not be taken as a requirement; it remains unchanged under the instruction to preserve existing tests.
+- Moving-wall stages include their lower bound and exclude their upper bound. `test_moving_wall_stage_boundaries_exclude_upper_bound` passes.
