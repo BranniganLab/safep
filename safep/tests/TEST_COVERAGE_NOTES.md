@@ -97,3 +97,5 @@ The focused RFEP selection tests pass for fixed and changing biases. `test_colva
 - An unknown `do_estimation` method should return empty DataFrames. `test_unknown_estimator_returns_empty_dataframes` fails with a pandas `TypeError` constructing an empty MultiIndex.
 - Multiple changing biases are unsupported. The earlier `test_changing_bias_selects_first_changing_restraint` covers an unsupported case and should not be taken as a requirement; it remains unchanged under the instruction to preserve existing tests.
 - Moving-wall stages include their lower bound and exclude their upper bound. `test_moving_wall_stage_boundaries_exclude_upper_bound` passes.
+
+`test_bar_convergence_tracks_forward_and_backward_time` passes using a stand-in BAR fit to check time selection, reported uncertainties, and agreement when all samples are included; it complements the indirect convergence exercise in the AFEP fixture without superseding it.

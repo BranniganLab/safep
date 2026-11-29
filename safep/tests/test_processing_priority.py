@@ -201,3 +201,36 @@ def test_batch_process_builds_results_for_one_replica(tmp_path, monkeypatch, ene
     pd.testing.assert_frame_equal(u_nks["replica"], energies)
     np.testing.assert_allclose(cumulative[("replica", "f")], [0, 2])
     np.testing.assert_allclose(per_window[("replica", "df")], [2])
+
+
+def test_bar_convergence_tracks_forward_and_backward_time(monkeypatch, energies):
+    """Given: Window samples with known time-dependent stand-in BAR estimates.
+    When: Convergence is computed from each end of the trajectory.
+    Then: Each result reflects its selected samples and the full-data estimates agree.
+    """
+
+    class TimeBAR:
+        def fit(self, frame):
+            self.mean_time = np.mean(frame.index.get_level_values("time").to_numpy())
+            return self
+
+    monkeypatch.setattr(processing, "BAR", TimeBAR)
+    monkeypatch.setattr(
+        processing,
+        "get_BAR",
+        lambda estimate: (
+            None,
+            None,
+            pd.Series([0.0, estimate.mean_time]),
+            None,
+            None,
+            [0.0, 0.2],
+        ),
+    )
+    forward, forward_error, backward, backward_error = processing.do_convergence(
+        energies, num_points=2, estimator="BAR"
+    )
+    np.testing.assert_allclose(forward, [0.5, 1.5])
+    np.testing.assert_allclose(backward, [2.0, 1.5])
+    np.testing.assert_allclose(forward_error, [0.2, 0.2])
+    np.testing.assert_allclose(backward_error, [0.2, 0.2])
