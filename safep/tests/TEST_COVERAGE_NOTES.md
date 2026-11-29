@@ -77,3 +77,7 @@ All 8 cases in `test_moving_wall_priority.py` pass. They cover required configur
 Both cases in `test_reporting_priority.py` pass, checking conversion of replica summaries to kcal/mol and sample-count plot data. They overlap the existing AFEP summary workflow without superseding it.
 
 `test_batch_process_builds_results_for_one_replica` fails because `batch_process` unpacks the energy DataFrame returned by `read_and_process` as if it also returned an affix; with two columns this stores a column label as the replica data and raises `AttributeError` during sorting. Its expected affix is recorded as an open question.
+
+## Restraint configuration
+
+All 3 cases in `test_restraint_config_priority.py` pass, covering default coupling/decoupling selection, conversion of Colvars values and schedules, and rejection of a wall acting on multiple coordinates. These complement existing RFEP end-to-end tests and do not supersede them.
