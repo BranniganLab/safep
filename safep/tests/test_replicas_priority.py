@@ -3,8 +3,9 @@
 from types import SimpleNamespace
 
 import pandas as pd
-
 import pytest
+import safep
+from matplotlib import pyplot as plt
 
 from safep import fepruns
 
@@ -20,9 +21,7 @@ def test_process_replicas_uses_cache_and_skips_missing(tmp_path, monkeypatch, ca
     (tmp_path / "missing").mkdir()
     energies = pd.DataFrame({0.0: [0.0]})
     calls = []
-    monkeypatch.setattr(
-        fepruns.safep, "read_UNK", lambda path: calls.append(path) or energies
-    )
+    monkeypatch.setattr(safep, "read_UNK", lambda path: calls.append(path) or energies)
     monkeypatch.setattr(fepruns, "FepRun", lambda *args: (args[0], args[-1]))
     args = SimpleNamespace(
         dataroot=tmp_path, replicas=["cached", "missing"], filename_pattern="*.fepout"
@@ -74,14 +73,14 @@ def test_read_and_decorrelate_saves_only_equilibrated_samples(
     monkeypatch.setattr(
         fepruns.namd, "extract_u_nk", lambda files, temperature: energies
     )
-    monkeypatch.setattr(fepruns.safep, "plot_samples", lambda *args, **kwargs: None)
+    monkeypatch.setattr(safep, "plot_samples", lambda *args, **kwargs: None)
     monkeypatch.setattr(
-        fepruns.safep,
+        safep,
         "detect_equilibrium_u_nk",
         lambda frame: calls.append("detect") or frame.iloc[:1],
     )
     monkeypatch.setattr(
-        fepruns.safep,
+        safep,
         "save_UNK",
         lambda frame, path: calls.append((frame.copy(), path)),
     )
@@ -103,7 +102,7 @@ def test_read_and_decorrelate_saves_only_equilibrated_samples(
     else:
         assert calls == []
     assert (tmp_path / "replica_FEP_number_of_samples.pdf").is_file()
-    fepruns.plt.close("all")
+    plt.close("all")
 
 
 def test_fep_run_uses_supplied_results_without_reestimating(monkeypatch):
@@ -115,9 +114,9 @@ def test_fep_run_uses_supplied_results_without_reestimating(monkeypatch):
     def unexpected(*args, **kwargs):
         pytest.fail("precomputed results should not trigger estimation")
 
-    monkeypatch.setattr(fepruns.safep, "do_estimation", unexpected)
-    monkeypatch.setattr(fepruns.safep, "do_convergence", unexpected)
-    monkeypatch.setattr(fepruns.safep, "do_per_lambda_convergence", unexpected)
+    monkeypatch.setattr(safep, "do_estimation", unexpected)
+    monkeypatch.setattr(safep, "do_convergence", unexpected)
+    monkeypatch.setattr(safep, "do_per_lambda_convergence", unexpected)
     energies = pd.DataFrame({"0.0": [0.0], "1.0": [1.0]})
     per_window = pd.DataFrame({"df": [2.0]})
     cumulative = pd.DataFrame({"f": [0.0, 2.0]})

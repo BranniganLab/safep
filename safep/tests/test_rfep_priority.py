@@ -2,8 +2,8 @@
 
 import numpy as np
 import pandas as pd
+import safep
 
-from safep import RFEP_analysis
 from safep.RFEP_analysis import (
     get_changing_bias,
     get_colvar_column_names,
@@ -80,7 +80,7 @@ def test_changing_bias_selects_first_changing_restraint(monkeypatch):
     changing = {"targetForceConstant": "2", "decoupling": "off"}
     later = {"targetForceConstant": "0", "decoupling": "on"}
     monkeypatch.setattr(
-        RFEP_analysis.safep,
+        safep,
         "make_harmonicWall_from_Colvars",
         lambda bias: {"selected": bias},
     )
