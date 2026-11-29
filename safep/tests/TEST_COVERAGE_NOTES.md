@@ -61,3 +61,9 @@ All 4 cases in `test_replicas_priority.py` pass. They cover cached, raw and miss
 The user confirmed that `do_per_lambda_convergence` should report per-window differences between the first and last halves, and that its existing docstring is poorly worded. `test_per_lambda_convergence_compares_trajectory_halves` passes with stand-in BAR estimates, checking the existing last-minus-first direction and combined uncertainties without testing the BAR numerical fit. This is additional focused coverage of behavior indirectly exercised by the AFEP replica fixture; it does not supersede that test.
 
 The current percentile selection includes a midpoint sample in both halves: with times 0 through 3, the selections are [0, 1] and [1, 2, 3]. The user confirmed that the inclusive bounds of `subsample` should be maintained; the test checks those selections.
+
+## Numerical helpers and conversion
+
+`test_numerical_helpers_priority.py` covers reduced-potential scaling and equilibration filtering, normal distribution wrappers, and coefficient of determination. The conversion and normal cases pass; `test_r_squared_uses_variation_in_observations` fails because `get_Rsq` normalizes residuals using variation in `X`, yielding -11.5 rather than the expected 0.875 for the test data. These focused tests do not supersede existing tests.
+
+`test_read_files_combines_windows_and_computes_vdw_difference` passes using stand-in parsed records to check combining files and forwarding the stride; it does not exercise or supersede the failing raw `read_FEPOUT` case.

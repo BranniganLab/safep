@@ -3,6 +3,7 @@
 import pandas as pd
 import pytest
 
+from safep import fileIO
 from safep.fileIO import read_FEPOUT, read_UNK, save_UNK
 
 
@@ -56,3 +57,24 @@ def test_read_unk_missing_file_raises(tmp_path):
     """
     with pytest.raises(FileNotFoundError):
         read_UNK(tmp_path / "missing.csv")
+
+
+def test_read_files_combines_windows_and_computes_vdw_difference(monkeypatch):
+    """Given: Parsed FEP records from two files.
+    When: The files are combined with a specified stride.
+    Then: Rows are indexed by window and contain their van der Waals differences.
+    """
+    rows = {
+        "first": pd.DataFrame({"window": [0.25], "vdW_l": [1.0], "vdW_ldl": [3.0]}),
+        "second": pd.DataFrame({"window": [0.75], "vdW_l": [4.0], "vdW_ldl": [3.0]}),
+    }
+    calls = []
+    monkeypatch.setattr(
+        fileIO,
+        "read_FEPOUT",
+        lambda filename, step: calls.append((filename, step)) or rows[filename].copy(),
+    )
+    result = fileIO.read_Files(["first", "second"], step=3)
+    assert calls == [("first", 3), ("second", 3)]
+    assert result.index.tolist() == [0.25, 0.75]
+    assert result.dVdW.tolist() == [2.0, -1.0]
