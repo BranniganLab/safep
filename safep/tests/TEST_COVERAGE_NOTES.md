@@ -71,3 +71,9 @@ The current percentile selection includes a midpoint sample in both halves: with
 ## Moving-wall boundaries
 
 All 8 cases in `test_moving_wall_priority.py` pass. They cover required configuration fields, unsupported nonlinear schedules, force at and around the wall, and integration over nonuniform wall positions. These complement, but do not supersede, `test_TI.py`, which already tests moving-wall numerical and end-to-end examples.
+
+## Reporting and batch processing
+
+Both cases in `test_reporting_priority.py` pass, checking conversion of replica summaries to kcal/mol and sample-count plot data. They overlap the existing AFEP summary workflow without superseding it.
+
+`test_batch_process_builds_results_for_one_replica` fails because `batch_process` unpacks the energy DataFrame returned by `read_and_process` as if it also returned an affix; with two columns this stores a column label as the replica data and raises `AttributeError` during sorting. Its expected affix is recorded as an open question.

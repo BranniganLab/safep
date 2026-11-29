@@ -170,3 +170,34 @@ def test_per_lambda_convergence_compares_trajectory_halves(monkeypatch, energies
     assert calls == [([0, 1], "BAR"), ([1, 2, 3], "BAR")]
     np.testing.assert_allclose(result[("BAR", "df")], [3, -1])
     np.testing.assert_allclose(result[("BAR", "ddf")], [5, 13])
+
+
+def test_batch_process_builds_results_for_one_replica(tmp_path, monkeypatch, energies):
+    """Given: A replica with energy samples and known estimator results.
+    When: The replica is batch processed.
+    Then: Its energy table and free-energy summaries are returned.
+    """
+    replica = tmp_path / "replica"
+    replica.mkdir()
+    (replica / "data.fepout").write_text("input")
+    monkeypatch.setattr(processing, "read_and_process", lambda *args: energies)
+
+    class KnownBAR:
+        def fit(self, frame):
+            return self
+
+    monkeypatch.setattr(processing, "BAR", KnownBAR)
+    monkeypatch.setattr(
+        processing,
+        "get_BAR",
+        lambda bar: ([0, 1], [0.5], pd.Series([0, 2]), [2], [0.1], [0, 0.1]),
+    )
+    monkeypatch.setattr(
+        processing, "get_exponential", lambda frame: ([0, 1], [0.5], [2], [-2])
+    )
+    u_nks, cumulative, per_window, _ = processing.batch_process(
+        [str(replica) + "/"], 1.0, False, "*.fepout", 300, False
+    )
+    pd.testing.assert_frame_equal(u_nks["replica"], energies)
+    np.testing.assert_allclose(cumulative[("replica", "f")], [0, 2])
+    np.testing.assert_allclose(per_window[("replica", "df")], [2])
