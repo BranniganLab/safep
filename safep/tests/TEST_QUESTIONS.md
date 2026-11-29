@@ -9,3 +9,6 @@ Questions here do not block other test work. Resolved expectations are recorded 
 5. `safep/processing.py:23`: What should the `affix` returned by `batch_process` represent? The function expects an affix from `read_and_process`, but that function returns only the energy table.
 6. `safep/TI.py:121`: Is a harmonic wall located at coordinate zero valid? The current truth-value check treats zero as an absent wall.
 7. `safep/RFEP_analysis.py:69`: May `get_precomputed_gradients` modify its input trajectory when it replaces a missing endpoint gradient, or should the input remain unchanged?
+8. `safep/estimators.py:75`: How should `do_estimation` handle an unknown estimator name: raise a specific exception, or use another documented behavior?
+9. `safep/RFEP_analysis.py:168`: If multiple biases change during a run, should the first be selected, or should the ambiguity be reported? The existing implementation selects the first.
+10. `safep/moving_wall_TI.py:121`: At the exact end of a moving-wall stage, should the sample be assigned to the preceding or following stage? This determines behavior at stage boundaries.

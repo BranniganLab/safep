@@ -73,6 +73,8 @@ def test_changing_bias_selects_first_changing_restraint(monkeypatch):
     """Given: Fixed and changing restraint configurations.
     When: The changing restraint is selected.
     Then: The first changing configuration is converted and returned.
+
+    The intended behavior for multiple changing biases is not yet confirmed.
     """
     fixed = {"targetForceConstant": "-1", "decoupling": "off"}
     changing = {"targetForceConstant": "2", "decoupling": "off"}
