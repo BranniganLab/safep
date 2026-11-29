@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-from safep.AFEP_parse import get_summary_statistics
+from safep.AFEP_parse import get_sterr, get_summary_statistics
 from safep.plotting import plot_samples
 
 
@@ -51,3 +51,11 @@ def test_plot_samples_counts_nonempty_rows_by_lambda():
         np.testing.assert_allclose(ax.lines[0].get_ydata(), [1, 1])
     finally:
         plt.close(fig)
+
+
+def test_single_replica_standard_error_uses_replica_uncertainty():
+    """Given: One replica with a known BAR uncertainty.
+    When: Its uncertainty is used in the summary.
+    Then: The returned uncertainty equals that replica's uncertainty.
+    """
+    assert np.isclose(get_sterr([2.0], [0.3]), 0.3)

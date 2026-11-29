@@ -109,3 +109,5 @@ The combined run of the added tests with the workspace explicitly selected via `
 The user confirmed that RFEP processing should discard the first sample of each stage. `test_ti_data_discards_first_sample_in_each_stage` fails: the implementation discards two initial rows and retains a later stage's first sample.
 
 The user confirmed that each confidence interval tail must have at least one sample, requiring at least 4 samples for 50% and 40 for 95%. `test_empirical_ci_rejects_insufficient_tail_samples` fails for both 3 samples at 50% and 39 at 95% because no error is raised. `test_empirical_ci_accepts_minimum_tail_samples` passes for 40 samples at 95% but fails for 4 at 50% because its lower bound exceeds the mean. The precise interpolation convention remains an open question.
+
+`test_single_replica_standard_error_uses_replica_uncertainty` passes and extends the existing tests for two and five replicas; it does not supersede them.
