@@ -60,4 +60,4 @@ All 4 cases in `test_replicas_priority.py` pass. They cover cached, raw and miss
 
 The user confirmed that `do_per_lambda_convergence` should report per-window differences between the first and last halves, and that its existing docstring is poorly worded. `test_per_lambda_convergence_compares_trajectory_halves` passes with stand-in BAR estimates, checking the existing last-minus-first direction and combined uncertainties without testing the BAR numerical fit. This is additional focused coverage of behavior indirectly exercised by the AFEP replica fixture; it does not supersede that test.
 
-The current percentile selection includes a midpoint sample in both halves: with times 0 through 3, the selections are [0, 1] and [1, 2, 3]. Whether the halves should overlap, and how to handle an odd number of samples, remains a question for the user. The new test does not assert that the overlap is intended.
+The current percentile selection includes a midpoint sample in both halves: with times 0 through 3, the selections are [0, 1] and [1, 2, 3]. The user confirmed that the inclusive bounds of `subsample` should be maintained; the test checks those selections.
