@@ -56,17 +56,31 @@ then
 fi
 cd "$workspace" || exit 2
 export PYTHONDONTWRITEBYTECODE=1
-cache_key=$("$python" "$assessment_dir/mutant_cache.py" key "$workspace" "$assessment_dir") || exit 2
 if (( fresh )); then
     echo "Fresh mutation run requested; cached mutants will not be used."
-else
-    "$python" "$assessment_dir/mutant_cache.py" restore "$report_dir" "$workspace" "$cache_key" || exit 2
+elif [[ -f "$report_dir/.latest-workspace" ]]; then
+    IFS= read -r previous < "$report_dir/.latest-workspace" || exit 2
+    if [[ "$previous" != workspace.* || "$previous" == */* || ! -d "$report_dir/$previous" ]]; then
+        echo "Invalid mutation cache reference in $report_dir/.latest-workspace." >&2
+        exit 2
+    fi
+    if [[ -d "$report_dir/$previous/mutants" ]]; then
+        cp -pR "$report_dir/$previous/mutants" "$workspace/mutants" || exit 2
+        echo "Reusing mutmut cache from $report_dir/$previous."
+    else
+        echo "Previous mutation run did not create a cache; starting fresh."
+    fi
 fi
 pytest_status=not-run
 mutation_status=not-run
 results_status=not-run
 summarize() {
-    "$python" "$assessment_dir/summarize.py" "$report_dir" "$workspace" "$pytest_status" "$mutation_status" "$results_status"
+    "$python" "$assessment_dir/summarize.py" "$workspace" "$workspace" "$pytest_status" "$mutation_status" "$results_status" || return 1
+    for name in pytest.txt coverage.json mutmut-run.txt mutmut-results.txt summary.txt; do
+        if [[ -f "$workspace/$name" ]]; then
+            cp "$workspace/$name" "$report_dir/$name" || return 1
+        fi
+    done
 }
 trap 'status=$?; summarize || status=1; exit "$status"' EXIT
 trap 'exit 130' INT
@@ -74,11 +88,8 @@ trap 'exit 143' TERM
 
 "$python" -m pytest safep/tests --cov=safep --cov-branch \
     --cov-report=term-missing --cov-report="json:$workspace/coverage.json" \
-    2>&1 | tee "$report_dir/pytest.txt"
+    2>&1 | tee "$workspace/pytest.txt"
 pytest_status=${PIPESTATUS[0]}
-if [[ -f "$workspace/coverage.json" ]]; then
-    cp "$workspace/coverage.json" "$report_dir/coverage.json" || exit 1
-fi
 if (( pytest_status != 0 )); then
     echo "Baseline tests failed (exit $pytest_status); mutation testing skipped." >&2
     exit "$pytest_status"
@@ -99,14 +110,14 @@ if ! printf '%s\n' '[mutmut]' 'source_paths=safep/' 'do_not_mutate=safep/tests/*
     exit 2
 fi
 
+# Publish before mutmut starts so interrupted runs can also be resumed.
+printf '%s\n' "$(basename "$workspace")" > "$report_dir/.latest-workspace.$$" || exit 1
+mv "$report_dir/.latest-workspace.$$" "$report_dir/.latest-workspace" || exit 1
 MPLBACKEND=Agg PYTHONPATH="$assessment_dir${PYTHONPATH:+:$PYTHONPATH}" \
-    "$python" -m mutmut run --max-children 2 2>&1 | tee "$report_dir/mutmut-run.txt"
+    "$python" -m mutmut run --max-children 2 2>&1 | tee "$workspace/mutmut-run.txt"
 mutation_status=${PIPESTATUS[0]}
-"$python" -m mutmut results 2>&1 | tee "$report_dir/mutmut-results.txt"
+"$python" -m mutmut results 2>&1 | tee "$workspace/mutmut-results.txt"
 results_status=${PIPESTATUS[0]}
-if (( mutation_status == 0 && results_status == 0 )) && [[ -d mutants ]]; then
-    "$python" "$assessment_dir/mutant_cache.py" publish "$workspace" "$cache_key" || exit 1
-fi
 if (( mutation_status != 0 || results_status != 0 )); then
     echo "Mutation testing failed or reported surviving mutants; inspect the reports." >&2
     exit 1
