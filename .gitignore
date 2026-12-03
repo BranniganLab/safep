@@ -11,3 +11,4 @@ safep.egg-info*
 .vscode
 .qodo
 .idea
+/assessment/evaluation-results/
