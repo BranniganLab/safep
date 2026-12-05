@@ -2,32 +2,35 @@ Assessment summary
 Baseline pytest exit: 0
 
 Coverage
-Overall: 59.4% (statements and branches)
-Statements: 909/1464
-Branches: 146/312
+Overall: 82.7% (statements and branches)
+Statements: 1408/1667
+Branches: 232/316
 Lowest coverage files:
-  safep/plotting.py: 11.5%
-  safep/processing.py: 28.8%
-  safep/helpers.py: 37.5%
   safep/AFEP_parse.py: 43.8%
-  safep/TI.py: 62.7%
-  safep/fileIO.py: 63.4%
-  safep/estimators.py: 77.4%
+  safep/plotting.py: 67.5%
+  safep/processing.py: 70.9%
+  safep/fileIO.py: 79.8%
   safep/RFEP_analysis.py: 87.4%
-  safep/moving_wall_TI.py: 89.8%
+  safep/moving_wall_TI.py: 94.5%
+  safep/tests/test_numerical_contracts.py: 97.7%
   safep/fepruns.py: 97.9%
+  safep/TI.py: 99.2%
   safep/__init__.py: 100.0%
+  safep/estimators.py: 100.0%
+  safep/helpers.py: 100.0%
   safep/tests/test_TI.py: 100.0%
   safep/tests/test_afep_parse.py: 100.0%
   safep/tests/test_colvar_log_parsing.py: 100.0%
   safep/tests/test_exponential.py: 100.0%
+  safep/tests/test_plot_contracts.py: 100.0%
   safep/tests/test_rfep_parse.py: 100.0%
 
 Mutation testing
 Run exit: 0
 Results exit: 0
 Mutants listed by mutmut results:
-  no tests: 2481
-  survived: 481
+  no tests: 1042
+  segfault: 349
+  survived: 819
 
 Detailed reports and retained workspace are in this directory.

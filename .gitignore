@@ -12,3 +12,4 @@ safep.egg-info*
 .qodo
 .idea
 /assessment/evaluation-results/
+assessment/evaluation-results/mutmut-run.txt

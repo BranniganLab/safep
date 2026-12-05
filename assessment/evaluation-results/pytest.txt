@@ -2,15 +2,17 @@
   warnings.warn(
 ============================= test session starts ==============================
 platform darwin -- Python 3.12.12, pytest-9.0.2, pluggy-1.6.0
-rootdir: /Users/ezry/Projects/C4L_project_FA2026/required_evidence/assessment/evaluation-results/workspace.XHc0vxkz
+rootdir: /Users/ezry/Projects/C4L_project_FA2026/required_evidence/assessment/evaluation-results/workspace.57VeUH66
 configfile: pyproject.toml
 plugins: anyio-4.12.1, approvaltests-0.2.4, approvaltests-17.2.1, cov-7.1.0, xdist-3.8.0
-collected 24 items
+collected 44 items
 
-safep/tests/test_TI.py .........                                         [ 37%]
-safep/tests/test_afep_parse.py .....                                     [ 58%]
-safep/tests/test_colvar_log_parsing.py ....                              [ 75%]
-safep/tests/test_exponential.py ...                                      [ 87%]
+safep/tests/test_TI.py .........                                         [ 20%]
+safep/tests/test_afep_parse.py .....                                     [ 31%]
+safep/tests/test_colvar_log_parsing.py ....                              [ 40%]
+safep/tests/test_exponential.py ...                                      [ 47%]
+safep/tests/test_numerical_contracts.py ...........x.....                [ 86%]
+safep/tests/test_plot_contracts.py ...                                   [ 93%]
 safep/tests/test_rfep_parse.py ...                                       [100%]
 
 =============================== warnings summary ===============================
@@ -25,25 +27,27 @@ safep/tests/test_exponential.py::test_artificially_bad_window
 ================================ tests coverage ================================
 ______________ coverage: platform darwin, python 3.12.12-final-0 _______________
 
-Name                                     Stmts   Miss Branch BrPart  Cover   Missing
-------------------------------------------------------------------------------------
-safep/AFEP_parse.py                        152     83     24      4    44%   38-70, 89-135, 158-169, 195-203, 216, 234-247, 262-266, 281-307, 323-345, 364-374, 389-399, 424, 437, 463-471, 475
-safep/RFEP_analysis.py                      89      6     14      7    87%   38, 67->71, 71->75, 164, 178->184, 181->178, 234-237
-safep/TI.py                                 94     29     32      8    63%   24->33, 75-81, 89-91, 95, 109, 110->112, 114, 120-138, 145, 152-154
-safep/__init__.py                            9      0      0      0   100%
-safep/estimators.py                         85     18      8      1    77%   84->97, 120-142
-safep/fepruns.py                           110      1     36      2    98%   129, 223->229
-safep/fileIO.py                            179     62     64      7    63%   16-17, 27, 54-114, 122-131, 196->198, 212, 249-250, 275, 276->281, 282
-safep/helpers.py                            16     10      0      0    38%   12-16, 23-24, 30-31, 39
-safep/moving_wall_TI.py                    103      9     24      4    90%   49, 142, 159, 245-251
-safep/plotting.py                          163    141     28      0    12%   38-39, 57-104, 113-119, 127-132, 175-215, 248-258, 268-301, 317-378
-safep/processing.py                        287    196     74      3    29%   29-85, 115-121, 138-150, 169-171, 187-205, 230-232, 245-247, 294-351, 360-370, 379-389, 398-408, 418-442, 451-497
-safep/tests/test_TI.py                      53      0      0      0   100%
-safep/tests/test_afep_parse.py              56      0      8      0   100%
-safep/tests/test_colvar_log_parsing.py      23      0      0      0   100%
-safep/tests/test_exponential.py             27      0      0      0   100%
-safep/tests/test_rfep_parse.py              18      0      0      0   100%
-------------------------------------------------------------------------------------
-TOTAL                                     1464    555    312     36    59%
-Coverage JSON written to file /Users/ezry/Projects/C4L_project_FA2026/required_evidence/assessment/evaluation-results/workspace.XHc0vxkz/coverage.json
-======================= 24 passed, 4 warnings in 17.42s ========================
+Name                                      Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------------------------------
+safep/AFEP_parse.py                         152     83     24      4    44%   38-70, 89-135, 158-169, 195-203, 216, 234-247, 262-266, 281-307, 323-345, 364-374, 389-399, 424, 437, 463-471, 475
+safep/RFEP_analysis.py                       89      6     14      7    87%   38, 67->71, 71->75, 164, 178->184, 181->178, 234-237
+safep/TI.py                                  94      0     32      1    99%   24->33
+safep/__init__.py                             9      0      0      0   100%
+safep/estimators.py                          85      0      8      0   100%
+safep/fepruns.py                            110      1     36      2    98%   129, 223->229
+safep/fileIO.py                             179     33     64     12    80%   78, 82-99, 105-114, 125-131, 196->198, 212, 249-250, 275, 276->281, 282
+safep/helpers.py                             16      0      0      0   100%
+safep/moving_wall_TI.py                     103      6     24      1    94%   245-251
+safep/plotting.py                           163     48     28      8    68%   57->61, 86-87, 182, 190, 197->203, 274->277, 294, 298->301, 317-378
+safep/processing.py                         287     78     74     11    71%   29-85, 169-171, 187-205, 230-232, 245-247, 301-302, 317, 328-332, 340, 349-351, 425, 429, 475-477, 485-487, 492
+safep/tests/test_TI.py                       53      0      0      0   100%
+safep/tests/test_afep_parse.py               56      0      8      0   100%
+safep/tests/test_colvar_log_parsing.py       23      0      0      0   100%
+safep/tests/test_exponential.py              27      0      0      0   100%
+safep/tests/test_numerical_contracts.py     173      4      4      0    98%   143-146
+safep/tests/test_plot_contracts.py           30      0      0      0   100%
+safep/tests/test_rfep_parse.py               18      0      0      0   100%
+-------------------------------------------------------------------------------------
+TOTAL                                      1667    259    316     46    83%
+Coverage JSON written to file /Users/ezry/Projects/C4L_project_FA2026/required_evidence/assessment/evaluation-results/workspace.57VeUH66/coverage.json
+================== 43 passed, 1 xfailed, 4 warnings in 17.47s ==================

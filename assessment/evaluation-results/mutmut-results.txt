@@ -1,4 +1,3 @@
-    safep.moving_wall_TI.xǁMovingWallConfigǁ_validate__mutmut_2: survived
     safep.moving_wall_TI.xǁMovingWallConfigǁfrom_namd_config_file__mutmut_2: survived
     safep.moving_wall_TI.xǁMovingWallConfigǁfrom_namd_config_file__mutmut_4: survived
     safep.moving_wall_TI.xǁMovingWallConfigǁfrom_namd_config_file__mutmut_6: survived
@@ -7,17 +6,10 @@
     safep.moving_wall_TI.xǁColvarsTrajǁread_colvars_traj__mutmut_6: survived
     safep.moving_wall_TI.xǁColvarsTrajǁread_colvars_traj__mutmut_13: survived
     safep.moving_wall_TI.xǁColvarsTrajǁread_colvars_traj__mutmut_18: survived
-    safep.moving_wall_TI.xǁColvarsTrajǁget_stages__mutmut_4: survived
     safep.moving_wall_TI.xǁColvarsTrajǁget_stages__mutmut_15: survived
-    safep.moving_wall_TI.xǁColvarsTrajǁget_stages__mutmut_22: survived
     safep.moving_wall_TI.xǁColvarsTrajǁget_stages__mutmut_25: survived
-    safep.moving_wall_TI.xǁColvarsTrajǁget_stages__mutmut_26: survived
     safep.moving_wall_TI.xǁColvarsTrajǁget_stages__mutmut_27: survived
-    safep.moving_wall_TI.xǁColvarsTrajǁget_stages__mutmut_28: survived
     safep.moving_wall_TI.xǁColvarsTrajǁget_stages__mutmut_29: survived
-    safep.moving_wall_TI.xǁColvarsTrajǁget_wall_position__mutmut_1: survived
-    safep.moving_wall_TI.xǁColvarsTrajǁget_wall_position__mutmut_5: survived
-    safep.moving_wall_TI.xǁColvarsTrajǁget_wall_position__mutmut_6: survived
     safep.moving_wall_TI.xǁColvarsTrajǁget_wall_position__mutmut_10: survived
     safep.moving_wall_TI.xǁColvarsTrajǁget_wall_position__mutmut_11: survived
     safep.moving_wall_TI.xǁColvarsTrajǁget_wall_position__mutmut_12: survived
@@ -169,21 +161,17 @@
     safep.fepruns.x_read_and_decorrelate__mutmut_53: no tests
     safep.fepruns.x_read_and_decorrelate__mutmut_54: no tests
     safep.TI.x_process_TI__mutmut_16: survived
-    safep.TI.x_process_TI__mutmut_20: survived
     safep.TI.x_process_TI__mutmut_30: survived
-    safep.TI.x_process_TI__mutmut_31: survived
     safep.TI.x_process_TI__mutmut_32: survived
-    safep.TI.x_process_TI__mutmut_33: survived
-    safep.TI.x_process_TI__mutmut_43: survived
-    safep.TI.x_process_TI__mutmut_51: survived
-    safep.TI.x_plot_TI__mutmut_2: survived
+    safep.TI.x_process_TI__mutmut_96: survived
+    safep.TI.x_plot_TI__mutmut_3: survived
     safep.TI.x_plot_TI__mutmut_4: survived
     safep.TI.x_plot_TI__mutmut_6: survived
-    safep.TI.x_plot_TI__mutmut_7: survived
     safep.TI.x_plot_TI__mutmut_11: survived
     safep.TI.x_plot_TI__mutmut_13: survived
     safep.TI.x_plot_TI__mutmut_14: survived
     safep.TI.x_plot_TI__mutmut_21: survived
+    safep.TI.x_plot_TI__mutmut_22: survived
     safep.TI.x_plot_TI__mutmut_23: survived
     safep.TI.x_plot_TI__mutmut_24: survived
     safep.TI.x_plot_TI__mutmut_27: survived
@@ -195,31 +183,25 @@
     safep.TI.x_plot_TI__mutmut_33: survived
     safep.TI.x_plot_TI__mutmut_34: survived
     safep.TI.x_plot_TI__mutmut_35: survived
-    safep.TI.x_plot_TI__mutmut_40: survived
-    safep.TI.x_plot_TI__mutmut_41: survived
+    safep.TI.x_plot_TI__mutmut_39: survived
     safep.TI.x_plot_TI__mutmut_42: survived
     safep.TI.x_plot_TI__mutmut_43: survived
-    safep.TI.x_plot_TI__mutmut_44: survived
     safep.TI.x_plot_TI__mutmut_45: survived
     safep.TI.x_plot_TI__mutmut_48: survived
-    safep.TI.x_plot_TI__mutmut_51: survived
     safep.TI.x_plot_TI__mutmut_52: survived
     safep.TI.x_plot_TI__mutmut_53: survived
-    safep.TI.x_plot_TI__mutmut_54: survived
-    safep.TI.x_plot_TI__mutmut_55: survived
     safep.TI.x_plot_TI__mutmut_56: survived
     safep.TI.x_plot_TI__mutmut_57: survived
-    safep.TI.x_plot_TI__mutmut_58: survived
     safep.TI.x_plot_TI__mutmut_60: survived
     safep.TI.x_plot_TI__mutmut_62: survived
     safep.TI.x_plot_TI__mutmut_63: survived
-    safep.TI.x_plot_TI__mutmut_65: survived
     safep.TI.x_plot_TI__mutmut_66: survived
     safep.TI.x_plot_TI__mutmut_69: survived
-    safep.TI.x_plot_TI__mutmut_71: survived
     safep.TI.x_plot_TI__mutmut_74: survived
     safep.TI.x_plot_TI__mutmut_75: survived
     safep.TI.x_plot_TI__mutmut_76: survived
+    safep.TI.x_plot_TI__mutmut_77: survived
+    safep.TI.x_plot_TI__mutmut_78: survived
     safep.TI.x_plot_TI__mutmut_79: survived
     safep.TI.x_plot_TI__mutmut_80: survived
     safep.TI.x_plot_TI__mutmut_82: survived
@@ -227,183 +209,51 @@
     safep.TI.x_plot_TI__mutmut_85: survived
     safep.TI.x_plot_TI__mutmut_88: survived
     safep.TI.x_plot_TI__mutmut_89: survived
-    safep.TI.x_plot_TI__mutmut_90: survived
     safep.TI.x_plot_TI__mutmut_92: survived
-    safep.TI.x_make_harmonicWall__mutmut_1: no tests
-    safep.TI.x_make_harmonicWall__mutmut_2: no tests
-    safep.TI.x_make_harmonicWall__mutmut_3: no tests
-    safep.TI.x_make_harmonicWall__mutmut_4: no tests
-    safep.TI.x_make_harmonicWall__mutmut_5: no tests
-    safep.TI.x_make_harmonicWall__mutmut_6: no tests
-    safep.TI.x_make_harmonicWall__mutmut_7: no tests
-    safep.TI.x_make_harmonicWall__mutmut_8: no tests
-    safep.TI.x_make_harmonicWall__mutmut_9: no tests
-    safep.TI.x_make_harmonicWall__mutmut_10: no tests
-    safep.TI.x_make_harmonicWall__mutmut_11: no tests
-    safep.TI.x_make_harmonicWall__mutmut_12: no tests
-    safep.TI.x_make_harmonicWall__mutmut_13: no tests
-    safep.TI.x_make_harmonicWall__mutmut_14: no tests
-    safep.TI.x_make_harmonicWall__mutmut_15: no tests
-    safep.TI.x_make_harmonicWall__mutmut_16: no tests
-    safep.TI.x_make_harmonicWall__mutmut_17: no tests
-    safep.TI.x_make_harmonicWall__mutmut_18: no tests
-    safep.TI.x_make_harmonicWall__mutmut_19: no tests
-    safep.TI.x_make_harmonicWall__mutmut_20: no tests
-    safep.TI.x_make_harmonicWall__mutmut_21: no tests
-    safep.TI.x_make_harmonicWall__mutmut_22: no tests
-    safep.TI.x_make_harmonicWall__mutmut_23: no tests
-    safep.TI.x_make_harmonicWall__mutmut_24: no tests
-    safep.TI.x_make_harmonicWall__mutmut_25: no tests
-    safep.TI.x_make_harmonicWall__mutmut_26: no tests
-    safep.TI.x_make_harmonicWall__mutmut_27: no tests
-    safep.TI.x_make_harmonicWall__mutmut_28: no tests
-    safep.TI.x_make_harmonicWall__mutmut_29: no tests
-    safep.TI.x_make_harmonicWall__mutmut_30: no tests
-    safep.TI.x_make_harmonicWall__mutmut_31: no tests
-    safep.TI.x_make_harmonicWall__mutmut_32: no tests
-    safep.TI.x_make_harmonicWall__mutmut_33: no tests
-    safep.TI.x_make_harmonicWall__mutmut_34: no tests
-    safep.TI.x_make_harmonicWall__mutmut_35: no tests
-    safep.TI.x_make_harmonicWall__mutmut_36: no tests
-    safep.TI.x_make_harmonicWall__mutmut_37: no tests
-    safep.TI.x_make_harmonicWall__mutmut_38: no tests
-    safep.TI.x_make_harmonicWall__mutmut_39: no tests
-    safep.TI.x_make_harmonicWall__mutmut_40: no tests
-    safep.TI.x_make_harmonicWall__mutmut_41: no tests
-    safep.TI.x_make_harmonicWall__mutmut_42: no tests
-    safep.TI.x_make_harmonicWall__mutmut_43: no tests
-    safep.TI.x_make_harmonicWall__mutmut_44: no tests
-    safep.TI.x_make_harmonicWall__mutmut_45: no tests
-    safep.TI.x_make_harmonicWall__mutmut_46: no tests
-    safep.TI.x_make_harmonicWall__mutmut_47: no tests
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_6: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_8: survived
+    safep.TI.x_plot_TI__mutmut_93: survived
+    safep.TI.x_make_harmonicWall__mutmut_1: survived
+    safep.TI.x_make_harmonicWall__mutmut_3: survived
+    safep.TI.x_make_harmonicWall__mutmut_4: survived
+    safep.TI.x_make_harmonicWall__mutmut_5: survived
+    safep.TI.x_make_harmonicWall__mutmut_6: survived
+    safep.TI.x_make_harmonicWall__mutmut_7: survived
+    safep.TI.x_make_harmonicWall__mutmut_8: survived
+    safep.TI.x_make_harmonicWall__mutmut_9: survived
+    safep.TI.x_make_harmonicWall__mutmut_11: survived
+    safep.TI.x_make_harmonicWall__mutmut_12: survived
+    safep.TI.x_make_harmonicWall__mutmut_13: survived
+    safep.TI.x_make_harmonicWall__mutmut_14: survived
+    safep.TI.x_make_harmonicWall__mutmut_15: survived
+    safep.TI.x_make_harmonicWall__mutmut_16: survived
+    safep.TI.x_make_harmonicWall__mutmut_18: survived
+    safep.TI.x_make_harmonicWall__mutmut_19: survived
+    safep.TI.x_make_harmonicWall__mutmut_32: survived
+    safep.TI.x_make_harmonicWall__mutmut_33: survived
+    safep.TI.x_make_harmonicWall__mutmut_34: survived
+    safep.TI.x_make_harmonicWall__mutmut_35: survived
+    safep.TI.x_make_harmonicWall__mutmut_36: survived
+    safep.TI.x_make_harmonicWall__mutmut_37: survived
+    safep.TI.x_make_harmonicWall__mutmut_38: survived
+    safep.TI.x_make_harmonicWall__mutmut_39: survived
+    safep.TI.x_make_harmonicWall__mutmut_43: survived
+    safep.TI.x_make_harmonicWall__mutmut_44: survived
+    safep.TI.x_make_harmonicWall__mutmut_45: survived
     safep.TI.x_make_harmonicWall_from_Colvars__mutmut_9: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_19: survived
+    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_18: survived
     safep.TI.x_make_harmonicWall_from_Colvars__mutmut_20: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_23: survived
     safep.TI.x_make_harmonicWall_from_Colvars__mutmut_39: survived
     safep.TI.x_make_harmonicWall_from_Colvars__mutmut_41: survived
     safep.TI.x_make_harmonicWall_from_Colvars__mutmut_54: survived
     safep.TI.x_make_harmonicWall_from_Colvars__mutmut_63: survived
     safep.TI.x_make_harmonicWall_from_Colvars__mutmut_92: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_93: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_94: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_95: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_96: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_97: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_98: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_100: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_101: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_102: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_103: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_104: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_105: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_106: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_107: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_125: survived
     safep.TI.x_make_harmonicWall_from_Colvars__mutmut_129: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_130: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_131: survived
     safep.TI.x_make_harmonicWall_from_Colvars__mutmut_133: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_134: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_135: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_136: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_137: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_138: survived
-    safep.TI.x_make_harmonicWall_from_Colvars__mutmut_155: survived
-    safep.TI.x_harmonicWall_U__mutmut_1: no tests
-    safep.TI.x_harmonicWall_U__mutmut_2: no tests
-    safep.TI.x_harmonicWall_U__mutmut_3: no tests
-    safep.TI.x_harmonicWall_U__mutmut_4: no tests
-    safep.TI.x_harmonicWall_U__mutmut_5: no tests
-    safep.TI.x_harmonicWall_U__mutmut_6: no tests
-    safep.TI.x_harmonicWall_U__mutmut_7: no tests
-    safep.TI.x_harmonicWall_U__mutmut_8: no tests
-    safep.TI.x_harmonicWall_U__mutmut_9: no tests
-    safep.TI.x_harmonicWall_U__mutmut_10: no tests
-    safep.TI.x_harmonicWall_U__mutmut_11: no tests
-    safep.TI.x_harmonicWall_U__mutmut_12: no tests
-    safep.TI.x_harmonicWall_U__mutmut_13: no tests
-    safep.TI.x_harmonicWall_U__mutmut_14: no tests
-    safep.TI.x_harmonicWall_U__mutmut_15: no tests
-    safep.TI.x_harmonicWall_U__mutmut_16: no tests
-    safep.TI.x_harmonicWall_U__mutmut_17: no tests
-    safep.TI.x_harmonicWall_U__mutmut_18: no tests
-    safep.TI.x_harmonicWall_U__mutmut_19: no tests
-    safep.TI.x_harmonicWall_U__mutmut_20: no tests
-    safep.TI.x_harmonicWall_U__mutmut_21: no tests
-    safep.TI.x_harmonicWall_U__mutmut_22: no tests
-    safep.TI.x_harmonicWall_U__mutmut_23: no tests
-    safep.TI.x_harmonicWall_U__mutmut_24: no tests
-    safep.TI.x_harmonicWall_U__mutmut_25: no tests
-    safep.TI.x_harmonicWall_U__mutmut_26: no tests
-    safep.TI.x_harmonicWall_U__mutmut_27: no tests
-    safep.TI.x_harmonicWall_U__mutmut_28: no tests
-    safep.TI.x_harmonicWall_U__mutmut_29: no tests
-    safep.TI.x_harmonicWall_U__mutmut_30: no tests
-    safep.TI.x_harmonicWall_U__mutmut_31: no tests
-    safep.TI.x_harmonicWall_U__mutmut_32: no tests
-    safep.TI.x_harmonicWall_U__mutmut_33: no tests
-    safep.TI.x_harmonicWall_U__mutmut_34: no tests
-    safep.TI.x_harmonicWall_U__mutmut_35: no tests
-    safep.TI.x_harmonicWall_U__mutmut_36: no tests
-    safep.TI.x_harmonicWall_U__mutmut_37: no tests
-    safep.TI.x_harmonicWall_U__mutmut_38: no tests
-    safep.TI.x_harmonicWall_U__mutmut_39: no tests
-    safep.TI.x_harmonicWall_U__mutmut_40: no tests
-    safep.TI.x_harmonicWall_U__mutmut_41: no tests
-    safep.TI.x_harmonicWall_U__mutmut_42: no tests
-    safep.TI.x_harmonicWall_U__mutmut_43: no tests
-    safep.TI.x_harmonicWall_U__mutmut_44: no tests
-    safep.TI.x_harmonicWall_U__mutmut_45: no tests
-    safep.TI.x_harmonicWall_U__mutmut_46: no tests
-    safep.TI.x_harmonicWall_U__mutmut_47: no tests
-    safep.TI.x_harmonicWall_U__mutmut_48: no tests
-    safep.TI.x_harmonicWall_U__mutmut_49: no tests
-    safep.TI.x_harmonicWall_U__mutmut_50: no tests
-    safep.TI.x_harmonicWall_U__mutmut_51: no tests
-    safep.TI.x_harmonicWall_U__mutmut_52: no tests
-    safep.TI.x_harmonicWall_U__mutmut_53: no tests
-    safep.TI.x_harmonicWall_U__mutmut_54: no tests
-    safep.TI.x_harmonicWall_U__mutmut_55: no tests
-    safep.TI.x_harmonicWall_U__mutmut_56: no tests
-    safep.TI.x_harmonicWall_U__mutmut_57: no tests
-    safep.TI.x_harmonicWall_U__mutmut_58: no tests
-    safep.TI.x_harmonicWall_U__mutmut_59: no tests
-    safep.TI.x_harmonicWall_U__mutmut_60: no tests
-    safep.TI.x_harmonicWall_U__mutmut_61: no tests
-    safep.TI.x_harmonicWall_U__mutmut_62: no tests
-    safep.TI.x_harmonicWall_U__mutmut_63: no tests
-    safep.TI.x_harmonicWall_U__mutmut_64: no tests
-    safep.TI.x_harmonicWall_U__mutmut_65: no tests
-    safep.TI.x_harmonicWall_U__mutmut_66: no tests
-    safep.TI.x_harmonicWall_U__mutmut_67: no tests
-    safep.TI.x_harmonicWall_U__mutmut_68: no tests
+    safep.TI.x_harmonicWall_U__mutmut_7: survived
+    safep.TI.x_harmonicWall_U__mutmut_20: survived
+    safep.TI.x_harmonicWall_U__mutmut_62: survived
     safep.TI.x_harmonicWall_dUdL__mutmut_7: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_16: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_21: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_22: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_23: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_24: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_25: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_26: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_27: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_28: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_30: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_49: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_51: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_52: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_53: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_54: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_55: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_56: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_57: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_58: survived
+    safep.TI.x_harmonicWall_dUdL__mutmut_20: survived
     safep.TI.x_harmonicWall_dUdL__mutmut_59: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_60: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_61: survived
-    safep.TI.x_harmonicWall_dUdL__mutmut_63: survived
     safep.plotting.x_plot_samples__mutmut_1: no tests
     safep.plotting.x_plot_samples__mutmut_2: no tests
     safep.plotting.x_plot_samples__mutmut_3: no tests
@@ -427,703 +277,515 @@
     safep.plotting.x_plot_samples__mutmut_21: no tests
     safep.plotting.x_plot_samples__mutmut_22: no tests
     safep.plotting.x_plot_samples__mutmut_23: no tests
-    safep.plotting.x_do_conv_plot__mutmut_1: no tests
-    safep.plotting.x_do_conv_plot__mutmut_2: no tests
-    safep.plotting.x_do_conv_plot__mutmut_3: no tests
-    safep.plotting.x_do_conv_plot__mutmut_4: no tests
-    safep.plotting.x_do_conv_plot__mutmut_5: no tests
-    safep.plotting.x_do_conv_plot__mutmut_6: no tests
-    safep.plotting.x_do_conv_plot__mutmut_7: no tests
-    safep.plotting.x_do_conv_plot__mutmut_8: no tests
-    safep.plotting.x_do_conv_plot__mutmut_9: no tests
-    safep.plotting.x_do_conv_plot__mutmut_10: no tests
-    safep.plotting.x_do_conv_plot__mutmut_11: no tests
-    safep.plotting.x_do_conv_plot__mutmut_12: no tests
-    safep.plotting.x_do_conv_plot__mutmut_13: no tests
-    safep.plotting.x_do_conv_plot__mutmut_14: no tests
-    safep.plotting.x_do_conv_plot__mutmut_15: no tests
-    safep.plotting.x_do_conv_plot__mutmut_16: no tests
-    safep.plotting.x_do_conv_plot__mutmut_17: no tests
-    safep.plotting.x_do_conv_plot__mutmut_18: no tests
-    safep.plotting.x_do_conv_plot__mutmut_19: no tests
-    safep.plotting.x_do_conv_plot__mutmut_20: no tests
-    safep.plotting.x_do_conv_plot__mutmut_21: no tests
-    safep.plotting.x_do_conv_plot__mutmut_22: no tests
-    safep.plotting.x_do_conv_plot__mutmut_23: no tests
-    safep.plotting.x_do_conv_plot__mutmut_24: no tests
-    safep.plotting.x_do_conv_plot__mutmut_25: no tests
-    safep.plotting.x_do_conv_plot__mutmut_26: no tests
-    safep.plotting.x_convergence_plot__mutmut_1: no tests
-    safep.plotting.x_convergence_plot__mutmut_2: no tests
-    safep.plotting.x_convergence_plot__mutmut_3: no tests
-    safep.plotting.x_convergence_plot__mutmut_4: no tests
-    safep.plotting.x_convergence_plot__mutmut_5: no tests
-    safep.plotting.x_convergence_plot__mutmut_6: no tests
-    safep.plotting.x_convergence_plot__mutmut_7: no tests
-    safep.plotting.x_convergence_plot__mutmut_8: no tests
-    safep.plotting.x_convergence_plot__mutmut_9: no tests
-    safep.plotting.x_convergence_plot__mutmut_10: no tests
-    safep.plotting.x_convergence_plot__mutmut_11: no tests
-    safep.plotting.x_convergence_plot__mutmut_12: no tests
-    safep.plotting.x_convergence_plot__mutmut_13: no tests
-    safep.plotting.x_convergence_plot__mutmut_14: no tests
-    safep.plotting.x_convergence_plot__mutmut_15: no tests
-    safep.plotting.x_convergence_plot__mutmut_16: no tests
-    safep.plotting.x_convergence_plot__mutmut_17: no tests
-    safep.plotting.x_convergence_plot__mutmut_18: no tests
-    safep.plotting.x_convergence_plot__mutmut_19: no tests
-    safep.plotting.x_convergence_plot__mutmut_20: no tests
-    safep.plotting.x_convergence_plot__mutmut_21: no tests
-    safep.plotting.x_convergence_plot__mutmut_22: no tests
-    safep.plotting.x_convergence_plot__mutmut_23: no tests
-    safep.plotting.x_convergence_plot__mutmut_24: no tests
-    safep.plotting.x_convergence_plot__mutmut_25: no tests
-    safep.plotting.x_convergence_plot__mutmut_26: no tests
-    safep.plotting.x_convergence_plot__mutmut_27: no tests
-    safep.plotting.x_convergence_plot__mutmut_28: no tests
-    safep.plotting.x_convergence_plot__mutmut_29: no tests
-    safep.plotting.x_convergence_plot__mutmut_30: no tests
-    safep.plotting.x_convergence_plot__mutmut_31: no tests
-    safep.plotting.x_convergence_plot__mutmut_32: no tests
-    safep.plotting.x_convergence_plot__mutmut_33: no tests
-    safep.plotting.x_convergence_plot__mutmut_34: no tests
-    safep.plotting.x_convergence_plot__mutmut_35: no tests
-    safep.plotting.x_convergence_plot__mutmut_36: no tests
-    safep.plotting.x_convergence_plot__mutmut_37: no tests
-    safep.plotting.x_convergence_plot__mutmut_38: no tests
-    safep.plotting.x_convergence_plot__mutmut_39: no tests
-    safep.plotting.x_convergence_plot__mutmut_40: no tests
-    safep.plotting.x_convergence_plot__mutmut_41: no tests
-    safep.plotting.x_convergence_plot__mutmut_42: no tests
-    safep.plotting.x_convergence_plot__mutmut_43: no tests
-    safep.plotting.x_convergence_plot__mutmut_44: no tests
-    safep.plotting.x_convergence_plot__mutmut_45: no tests
-    safep.plotting.x_convergence_plot__mutmut_46: no tests
-    safep.plotting.x_convergence_plot__mutmut_47: no tests
-    safep.plotting.x_convergence_plot__mutmut_48: no tests
-    safep.plotting.x_convergence_plot__mutmut_49: no tests
-    safep.plotting.x_convergence_plot__mutmut_50: no tests
-    safep.plotting.x_convergence_plot__mutmut_51: no tests
-    safep.plotting.x_convergence_plot__mutmut_52: no tests
-    safep.plotting.x_convergence_plot__mutmut_53: no tests
-    safep.plotting.x_convergence_plot__mutmut_54: no tests
-    safep.plotting.x_convergence_plot__mutmut_55: no tests
-    safep.plotting.x_convergence_plot__mutmut_56: no tests
-    safep.plotting.x_convergence_plot__mutmut_57: no tests
-    safep.plotting.x_convergence_plot__mutmut_58: no tests
-    safep.plotting.x_convergence_plot__mutmut_59: no tests
-    safep.plotting.x_convergence_plot__mutmut_60: no tests
-    safep.plotting.x_convergence_plot__mutmut_61: no tests
-    safep.plotting.x_convergence_plot__mutmut_62: no tests
-    safep.plotting.x_convergence_plot__mutmut_63: no tests
-    safep.plotting.x_convergence_plot__mutmut_64: no tests
-    safep.plotting.x_convergence_plot__mutmut_65: no tests
-    safep.plotting.x_convergence_plot__mutmut_66: no tests
-    safep.plotting.x_convergence_plot__mutmut_67: no tests
-    safep.plotting.x_convergence_plot__mutmut_68: no tests
-    safep.plotting.x_convergence_plot__mutmut_69: no tests
-    safep.plotting.x_convergence_plot__mutmut_70: no tests
-    safep.plotting.x_convergence_plot__mutmut_71: no tests
-    safep.plotting.x_convergence_plot__mutmut_72: no tests
-    safep.plotting.x_convergence_plot__mutmut_73: no tests
-    safep.plotting.x_convergence_plot__mutmut_74: no tests
-    safep.plotting.x_convergence_plot__mutmut_75: no tests
-    safep.plotting.x_convergence_plot__mutmut_76: no tests
-    safep.plotting.x_convergence_plot__mutmut_77: no tests
-    safep.plotting.x_convergence_plot__mutmut_78: no tests
-    safep.plotting.x_convergence_plot__mutmut_79: no tests
-    safep.plotting.x_convergence_plot__mutmut_80: no tests
-    safep.plotting.x_convergence_plot__mutmut_81: no tests
-    safep.plotting.x_convergence_plot__mutmut_82: no tests
-    safep.plotting.x_convergence_plot__mutmut_83: no tests
-    safep.plotting.x_convergence_plot__mutmut_84: no tests
-    safep.plotting.x_convergence_plot__mutmut_85: no tests
-    safep.plotting.x_convergence_plot__mutmut_86: no tests
-    safep.plotting.x_convergence_plot__mutmut_87: no tests
-    safep.plotting.x_convergence_plot__mutmut_88: no tests
-    safep.plotting.x_convergence_plot__mutmut_89: no tests
-    safep.plotting.x_convergence_plot__mutmut_90: no tests
-    safep.plotting.x_convergence_plot__mutmut_91: no tests
-    safep.plotting.x_convergence_plot__mutmut_92: no tests
-    safep.plotting.x_convergence_plot__mutmut_93: no tests
-    safep.plotting.x_convergence_plot__mutmut_94: no tests
-    safep.plotting.x_convergence_plot__mutmut_95: no tests
-    safep.plotting.x_convergence_plot__mutmut_96: no tests
-    safep.plotting.x_convergence_plot__mutmut_97: no tests
-    safep.plotting.x_convergence_plot__mutmut_98: no tests
-    safep.plotting.x_convergence_plot__mutmut_99: no tests
-    safep.plotting.x_convergence_plot__mutmut_100: no tests
-    safep.plotting.x_convergence_plot__mutmut_101: no tests
-    safep.plotting.x_convergence_plot__mutmut_102: no tests
-    safep.plotting.x_convergence_plot__mutmut_103: no tests
-    safep.plotting.x_convergence_plot__mutmut_104: no tests
-    safep.plotting.x_convergence_plot__mutmut_105: no tests
-    safep.plotting.x_convergence_plot__mutmut_106: no tests
-    safep.plotting.x_convergence_plot__mutmut_107: no tests
-    safep.plotting.x_convergence_plot__mutmut_108: no tests
-    safep.plotting.x_convergence_plot__mutmut_109: no tests
-    safep.plotting.x_convergence_plot__mutmut_110: no tests
-    safep.plotting.x_convergence_plot__mutmut_111: no tests
-    safep.plotting.x_convergence_plot__mutmut_112: no tests
-    safep.plotting.x_convergence_plot__mutmut_113: no tests
-    safep.plotting.x_convergence_plot__mutmut_114: no tests
-    safep.plotting.x_convergence_plot__mutmut_115: no tests
-    safep.plotting.x_convergence_plot__mutmut_116: no tests
-    safep.plotting.x_convergence_plot__mutmut_117: no tests
-    safep.plotting.x_convergence_plot__mutmut_118: no tests
-    safep.plotting.x_convergence_plot__mutmut_119: no tests
-    safep.plotting.x_convergence_plot__mutmut_120: no tests
-    safep.plotting.x_convergence_plot__mutmut_121: no tests
-    safep.plotting.x_convergence_plot__mutmut_122: no tests
-    safep.plotting.x_convergence_plot__mutmut_123: no tests
-    safep.plotting.x_convergence_plot__mutmut_124: no tests
-    safep.plotting.x_convergence_plot__mutmut_125: no tests
-    safep.plotting.x_convergence_plot__mutmut_126: no tests
-    safep.plotting.x_convergence_plot__mutmut_127: no tests
-    safep.plotting.x_convergence_plot__mutmut_128: no tests
-    safep.plotting.x_convergence_plot__mutmut_129: no tests
-    safep.plotting.x_convergence_plot__mutmut_130: no tests
-    safep.plotting.x_convergence_plot__mutmut_131: no tests
-    safep.plotting.x_convergence_plot__mutmut_132: no tests
-    safep.plotting.x_convergence_plot__mutmut_133: no tests
-    safep.plotting.x_convergence_plot__mutmut_134: no tests
-    safep.plotting.x_convergence_plot__mutmut_135: no tests
-    safep.plotting.x_convergence_plot__mutmut_136: no tests
-    safep.plotting.x_convergence_plot__mutmut_137: no tests
-    safep.plotting.x_convergence_plot__mutmut_138: no tests
-    safep.plotting.x_convergence_plot__mutmut_139: no tests
-    safep.plotting.x_convergence_plot__mutmut_140: no tests
-    safep.plotting.x_convergence_plot__mutmut_141: no tests
-    safep.plotting.x_convergence_plot__mutmut_142: no tests
-    safep.plotting.x_convergence_plot__mutmut_143: no tests
-    safep.plotting.x_convergence_plot__mutmut_144: no tests
-    safep.plotting.x_convergence_plot__mutmut_145: no tests
-    safep.plotting.x_convergence_plot__mutmut_146: no tests
-    safep.plotting.x_convergence_plot__mutmut_147: no tests
-    safep.plotting.x_convergence_plot__mutmut_148: no tests
-    safep.plotting.x_convergence_plot__mutmut_149: no tests
-    safep.plotting.x_convergence_plot__mutmut_150: no tests
-    safep.plotting.x_convergence_plot__mutmut_151: no tests
-    safep.plotting.x_convergence_plot__mutmut_152: no tests
-    safep.plotting.x_convergence_plot__mutmut_153: no tests
-    safep.plotting.x_convergence_plot__mutmut_154: no tests
-    safep.plotting.x_convergence_plot__mutmut_155: no tests
-    safep.plotting.x_convergence_plot__mutmut_156: no tests
-    safep.plotting.x_convergence_plot__mutmut_157: no tests
-    safep.plotting.x_convergence_plot__mutmut_158: no tests
-    safep.plotting.x_convergence_plot__mutmut_159: no tests
-    safep.plotting.x_convergence_plot__mutmut_160: no tests
-    safep.plotting.x_convergence_plot__mutmut_161: no tests
-    safep.plotting.x_convergence_plot__mutmut_162: no tests
-    safep.plotting.x_convergence_plot__mutmut_163: no tests
-    safep.plotting.x_convergence_plot__mutmut_164: no tests
-    safep.plotting.x_convergence_plot__mutmut_165: no tests
-    safep.plotting.x_convergence_plot__mutmut_166: no tests
-    safep.plotting.x_convergence_plot__mutmut_167: no tests
-    safep.plotting.x_convergence_plot__mutmut_168: no tests
-    safep.plotting.x_convergence_plot__mutmut_169: no tests
-    safep.plotting.x_convergence_plot__mutmut_170: no tests
-    safep.plotting.x_convergence_plot__mutmut_171: no tests
-    safep.plotting.x_convergence_plot__mutmut_172: no tests
-    safep.plotting.x_convergence_plot__mutmut_173: no tests
-    safep.plotting.x_convergence_plot__mutmut_174: no tests
-    safep.plotting.x_convergence_plot__mutmut_175: no tests
-    safep.plotting.x_convergence_plot__mutmut_176: no tests
-    safep.plotting.x_convergence_plot__mutmut_177: no tests
-    safep.plotting.x_convergence_plot__mutmut_178: no tests
-    safep.plotting.x_convergence_plot__mutmut_179: no tests
-    safep.plotting.x_convergence_plot__mutmut_180: no tests
-    safep.plotting.x_convergence_plot__mutmut_181: no tests
-    safep.plotting.x_convergence_plot__mutmut_182: no tests
-    safep.plotting.x_convergence_plot__mutmut_183: no tests
-    safep.plotting.x_convergence_plot__mutmut_184: no tests
-    safep.plotting.x_convergence_plot__mutmut_185: no tests
-    safep.plotting.x_convergence_plot__mutmut_186: no tests
-    safep.plotting.x_convergence_plot__mutmut_187: no tests
-    safep.plotting.x_convergence_plot__mutmut_188: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_1: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_2: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_3: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_4: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_5: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_6: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_7: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_8: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_9: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_10: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_11: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_12: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_13: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_14: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_15: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_16: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_17: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_18: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_19: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_20: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_21: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_22: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_23: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_24: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_25: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_26: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_27: no tests
-    safep.plotting.x_fb_discrepancy_plot__mutmut_28: no tests
-    safep.plotting.x_fb_discrepancy_hist__mutmut_1: no tests
-    safep.plotting.x_fb_discrepancy_hist__mutmut_2: no tests
-    safep.plotting.x_fb_discrepancy_hist__mutmut_3: no tests
-    safep.plotting.x_fb_discrepancy_hist__mutmut_4: no tests
-    safep.plotting.x_fb_discrepancy_hist__mutmut_5: no tests
-    safep.plotting.x_fb_discrepancy_hist__mutmut_6: no tests
-    safep.plotting.x_fb_discrepancy_hist__mutmut_7: no tests
-    safep.plotting.x_fb_discrepancy_hist__mutmut_8: no tests
-    safep.plotting.x_fb_discrepancy_hist__mutmut_9: no tests
-    safep.plotting.x_fb_discrepancy_hist__mutmut_10: no tests
-    safep.plotting.x_fb_discrepancy_hist__mutmut_11: no tests
-    safep.plotting.x_fb_discrepancy_hist__mutmut_12: no tests
-    safep.plotting.x_fb_discrepancy_hist__mutmut_13: no tests
-    safep.plotting.x_fb_discrepancy_hist__mutmut_14: no tests
-    safep.plotting.x_fb_discrepancy_hist__mutmut_15: no tests
-    safep.plotting.x_plot_general__mutmut_1: no tests
-    safep.plotting.x_plot_general__mutmut_2: no tests
-    safep.plotting.x_plot_general__mutmut_3: no tests
-    safep.plotting.x_plot_general__mutmut_4: no tests
-    safep.plotting.x_plot_general__mutmut_5: no tests
-    safep.plotting.x_plot_general__mutmut_6: no tests
-    safep.plotting.x_plot_general__mutmut_7: no tests
-    safep.plotting.x_plot_general__mutmut_8: no tests
-    safep.plotting.x_plot_general__mutmut_9: no tests
-    safep.plotting.x_plot_general__mutmut_10: no tests
-    safep.plotting.x_plot_general__mutmut_11: no tests
-    safep.plotting.x_plot_general__mutmut_12: no tests
-    safep.plotting.x_plot_general__mutmut_13: no tests
-    safep.plotting.x_plot_general__mutmut_14: no tests
-    safep.plotting.x_plot_general__mutmut_15: no tests
-    safep.plotting.x_plot_general__mutmut_16: no tests
-    safep.plotting.x_plot_general__mutmut_17: no tests
-    safep.plotting.x_plot_general__mutmut_18: no tests
-    safep.plotting.x_plot_general__mutmut_19: no tests
-    safep.plotting.x_plot_general__mutmut_20: no tests
-    safep.plotting.x_plot_general__mutmut_21: no tests
-    safep.plotting.x_plot_general__mutmut_22: no tests
-    safep.plotting.x_plot_general__mutmut_23: no tests
-    safep.plotting.x_plot_general__mutmut_24: no tests
-    safep.plotting.x_plot_general__mutmut_25: no tests
-    safep.plotting.x_plot_general__mutmut_26: no tests
-    safep.plotting.x_plot_general__mutmut_27: no tests
-    safep.plotting.x_plot_general__mutmut_28: no tests
-    safep.plotting.x_plot_general__mutmut_29: no tests
-    safep.plotting.x_plot_general__mutmut_30: no tests
-    safep.plotting.x_plot_general__mutmut_31: no tests
-    safep.plotting.x_plot_general__mutmut_32: no tests
-    safep.plotting.x_plot_general__mutmut_33: no tests
-    safep.plotting.x_plot_general__mutmut_34: no tests
-    safep.plotting.x_plot_general__mutmut_35: no tests
-    safep.plotting.x_plot_general__mutmut_36: no tests
-    safep.plotting.x_plot_general__mutmut_37: no tests
-    safep.plotting.x_plot_general__mutmut_38: no tests
-    safep.plotting.x_plot_general__mutmut_39: no tests
-    safep.plotting.x_plot_general__mutmut_40: no tests
-    safep.plotting.x_plot_general__mutmut_41: no tests
-    safep.plotting.x_plot_general__mutmut_42: no tests
-    safep.plotting.x_plot_general__mutmut_43: no tests
-    safep.plotting.x_plot_general__mutmut_44: no tests
-    safep.plotting.x_plot_general__mutmut_45: no tests
-    safep.plotting.x_plot_general__mutmut_46: no tests
-    safep.plotting.x_plot_general__mutmut_47: no tests
-    safep.plotting.x_plot_general__mutmut_48: no tests
-    safep.plotting.x_plot_general__mutmut_49: no tests
-    safep.plotting.x_plot_general__mutmut_50: no tests
-    safep.plotting.x_plot_general__mutmut_51: no tests
-    safep.plotting.x_plot_general__mutmut_52: no tests
-    safep.plotting.x_plot_general__mutmut_53: no tests
-    safep.plotting.x_plot_general__mutmut_54: no tests
-    safep.plotting.x_plot_general__mutmut_55: no tests
-    safep.plotting.x_plot_general__mutmut_56: no tests
-    safep.plotting.x_plot_general__mutmut_57: no tests
-    safep.plotting.x_plot_general__mutmut_58: no tests
-    safep.plotting.x_plot_general__mutmut_59: no tests
-    safep.plotting.x_plot_general__mutmut_60: no tests
-    safep.plotting.x_plot_general__mutmut_61: no tests
-    safep.plotting.x_plot_general__mutmut_62: no tests
-    safep.plotting.x_plot_general__mutmut_63: no tests
-    safep.plotting.x_plot_general__mutmut_64: no tests
-    safep.plotting.x_plot_general__mutmut_65: no tests
-    safep.plotting.x_plot_general__mutmut_66: no tests
-    safep.plotting.x_plot_general__mutmut_67: no tests
-    safep.plotting.x_plot_general__mutmut_68: no tests
-    safep.plotting.x_plot_general__mutmut_69: no tests
-    safep.plotting.x_plot_general__mutmut_70: no tests
-    safep.plotting.x_plot_general__mutmut_71: no tests
-    safep.plotting.x_plot_general__mutmut_72: no tests
-    safep.plotting.x_plot_general__mutmut_73: no tests
-    safep.plotting.x_plot_general__mutmut_74: no tests
-    safep.plotting.x_plot_general__mutmut_75: no tests
-    safep.plotting.x_plot_general__mutmut_76: no tests
-    safep.plotting.x_plot_general__mutmut_77: no tests
-    safep.plotting.x_plot_general__mutmut_78: no tests
-    safep.plotting.x_plot_general__mutmut_79: no tests
-    safep.plotting.x_plot_general__mutmut_80: no tests
-    safep.plotting.x_plot_general__mutmut_81: no tests
-    safep.plotting.x_plot_general__mutmut_82: no tests
-    safep.plotting.x_plot_general__mutmut_83: no tests
-    safep.plotting.x_plot_general__mutmut_84: no tests
-    safep.plotting.x_plot_general__mutmut_85: no tests
-    safep.plotting.x_plot_general__mutmut_86: no tests
-    safep.plotting.x_plot_general__mutmut_87: no tests
-    safep.plotting.x_plot_general__mutmut_88: no tests
-    safep.plotting.x_plot_general__mutmut_89: no tests
-    safep.plotting.x_plot_general__mutmut_90: no tests
-    safep.plotting.x_plot_general__mutmut_91: no tests
-    safep.plotting.x_plot_general__mutmut_92: no tests
-    safep.plotting.x_plot_general__mutmut_93: no tests
-    safep.plotting.x_plot_general__mutmut_94: no tests
-    safep.plotting.x_plot_general__mutmut_95: no tests
-    safep.plotting.x_plot_general__mutmut_96: no tests
-    safep.plotting.x_plot_general__mutmut_97: no tests
-    safep.plotting.x_plot_general__mutmut_98: no tests
-    safep.plotting.x_plot_general__mutmut_99: no tests
-    safep.plotting.x_plot_general__mutmut_100: no tests
-    safep.plotting.x_plot_general__mutmut_101: no tests
-    safep.plotting.x_plot_general__mutmut_102: no tests
-    safep.plotting.x_plot_general__mutmut_103: no tests
-    safep.plotting.x_plot_general__mutmut_104: no tests
-    safep.plotting.x_plot_general__mutmut_105: no tests
-    safep.plotting.x_plot_general__mutmut_106: no tests
-    safep.plotting.x_plot_general__mutmut_107: no tests
-    safep.plotting.x_plot_general__mutmut_108: no tests
-    safep.plotting.x_plot_general__mutmut_109: no tests
-    safep.plotting.x_plot_general__mutmut_110: no tests
-    safep.plotting.x_plot_general__mutmut_111: no tests
-    safep.plotting.x_plot_general__mutmut_112: no tests
-    safep.plotting.x_plot_general__mutmut_113: no tests
-    safep.plotting.x_plot_general__mutmut_114: no tests
-    safep.plotting.x_plot_general__mutmut_115: no tests
-    safep.plotting.x_plot_general__mutmut_116: no tests
-    safep.plotting.x_plot_general__mutmut_117: no tests
-    safep.plotting.x_plot_general__mutmut_118: no tests
-    safep.plotting.x_plot_general__mutmut_119: no tests
-    safep.plotting.x_plot_general__mutmut_120: no tests
-    safep.plotting.x_plot_general__mutmut_121: no tests
-    safep.plotting.x_plot_general__mutmut_122: no tests
-    safep.plotting.x_plot_general__mutmut_123: no tests
-    safep.plotting.x_plot_general__mutmut_124: no tests
-    safep.plotting.x_plot_general__mutmut_125: no tests
-    safep.plotting.x_plot_general__mutmut_126: no tests
-    safep.plotting.x_plot_general__mutmut_127: no tests
-    safep.plotting.x_plot_general__mutmut_128: no tests
-    safep.plotting.x_plot_general__mutmut_129: no tests
-    safep.plotting.x_plot_general__mutmut_130: no tests
-    safep.plotting.x_plot_general__mutmut_131: no tests
-    safep.plotting.x_plot_general__mutmut_132: no tests
-    safep.plotting.x_plot_general__mutmut_133: no tests
-    safep.plotting.x_plot_general__mutmut_134: no tests
-    safep.plotting.x_plot_general__mutmut_135: no tests
-    safep.plotting.x_plot_general__mutmut_136: no tests
-    safep.plotting.x_plot_general__mutmut_137: no tests
-    safep.plotting.x_plot_general__mutmut_138: no tests
-    safep.plotting.x_plot_general__mutmut_139: no tests
-    safep.plotting.x_plot_general__mutmut_140: no tests
-    safep.plotting.x_plot_general__mutmut_141: no tests
-    safep.plotting.x_plot_general__mutmut_142: no tests
-    safep.plotting.x_plot_general__mutmut_143: no tests
-    safep.plotting.x_plot_general__mutmut_144: no tests
-    safep.plotting.x_plot_general__mutmut_145: no tests
-    safep.plotting.x_plot_general__mutmut_146: no tests
-    safep.plotting.x_plot_general__mutmut_147: no tests
-    safep.plotting.x_plot_general__mutmut_148: no tests
-    safep.plotting.x_plot_general__mutmut_149: no tests
-    safep.plotting.x_plot_general__mutmut_150: no tests
-    safep.plotting.x_plot_general__mutmut_151: no tests
-    safep.plotting.x_plot_general__mutmut_152: no tests
-    safep.plotting.x_plot_general__mutmut_153: no tests
-    safep.plotting.x_plot_general__mutmut_154: no tests
-    safep.plotting.x_plot_general__mutmut_155: no tests
-    safep.plotting.x_plot_general__mutmut_156: no tests
-    safep.plotting.x_plot_general__mutmut_157: no tests
-    safep.plotting.x_plot_general__mutmut_158: no tests
-    safep.plotting.x_plot_general__mutmut_159: no tests
-    safep.plotting.x_plot_general__mutmut_160: no tests
-    safep.plotting.x_plot_general__mutmut_161: no tests
-    safep.plotting.x_plot_general__mutmut_162: no tests
-    safep.plotting.x_plot_general__mutmut_163: no tests
-    safep.plotting.x_plot_general__mutmut_164: no tests
-    safep.plotting.x_plot_general__mutmut_165: no tests
-    safep.plotting.x_plot_general__mutmut_166: no tests
-    safep.plotting.x_plot_general__mutmut_167: no tests
-    safep.plotting.x_plot_general__mutmut_168: no tests
-    safep.plotting.x_plot_general__mutmut_169: no tests
-    safep.plotting.x_plot_general__mutmut_170: no tests
-    safep.plotting.x_plot_general__mutmut_171: no tests
-    safep.plotting.x_plot_general__mutmut_172: no tests
-    safep.plotting.x_plot_general__mutmut_173: no tests
-    safep.plotting.x_plot_general__mutmut_174: no tests
-    safep.plotting.x_plot_general__mutmut_175: no tests
-    safep.plotting.x_plot_general__mutmut_176: no tests
-    safep.plotting.x_plot_general__mutmut_177: no tests
-    safep.plotting.x_plot_general__mutmut_178: no tests
-    safep.plotting.x_plot_general__mutmut_179: no tests
-    safep.plotting.x_plot_general__mutmut_180: no tests
-    safep.plotting.x_plot_general__mutmut_181: no tests
-    safep.plotting.x_plot_general__mutmut_182: no tests
-    safep.plotting.x_plot_general__mutmut_183: no tests
-    safep.plotting.x_plot_general__mutmut_184: no tests
-    safep.plotting.x_plot_general__mutmut_185: no tests
-    safep.plotting.x_plot_general__mutmut_186: no tests
-    safep.plotting.x_plot_general__mutmut_187: no tests
-    safep.plotting.x_plot_general__mutmut_188: no tests
-    safep.plotting.x_plot_general__mutmut_189: no tests
-    safep.plotting.x_plot_general__mutmut_190: no tests
-    safep.plotting.x_plot_general__mutmut_191: no tests
-    safep.plotting.x_plot_general__mutmut_192: no tests
-    safep.plotting.x_plot_general__mutmut_193: no tests
-    safep.plotting.x_plot_general__mutmut_194: no tests
-    safep.plotting.x_plot_general__mutmut_195: no tests
-    safep.plotting.x_plot_general__mutmut_196: no tests
-    safep.plotting.x_plot_general__mutmut_197: no tests
-    safep.plotting.x_plot_general__mutmut_198: no tests
-    safep.plotting.x_plot_general__mutmut_199: no tests
-    safep.plotting.x_plot_general__mutmut_200: no tests
-    safep.plotting.x_plot_general__mutmut_201: no tests
-    safep.plotting.x_plot_general__mutmut_202: no tests
-    safep.plotting.x_plot_general__mutmut_203: no tests
-    safep.plotting.x_plot_general__mutmut_204: no tests
-    safep.plotting.x_plot_general__mutmut_205: no tests
-    safep.plotting.x_plot_general__mutmut_206: no tests
-    safep.plotting.x_plot_general__mutmut_207: no tests
-    safep.plotting.x_plot_general__mutmut_208: no tests
-    safep.plotting.x_plot_general__mutmut_209: no tests
-    safep.plotting.x_plot_general__mutmut_210: no tests
-    safep.plotting.x_plot_general__mutmut_211: no tests
-    safep.plotting.x_plot_general__mutmut_212: no tests
-    safep.plotting.x_plot_general__mutmut_213: no tests
-    safep.plotting.x_plot_general__mutmut_214: no tests
-    safep.plotting.x_plot_general__mutmut_215: no tests
-    safep.plotting.x_plot_general__mutmut_216: no tests
-    safep.plotting.x_plot_general__mutmut_217: no tests
-    safep.plotting.x_plot_general__mutmut_218: no tests
-    safep.plotting.x_plot_general__mutmut_219: no tests
-    safep.plotting.x_plot_general__mutmut_220: no tests
-    safep.plotting.x_plot_general__mutmut_221: no tests
-    safep.plotting.x_plot_general__mutmut_222: no tests
-    safep.plotting.x_plot_general__mutmut_223: no tests
-    safep.plotting.x_plot_general__mutmut_224: no tests
-    safep.plotting.x_plot_general__mutmut_225: no tests
-    safep.plotting.x_plot_general__mutmut_226: no tests
-    safep.plotting.x_plot_general__mutmut_227: no tests
-    safep.plotting.x_plot_general__mutmut_228: no tests
-    safep.plotting.x_plot_general__mutmut_229: no tests
-    safep.plotting.x_plot_general__mutmut_230: no tests
-    safep.plotting.x_plot_general__mutmut_231: no tests
-    safep.plotting.x_plot_general__mutmut_232: no tests
-    safep.plotting.x_plot_general__mutmut_233: no tests
-    safep.plotting.x_plot_general__mutmut_234: no tests
-    safep.plotting.x_plot_general__mutmut_235: no tests
-    safep.plotting.x_plot_general__mutmut_236: no tests
-    safep.plotting.x_plot_general__mutmut_237: no tests
-    safep.plotting.x_plot_general__mutmut_238: no tests
-    safep.plotting.x_plot_general__mutmut_239: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_1: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_2: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_3: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_4: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_5: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_6: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_7: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_8: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_9: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_10: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_11: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_12: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_13: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_14: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_15: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_16: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_17: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_18: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_19: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_20: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_21: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_22: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_23: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_24: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_25: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_26: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_27: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_28: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_29: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_30: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_31: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_32: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_33: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_34: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_35: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_36: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_37: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_38: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_39: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_40: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_41: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_42: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_43: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_44: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_45: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_46: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_47: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_48: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_49: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_50: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_51: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_52: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_53: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_54: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_55: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_56: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_57: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_58: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_59: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_60: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_61: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_62: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_63: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_64: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_65: no tests
-    safep.plotting.x_add_hyst_textbox__mutmut_66: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_1: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_2: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_3: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_4: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_5: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_6: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_7: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_8: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_9: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_10: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_11: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_12: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_13: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_14: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_15: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_16: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_17: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_18: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_19: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_20: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_21: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_22: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_23: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_24: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_25: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_26: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_27: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_28: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_29: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_30: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_31: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_32: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_33: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_34: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_35: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_36: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_37: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_38: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_39: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_40: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_41: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_42: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_43: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_44: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_45: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_46: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_47: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_48: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_49: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_50: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_51: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_52: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_53: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_54: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_55: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_56: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_57: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_58: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_59: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_60: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_61: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_62: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_63: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_64: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_65: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_66: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_67: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_68: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_69: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_70: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_71: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_72: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_73: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_74: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_75: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_76: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_77: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_78: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_79: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_80: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_81: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_82: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_83: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_84: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_85: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_86: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_87: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_88: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_89: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_90: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_91: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_92: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_93: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_94: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_95: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_96: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_97: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_98: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_99: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_100: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_101: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_102: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_103: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_104: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_105: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_106: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_107: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_108: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_109: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_110: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_111: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_112: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_113: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_114: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_115: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_116: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_117: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_118: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_119: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_120: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_121: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_122: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_123: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_124: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_125: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_126: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_127: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_128: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_129: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_130: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_131: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_132: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_133: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_134: no tests
-    safep.plotting.x_plot_hysteresis__mutmut_135: no tests
+    safep.plotting.x_do_conv_plot__mutmut_3: survived
+    safep.plotting.x_do_conv_plot__mutmut_4: survived
+    safep.plotting.x_do_conv_plot__mutmut_5: survived
+    safep.plotting.x_do_conv_plot__mutmut_6: survived
+    safep.plotting.x_do_conv_plot__mutmut_7: survived
+    safep.plotting.x_do_conv_plot__mutmut_8: survived
+    safep.plotting.x_do_conv_plot__mutmut_9: survived
+    safep.plotting.x_do_conv_plot__mutmut_10: survived
+    safep.plotting.x_do_conv_plot__mutmut_13: survived
+    safep.plotting.x_do_conv_plot__mutmut_14: survived
+    safep.plotting.x_do_conv_plot__mutmut_15: survived
+    safep.plotting.x_do_conv_plot__mutmut_16: survived
+    safep.plotting.x_do_conv_plot__mutmut_17: survived
+    safep.plotting.x_do_conv_plot__mutmut_18: survived
+    safep.plotting.x_do_conv_plot__mutmut_19: survived
+    safep.plotting.x_do_conv_plot__mutmut_20: survived
+    safep.plotting.x_do_conv_plot__mutmut_21: survived
+    safep.plotting.x_do_conv_plot__mutmut_22: survived
+    safep.plotting.x_do_conv_plot__mutmut_23: survived
+    safep.plotting.x_do_conv_plot__mutmut_24: survived
+    safep.plotting.x_do_conv_plot__mutmut_25: survived
+    safep.plotting.x_do_conv_plot__mutmut_26: survived
+    safep.plotting.x_convergence_plot__mutmut_2: survived
+    safep.plotting.x_convergence_plot__mutmut_4: survived
+    safep.plotting.x_convergence_plot__mutmut_5: survived
+    safep.plotting.x_convergence_plot__mutmut_6: survived
+    safep.plotting.x_convergence_plot__mutmut_7: survived
+    safep.plotting.x_convergence_plot__mutmut_8: survived
+    safep.plotting.x_convergence_plot__mutmut_9: survived
+    safep.plotting.x_convergence_plot__mutmut_11: survived
+    safep.plotting.x_convergence_plot__mutmut_12: survived
+    safep.plotting.x_convergence_plot__mutmut_13: survived
+    safep.plotting.x_convergence_plot__mutmut_14: survived
+    safep.plotting.x_convergence_plot__mutmut_15: survived
+    safep.plotting.x_convergence_plot__mutmut_17: survived
+    safep.plotting.x_convergence_plot__mutmut_18: survived
+    safep.plotting.x_convergence_plot__mutmut_19: survived
+    safep.plotting.x_convergence_plot__mutmut_20: survived
+    safep.plotting.x_convergence_plot__mutmut_21: survived
+    safep.plotting.x_convergence_plot__mutmut_25: survived
+    safep.plotting.x_convergence_plot__mutmut_26: survived
+    safep.plotting.x_convergence_plot__mutmut_27: survived
+    safep.plotting.x_convergence_plot__mutmut_28: survived
+    safep.plotting.x_convergence_plot__mutmut_29: survived
+    safep.plotting.x_convergence_plot__mutmut_30: survived
+    safep.plotting.x_convergence_plot__mutmut_31: survived
+    safep.plotting.x_convergence_plot__mutmut_32: survived
+    safep.plotting.x_convergence_plot__mutmut_33: survived
+    safep.plotting.x_convergence_plot__mutmut_35: survived
+    safep.plotting.x_convergence_plot__mutmut_44: survived
+    safep.plotting.x_convergence_plot__mutmut_49: survived
+    safep.plotting.x_convergence_plot__mutmut_50: survived
+    safep.plotting.x_convergence_plot__mutmut_53: survived
+    safep.plotting.x_convergence_plot__mutmut_58: survived
+    safep.plotting.x_convergence_plot__mutmut_66: survived
+    safep.plotting.x_convergence_plot__mutmut_71: survived
+    safep.plotting.x_convergence_plot__mutmut_72: survived
+    safep.plotting.x_convergence_plot__mutmut_75: survived
+    safep.plotting.x_convergence_plot__mutmut_80: survived
+    safep.plotting.x_convergence_plot__mutmut_85: survived
+    safep.plotting.x_convergence_plot__mutmut_86: survived
+    safep.plotting.x_convergence_plot__mutmut_88: survived
+    safep.plotting.x_convergence_plot__mutmut_90: survived
+    safep.plotting.x_convergence_plot__mutmut_91: survived
+    safep.plotting.x_convergence_plot__mutmut_93: survived
+    safep.plotting.x_convergence_plot__mutmut_94: survived
+    safep.plotting.x_convergence_plot__mutmut_95: survived
+    safep.plotting.x_convergence_plot__mutmut_96: survived
+    safep.plotting.x_convergence_plot__mutmut_97: survived
+    safep.plotting.x_convergence_plot__mutmut_98: survived
+    safep.plotting.x_convergence_plot__mutmut_99: survived
+    safep.plotting.x_convergence_plot__mutmut_100: survived
+    safep.plotting.x_convergence_plot__mutmut_101: survived
+    safep.plotting.x_convergence_plot__mutmut_102: survived
+    safep.plotting.x_convergence_plot__mutmut_103: survived
+    safep.plotting.x_convergence_plot__mutmut_104: survived
+    safep.plotting.x_convergence_plot__mutmut_105: survived
+    safep.plotting.x_convergence_plot__mutmut_106: survived
+    safep.plotting.x_convergence_plot__mutmut_107: survived
+    safep.plotting.x_convergence_plot__mutmut_112: survived
+    safep.plotting.x_convergence_plot__mutmut_117: survived
+    safep.plotting.x_convergence_plot__mutmut_119: survived
+    safep.plotting.x_convergence_plot__mutmut_120: survived
+    safep.plotting.x_convergence_plot__mutmut_121: survived
+    safep.plotting.x_convergence_plot__mutmut_122: survived
+    safep.plotting.x_convergence_plot__mutmut_123: survived
+    safep.plotting.x_convergence_plot__mutmut_124: survived
+    safep.plotting.x_convergence_plot__mutmut_126: survived
+    safep.plotting.x_convergence_plot__mutmut_129: survived
+    safep.plotting.x_convergence_plot__mutmut_130: survived
+    safep.plotting.x_convergence_plot__mutmut_131: survived
+    safep.plotting.x_convergence_plot__mutmut_132: survived
+    safep.plotting.x_convergence_plot__mutmut_133: survived
+    safep.plotting.x_convergence_plot__mutmut_136: survived
+    safep.plotting.x_convergence_plot__mutmut_144: survived
+    safep.plotting.x_convergence_plot__mutmut_145: survived
+    safep.plotting.x_convergence_plot__mutmut_146: survived
+    safep.plotting.x_convergence_plot__mutmut_147: survived
+    safep.plotting.x_convergence_plot__mutmut_148: survived
+    safep.plotting.x_convergence_plot__mutmut_149: survived
+    safep.plotting.x_convergence_plot__mutmut_150: survived
+    safep.plotting.x_convergence_plot__mutmut_151: survived
+    safep.plotting.x_convergence_plot__mutmut_152: survived
+    safep.plotting.x_convergence_plot__mutmut_153: survived
+    safep.plotting.x_convergence_plot__mutmut_154: survived
+    safep.plotting.x_convergence_plot__mutmut_155: survived
+    safep.plotting.x_convergence_plot__mutmut_156: survived
+    safep.plotting.x_convergence_plot__mutmut_159: survived
+    safep.plotting.x_convergence_plot__mutmut_160: survived
+    safep.plotting.x_convergence_plot__mutmut_161: survived
+    safep.plotting.x_convergence_plot__mutmut_162: survived
+    safep.plotting.x_convergence_plot__mutmut_163: survived
+    safep.plotting.x_convergence_plot__mutmut_164: survived
+    safep.plotting.x_convergence_plot__mutmut_165: survived
+    safep.plotting.x_convergence_plot__mutmut_166: survived
+    safep.plotting.x_convergence_plot__mutmut_167: survived
+    safep.plotting.x_convergence_plot__mutmut_168: survived
+    safep.plotting.x_convergence_plot__mutmut_169: survived
+    safep.plotting.x_convergence_plot__mutmut_170: survived
+    safep.plotting.x_convergence_plot__mutmut_172: survived
+    safep.plotting.x_convergence_plot__mutmut_173: survived
+    safep.plotting.x_convergence_plot__mutmut_174: survived
+    safep.plotting.x_convergence_plot__mutmut_176: survived
+    safep.plotting.x_convergence_plot__mutmut_178: survived
+    safep.plotting.x_convergence_plot__mutmut_182: survived
+    safep.plotting.x_convergence_plot__mutmut_183: survived
+    safep.plotting.x_convergence_plot__mutmut_185: survived
+    safep.plotting.x_convergence_plot__mutmut_186: survived
+    safep.plotting.x_convergence_plot__mutmut_187: survived
+    safep.plotting.x_convergence_plot__mutmut_188: survived
+    safep.plotting.x_fb_discrepancy_plot__mutmut_2: survived
+    safep.plotting.x_fb_discrepancy_plot__mutmut_3: survived
+    safep.plotting.x_fb_discrepancy_plot__mutmut_4: survived
+    safep.plotting.x_fb_discrepancy_plot__mutmut_5: survived
+    safep.plotting.x_fb_discrepancy_plot__mutmut_9: survived
+    safep.plotting.x_fb_discrepancy_plot__mutmut_10: survived
+    safep.plotting.x_fb_discrepancy_plot__mutmut_12: survived
+    safep.plotting.x_fb_discrepancy_plot__mutmut_14: survived
+    safep.plotting.x_fb_discrepancy_plot__mutmut_15: survived
+    safep.plotting.x_fb_discrepancy_plot__mutmut_16: survived
+    safep.plotting.x_fb_discrepancy_plot__mutmut_21: survived
+    safep.plotting.x_fb_discrepancy_plot__mutmut_22: survived
+    safep.plotting.x_fb_discrepancy_plot__mutmut_23: survived
+    safep.plotting.x_fb_discrepancy_plot__mutmut_24: survived
+    safep.plotting.x_fb_discrepancy_plot__mutmut_25: survived
+    safep.plotting.x_fb_discrepancy_plot__mutmut_26: survived
+    safep.plotting.x_fb_discrepancy_plot__mutmut_27: survived
+    safep.plotting.x_fb_discrepancy_plot__mutmut_28: survived
+    safep.plotting.x_fb_discrepancy_hist__mutmut_2: survived
+    safep.plotting.x_fb_discrepancy_hist__mutmut_4: survived
+    safep.plotting.x_fb_discrepancy_hist__mutmut_5: survived
+    safep.plotting.x_fb_discrepancy_hist__mutmut_6: survived
+    safep.plotting.x_fb_discrepancy_hist__mutmut_7: survived
+    safep.plotting.x_fb_discrepancy_hist__mutmut_8: survived
+    safep.plotting.x_fb_discrepancy_hist__mutmut_9: survived
+    safep.plotting.x_fb_discrepancy_hist__mutmut_10: survived
+    safep.plotting.x_fb_discrepancy_hist__mutmut_11: survived
+    safep.plotting.x_plot_general__mutmut_1: segfault
+    safep.plotting.x_plot_general__mutmut_2: segfault
+    safep.plotting.x_plot_general__mutmut_3: segfault
+    safep.plotting.x_plot_general__mutmut_4: segfault
+    safep.plotting.x_plot_general__mutmut_5: segfault
+    safep.plotting.x_plot_general__mutmut_6: segfault
+    safep.plotting.x_plot_general__mutmut_7: segfault
+    safep.plotting.x_plot_general__mutmut_9: segfault
+    safep.plotting.x_plot_general__mutmut_10: segfault
+    safep.plotting.x_plot_general__mutmut_11: segfault
+    safep.plotting.x_plot_general__mutmut_17: segfault
+    safep.plotting.x_plot_general__mutmut_18: segfault
+    safep.plotting.x_plot_general__mutmut_19: segfault
+    safep.plotting.x_plot_general__mutmut_22: segfault
+    safep.plotting.x_plot_general__mutmut_23: segfault
+    safep.plotting.x_plot_general__mutmut_24: segfault
+    safep.plotting.x_plot_general__mutmut_33: segfault
+    safep.plotting.x_plot_general__mutmut_34: segfault
+    safep.plotting.x_plot_general__mutmut_38: segfault
+    safep.plotting.x_plot_general__mutmut_41: segfault
+    safep.plotting.x_plot_general__mutmut_42: segfault
+    safep.plotting.x_plot_general__mutmut_43: segfault
+    safep.plotting.x_plot_general__mutmut_44: segfault
+    safep.plotting.x_plot_general__mutmut_47: segfault
+    safep.plotting.x_plot_general__mutmut_48: segfault
+    safep.plotting.x_plot_general__mutmut_49: segfault
+    safep.plotting.x_plot_general__mutmut_50: segfault
+    safep.plotting.x_plot_general__mutmut_51: segfault
+    safep.plotting.x_plot_general__mutmut_52: segfault
+    safep.plotting.x_plot_general__mutmut_53: segfault
+    safep.plotting.x_plot_general__mutmut_54: segfault
+    safep.plotting.x_plot_general__mutmut_55: segfault
+    safep.plotting.x_plot_general__mutmut_56: segfault
+    safep.plotting.x_plot_general__mutmut_57: segfault
+    safep.plotting.x_plot_general__mutmut_59: segfault
+    safep.plotting.x_plot_general__mutmut_60: segfault
+    safep.plotting.x_plot_general__mutmut_61: segfault
+    safep.plotting.x_plot_general__mutmut_62: segfault
+    safep.plotting.x_plot_general__mutmut_63: segfault
+    safep.plotting.x_plot_general__mutmut_64: segfault
+    safep.plotting.x_plot_general__mutmut_65: segfault
+    safep.plotting.x_plot_general__mutmut_66: segfault
+    safep.plotting.x_plot_general__mutmut_67: segfault
+    safep.plotting.x_plot_general__mutmut_68: segfault
+    safep.plotting.x_plot_general__mutmut_69: segfault
+    safep.plotting.x_plot_general__mutmut_70: segfault
+    safep.plotting.x_plot_general__mutmut_71: segfault
+    safep.plotting.x_plot_general__mutmut_72: segfault
+    safep.plotting.x_plot_general__mutmut_73: segfault
+    safep.plotting.x_plot_general__mutmut_74: segfault
+    safep.plotting.x_plot_general__mutmut_75: segfault
+    safep.plotting.x_plot_general__mutmut_76: segfault
+    safep.plotting.x_plot_general__mutmut_77: segfault
+    safep.plotting.x_plot_general__mutmut_78: segfault
+    safep.plotting.x_plot_general__mutmut_79: segfault
+    safep.plotting.x_plot_general__mutmut_80: segfault
+    safep.plotting.x_plot_general__mutmut_81: segfault
+    safep.plotting.x_plot_general__mutmut_82: segfault
+    safep.plotting.x_plot_general__mutmut_83: segfault
+    safep.plotting.x_plot_general__mutmut_86: segfault
+    safep.plotting.x_plot_general__mutmut_87: segfault
+    safep.plotting.x_plot_general__mutmut_88: segfault
+    safep.plotting.x_plot_general__mutmut_89: segfault
+    safep.plotting.x_plot_general__mutmut_90: segfault
+    safep.plotting.x_plot_general__mutmut_91: segfault
+    safep.plotting.x_plot_general__mutmut_92: segfault
+    safep.plotting.x_plot_general__mutmut_93: segfault
+    safep.plotting.x_plot_general__mutmut_94: segfault
+    safep.plotting.x_plot_general__mutmut_95: segfault
+    safep.plotting.x_plot_general__mutmut_96: segfault
+    safep.plotting.x_plot_general__mutmut_97: segfault
+    safep.plotting.x_plot_general__mutmut_98: segfault
+    safep.plotting.x_plot_general__mutmut_101: segfault
+    safep.plotting.x_plot_general__mutmut_102: segfault
+    safep.plotting.x_plot_general__mutmut_103: segfault
+    safep.plotting.x_plot_general__mutmut_104: segfault
+    safep.plotting.x_plot_general__mutmut_105: segfault
+    safep.plotting.x_plot_general__mutmut_106: segfault
+    safep.plotting.x_plot_general__mutmut_107: segfault
+    safep.plotting.x_plot_general__mutmut_108: segfault
+    safep.plotting.x_plot_general__mutmut_109: segfault
+    safep.plotting.x_plot_general__mutmut_110: segfault
+    safep.plotting.x_plot_general__mutmut_111: segfault
+    safep.plotting.x_plot_general__mutmut_112: segfault
+    safep.plotting.x_plot_general__mutmut_113: segfault
+    safep.plotting.x_plot_general__mutmut_115: segfault
+    safep.plotting.x_plot_general__mutmut_116: segfault
+    safep.plotting.x_plot_general__mutmut_117: segfault
+    safep.plotting.x_plot_general__mutmut_120: segfault
+    safep.plotting.x_plot_general__mutmut_121: segfault
+    safep.plotting.x_plot_general__mutmut_122: segfault
+    safep.plotting.x_plot_general__mutmut_123: segfault
+    safep.plotting.x_plot_general__mutmut_124: segfault
+    safep.plotting.x_plot_general__mutmut_125: segfault
+    safep.plotting.x_plot_general__mutmut_126: segfault
+    safep.plotting.x_plot_general__mutmut_127: segfault
+    safep.plotting.x_plot_general__mutmut_128: segfault
+    safep.plotting.x_plot_general__mutmut_129: segfault
+    safep.plotting.x_plot_general__mutmut_130: segfault
+    safep.plotting.x_plot_general__mutmut_131: segfault
+    safep.plotting.x_plot_general__mutmut_132: segfault
+    safep.plotting.x_plot_general__mutmut_133: segfault
+    safep.plotting.x_plot_general__mutmut_134: segfault
+    safep.plotting.x_plot_general__mutmut_135: segfault
+    safep.plotting.x_plot_general__mutmut_138: segfault
+    safep.plotting.x_plot_general__mutmut_139: segfault
+    safep.plotting.x_plot_general__mutmut_140: segfault
+    safep.plotting.x_plot_general__mutmut_141: segfault
+    safep.plotting.x_plot_general__mutmut_145: segfault
+    safep.plotting.x_plot_general__mutmut_146: segfault
+    safep.plotting.x_plot_general__mutmut_147: segfault
+    safep.plotting.x_plot_general__mutmut_148: segfault
+    safep.plotting.x_plot_general__mutmut_149: segfault
+    safep.plotting.x_plot_general__mutmut_150: segfault
+    safep.plotting.x_plot_general__mutmut_151: segfault
+    safep.plotting.x_plot_general__mutmut_152: segfault
+    safep.plotting.x_plot_general__mutmut_153: segfault
+    safep.plotting.x_plot_general__mutmut_154: segfault
+    safep.plotting.x_plot_general__mutmut_157: segfault
+    safep.plotting.x_plot_general__mutmut_158: segfault
+    safep.plotting.x_plot_general__mutmut_162: segfault
+    safep.plotting.x_plot_general__mutmut_163: segfault
+    safep.plotting.x_plot_general__mutmut_164: segfault
+    safep.plotting.x_plot_general__mutmut_165: segfault
+    safep.plotting.x_plot_general__mutmut_166: segfault
+    safep.plotting.x_plot_general__mutmut_167: segfault
+    safep.plotting.x_plot_general__mutmut_168: segfault
+    safep.plotting.x_plot_general__mutmut_169: segfault
+    safep.plotting.x_plot_general__mutmut_170: segfault
+    safep.plotting.x_plot_general__mutmut_171: segfault
+    safep.plotting.x_plot_general__mutmut_172: segfault
+    safep.plotting.x_plot_general__mutmut_173: segfault
+    safep.plotting.x_plot_general__mutmut_177: segfault
+    safep.plotting.x_plot_general__mutmut_178: segfault
+    safep.plotting.x_plot_general__mutmut_179: segfault
+    safep.plotting.x_plot_general__mutmut_183: segfault
+    safep.plotting.x_plot_general__mutmut_184: segfault
+    safep.plotting.x_plot_general__mutmut_185: segfault
+    safep.plotting.x_plot_general__mutmut_186: segfault
+    safep.plotting.x_plot_general__mutmut_187: segfault
+    safep.plotting.x_plot_general__mutmut_188: segfault
+    safep.plotting.x_plot_general__mutmut_189: segfault
+    safep.plotting.x_plot_general__mutmut_190: segfault
+    safep.plotting.x_plot_general__mutmut_191: segfault
+    safep.plotting.x_plot_general__mutmut_192: segfault
+    safep.plotting.x_plot_general__mutmut_193: segfault
+    safep.plotting.x_plot_general__mutmut_194: segfault
+    safep.plotting.x_plot_general__mutmut_195: segfault
+    safep.plotting.x_plot_general__mutmut_196: segfault
+    safep.plotting.x_plot_general__mutmut_201: segfault
+    safep.plotting.x_plot_general__mutmut_202: segfault
+    safep.plotting.x_plot_general__mutmut_203: segfault
+    safep.plotting.x_plot_general__mutmut_204: segfault
+    safep.plotting.x_plot_general__mutmut_205: segfault
+    safep.plotting.x_plot_general__mutmut_206: segfault
+    safep.plotting.x_plot_general__mutmut_207: segfault
+    safep.plotting.x_plot_general__mutmut_208: segfault
+    safep.plotting.x_plot_general__mutmut_211: segfault
+    safep.plotting.x_plot_general__mutmut_212: segfault
+    safep.plotting.x_plot_general__mutmut_213: segfault
+    safep.plotting.x_plot_general__mutmut_214: segfault
+    safep.plotting.x_plot_general__mutmut_215: segfault
+    safep.plotting.x_plot_general__mutmut_216: segfault
+    safep.plotting.x_plot_general__mutmut_221: segfault
+    safep.plotting.x_plot_general__mutmut_222: segfault
+    safep.plotting.x_plot_general__mutmut_231: segfault
+    safep.plotting.x_plot_general__mutmut_232: segfault
+    safep.plotting.x_plot_general__mutmut_233: segfault
+    safep.plotting.x_plot_general__mutmut_234: segfault
+    safep.plotting.x_plot_general__mutmut_235: segfault
+    safep.plotting.x_plot_general__mutmut_236: segfault
+    safep.plotting.x_plot_general__mutmut_237: segfault
+    safep.plotting.x_plot_general__mutmut_238: segfault
+    safep.plotting.x_plot_general__mutmut_239: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_1: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_2: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_3: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_4: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_5: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_6: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_7: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_8: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_9: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_10: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_11: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_12: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_13: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_14: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_15: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_16: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_17: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_18: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_19: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_20: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_21: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_22: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_23: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_24: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_25: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_26: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_27: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_28: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_29: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_30: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_31: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_32: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_33: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_34: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_35: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_36: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_37: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_38: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_39: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_40: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_41: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_42: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_43: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_44: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_45: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_46: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_47: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_48: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_49: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_50: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_51: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_52: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_53: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_54: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_55: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_56: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_57: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_58: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_59: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_60: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_61: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_62: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_63: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_64: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_65: segfault
+    safep.plotting.x_add_hyst_textbox__mutmut_66: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_1: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_2: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_3: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_4: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_5: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_6: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_12: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_13: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_16: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_17: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_18: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_19: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_20: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_21: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_22: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_23: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_24: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_25: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_26: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_27: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_28: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_29: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_30: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_31: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_32: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_33: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_34: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_35: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_36: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_37: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_40: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_41: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_42: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_43: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_44: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_45: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_46: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_47: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_48: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_49: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_50: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_51: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_52: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_53: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_54: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_55: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_57: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_58: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_59: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_60: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_61: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_62: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_63: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_65: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_75: survived
+    safep.plotting.x_plot_hysteresis__mutmut_76: survived
+    safep.plotting.x_plot_hysteresis__mutmut_77: survived
+    safep.plotting.x_plot_hysteresis__mutmut_78: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_80: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_83: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_84: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_85: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_86: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_87: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_88: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_89: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_90: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_91: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_92: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_93: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_94: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_95: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_96: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_97: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_98: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_99: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_100: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_101: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_102: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_103: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_104: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_105: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_106: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_107: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_108: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_109: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_110: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_111: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_112: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_113: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_114: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_115: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_116: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_117: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_118: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_119: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_120: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_121: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_122: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_123: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_124: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_125: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_126: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_127: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_128: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_129: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_130: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_131: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_132: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_133: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_134: segfault
+    safep.plotting.x_plot_hysteresis__mutmut_135: segfault
     safep.plotting.x_plot_general_legacy__mutmut_1: no tests
     safep.plotting.x_plot_general_legacy__mutmut_2: no tests
     safep.plotting.x_plot_general_legacy__mutmut_3: no tests
@@ -1413,7 +1075,6 @@
     safep.plotting.x_plot_general_legacy__mutmut_287: no tests
     safep.RFEP_analysis.x_main__mutmut_9: survived
     safep.RFEP_analysis.x_main__mutmut_10: survived
-    safep.RFEP_analysis.x_main__mutmut_11: survived
     safep.RFEP_analysis.x_main__mutmut_49: survived
     safep.RFEP_analysis.x_get_precomputed_gradients__mutmut_11: survived
     safep.RFEP_analysis.x_get_precomputed_gradients__mutmut_13: survived
@@ -1426,13 +1087,9 @@
     safep.RFEP_analysis.x_get_precomputed_gradients__mutmut_21: survived
     safep.RFEP_analysis.x_get_precomputed_gradients__mutmut_22: survived
     safep.RFEP_analysis.x_get_precomputed_gradients__mutmut_24: survived
-    safep.RFEP_analysis.x_get_precomputed_gradients__mutmut_25: survived
-    safep.RFEP_analysis.x_get_precomputed_gradients__mutmut_28: survived
+    safep.RFEP_analysis.x_get_precomputed_gradients__mutmut_27: survived
     safep.RFEP_analysis.x_get_precomputed_gradients__mutmut_29: survived
-    safep.RFEP_analysis.x_get_precomputed_gradients__mutmut_30: survived
-    safep.RFEP_analysis.x_get_precomputed_gradients__mutmut_31: survived
     safep.RFEP_analysis.x_get_precomputed_gradients__mutmut_32: survived
-    safep.RFEP_analysis.x_get_precomputed_gradients__mutmut_33: survived
     safep.RFEP_analysis.x_get_precomputed_gradients__mutmut_34: survived
     safep.RFEP_analysis.x_get_precomputed_gradients__mutmut_35: survived
     safep.RFEP_analysis.x_get_precomputed_gradients__mutmut_36: survived
@@ -1446,15 +1103,16 @@
     safep.RFEP_analysis.x_get_colvar_column_names__mutmut_10: survived
     safep.RFEP_analysis.x_get_colvar_column_names__mutmut_19: survived
     safep.RFEP_analysis.x_read_and_sanitize_TI_data__mutmut_33: survived
-    safep.RFEP_analysis.x_read_and_sanitize_TI_data__mutmut_36: survived
     safep.RFEP_analysis.x_read_and_sanitize_TI_data__mutmut_39: survived
     safep.RFEP_analysis.x_read_and_sanitize_TI_data__mutmut_40: survived
-    safep.RFEP_analysis.x_read_and_sanitize_TI_data__mutmut_45: survived
+    safep.RFEP_analysis.x_read_and_sanitize_TI_data__mutmut_46: survived
     safep.RFEP_analysis.x_read_and_sanitize_TI_data__mutmut_57: survived
+    safep.RFEP_analysis.x_read_and_sanitize_TI_data__mutmut_62: survived
     safep.RFEP_analysis.x_print_TI_summary__mutmut_10: survived
+    safep.RFEP_analysis.x_print_TI_summary__mutmut_19: survived
     safep.RFEP_analysis.x_get_colvars_traj_filename__mutmut_3: survived
-    safep.RFEP_analysis.x_get_colvars_traj_filename__mutmut_4: survived
     safep.RFEP_analysis.x_get_colvars_traj_filename__mutmut_5: survived
+    safep.RFEP_analysis.x_get_colvars_traj_filename__mutmut_10: survived
     safep.RFEP_analysis.x_get_colvars_traj_filename__mutmut_11: survived
     safep.RFEP_analysis.x_get_colvars_traj_filename__mutmut_12: survived
     safep.RFEP_analysis.x_get_colvars_traj_filename__mutmut_13: survived
@@ -1463,8 +1121,8 @@
     safep.RFEP_analysis.x_get_colvars_traj_filename__mutmut_16: survived
     safep.RFEP_analysis.x_get_changing_bias__mutmut_1: survived
     safep.RFEP_analysis.x_get_changing_bias__mutmut_2: survived
-    safep.RFEP_analysis.x_get_changing_bias__mutmut_8: survived
-    safep.RFEP_analysis.x_get_changing_bias__mutmut_9: survived
+    safep.RFEP_analysis.x_get_changing_bias__mutmut_7: survived
+    safep.RFEP_analysis.x_get_changing_bias__mutmut_12: survived
     safep.RFEP_analysis.x_get_changing_bias__mutmut_13: survived
     safep.RFEP_analysis.x_get_changing_bias__mutmut_14: survived
     safep.RFEP_analysis.x_get_changing_bias__mutmut_15: survived
@@ -1473,59 +1131,26 @@
     safep.RFEP_analysis.x_get_changing_bias__mutmut_18: survived
     safep.RFEP_analysis.x_get_changing_bias__mutmut_19: survived
     safep.RFEP_analysis.x_make_TI_figure__mutmut_7: survived
+    safep.RFEP_analysis.x_make_TI_figure__mutmut_8: survived
     safep.RFEP_analysis.x_make_TI_figure__mutmut_11: survived
-    safep.RFEP_analysis.x_make_TI_figure__mutmut_12: survived
     safep.RFEP_analysis.x_make_TI_figure__mutmut_13: survived
-    safep.RFEP_analysis.x_make_TI_figure__mutmut_15: survived
     safep.RFEP_analysis.x_make_TI_figure__mutmut_16: survived
     safep.RFEP_analysis.x_make_TI_figure__mutmut_17: survived
-    safep.RFEP_analysis.x_make_TI_figure__mutmut_18: survived
     safep.RFEP_analysis.x_make_TI_figure__mutmut_22: survived
+    safep.RFEP_analysis.x_make_TI_figure__mutmut_23: survived
     safep.RFEP_analysis.x_make_TI_figure__mutmut_24: survived
     safep.RFEP_analysis.x_make_TI_figure__mutmut_26: survived
     safep.estimators.x_get_exponential__mutmut_5: survived
-    safep.estimators.x_get_BAR__mutmut_8: survived
-    safep.estimators.x_get_BAR__mutmut_9: survived
-    safep.estimators.x_get_BAR__mutmut_10: survived
-    safep.estimators.x_get_BAR__mutmut_12: survived
-    safep.estimators.x_get_BAR__mutmut_31: survived
     safep.estimators.x_do_estimation__mutmut_4: survived
     safep.estimators.x_do_estimation__mutmut_31: survived
     safep.estimators.x_do_estimation__mutmut_32: survived
     safep.estimators.x_do_estimation__mutmut_33: survived
     safep.estimators.x_do_estimation__mutmut_34: survived
-    safep.estimators.x_do_estimation__mutmut_41: survived
     safep.estimators.x_do_estimation__mutmut_42: survived
     safep.estimators.x_do_estimation__mutmut_43: survived
     safep.estimators.x_do_estimation__mutmut_44: survived
-    safep.estimators.x_do_estimation__mutmut_45: survived
-    safep.estimators.x_do_estimation__mutmut_46: survived
-    safep.estimators.x_do_estimation__mutmut_47: survived
-    safep.estimators.x_do_estimation__mutmut_51: survived
-    safep.estimators.x_do_estimation__mutmut_52: survived
-    safep.estimators.x_do_estimation__mutmut_53: survived
-    safep.estimators.x_do_estimation__mutmut_54: survived
     safep.estimators.x_do_estimation__mutmut_57: survived
-    safep.estimators.x_do_estimation__mutmut_62: survived
-    safep.estimators.x_do_estimation__mutmut_63: survived
-    safep.estimators.x_do_estimation__mutmut_65: survived
-    safep.estimators.x_do_estimation__mutmut_66: survived
-    safep.estimators.x_do_estimation__mutmut_67: survived
-    safep.estimators.x_do_estimation__mutmut_68: survived
     safep.estimators.x_do_estimation__mutmut_71: survived
-    safep.estimators.x_do_estimation__mutmut_75: survived
-    safep.estimators.x_do_estimation__mutmut_77: survived
-    safep.estimators.x_do_estimation__mutmut_78: survived
-    safep.estimators.x_do_estimation__mutmut_81: survived
-    safep.estimators.x_do_estimation__mutmut_82: survived
-    safep.estimators.x_do_estimation__mutmut_83: survived
-    safep.estimators.x_do_estimation__mutmut_84: survived
-    safep.estimators.x_do_estimation__mutmut_85: survived
-    safep.estimators.x_do_estimation__mutmut_87: survived
-    safep.estimators.x_do_estimation__mutmut_88: survived
-    safep.estimators.x_do_estimation__mutmut_89: survived
-    safep.estimators.x_do_estimation__mutmut_90: survived
-    safep.estimators.x_do_estimation__mutmut_91: survived
     safep.estimators.x_do_estimation__mutmut_93: survived
     safep.estimators.x_do_estimation__mutmut_94: survived
     safep.estimators.x_do_estimation__mutmut_95: survived
@@ -1533,66 +1158,7 @@
     safep.estimators.x_do_estimation__mutmut_97: survived
     safep.estimators.x_do_estimation__mutmut_105: survived
     safep.estimators.x_do_estimation__mutmut_110: survived
-    safep.estimators.x_get_dG_from_data__mutmut_1: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_2: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_3: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_4: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_5: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_6: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_7: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_8: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_9: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_10: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_11: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_12: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_13: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_14: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_15: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_16: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_17: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_18: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_19: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_20: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_21: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_22: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_23: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_24: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_25: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_26: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_27: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_28: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_29: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_30: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_31: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_32: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_33: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_34: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_35: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_36: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_37: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_38: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_39: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_40: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_41: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_42: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_43: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_44: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_45: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_46: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_47: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_48: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_49: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_50: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_51: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_52: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_53: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_54: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_55: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_56: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_57: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_58: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_59: no tests
-    safep.estimators.x_get_dG_from_data__mutmut_60: no tests
+    safep.estimators.x_get_dG_from_data__mutmut_21: survived
     safep.processing.x_batch_process__mutmut_1: no tests
     safep.processing.x_batch_process__mutmut_2: no tests
     safep.processing.x_batch_process__mutmut_3: no tests
@@ -1694,63 +1260,29 @@
     safep.processing.x_detect_equilibrium_u_nk__mutmut_32: no tests
     safep.processing.x_detect_equilibrium_u_nk__mutmut_33: no tests
     safep.processing.x_detect_equilibrium_u_nk__mutmut_34: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_1: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_2: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_3: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_4: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_5: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_6: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_7: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_8: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_9: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_10: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_11: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_12: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_13: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_14: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_15: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_16: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_17: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_18: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_19: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_20: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_21: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_22: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_23: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_24: no tests
-    safep.processing.x_decorrelate_u_nk__mutmut_25: no tests
-    safep.processing.x_get_n_samples__mutmut_1: no tests
-    safep.processing.x_get_n_samples__mutmut_2: no tests
-    safep.processing.x_get_n_samples__mutmut_3: no tests
-    safep.processing.x_get_n_samples__mutmut_4: no tests
-    safep.processing.x_get_n_samples__mutmut_5: no tests
-    safep.processing.x_get_n_samples__mutmut_6: no tests
-    safep.processing.x_read_and_process__mutmut_1: no tests
-    safep.processing.x_read_and_process__mutmut_2: no tests
-    safep.processing.x_read_and_process__mutmut_3: no tests
-    safep.processing.x_read_and_process__mutmut_4: no tests
-    safep.processing.x_read_and_process__mutmut_5: no tests
-    safep.processing.x_read_and_process__mutmut_6: no tests
-    safep.processing.x_read_and_process__mutmut_7: no tests
-    safep.processing.x_read_and_process__mutmut_8: no tests
-    safep.processing.x_read_and_process__mutmut_9: no tests
-    safep.processing.x_read_and_process__mutmut_10: no tests
-    safep.processing.x_read_and_process__mutmut_11: no tests
-    safep.processing.x_read_and_process__mutmut_12: no tests
-    safep.processing.x_read_and_process__mutmut_13: no tests
-    safep.processing.x_read_and_process__mutmut_14: no tests
-    safep.processing.x_read_and_process__mutmut_15: no tests
-    safep.processing.x_read_and_process__mutmut_16: no tests
-    safep.processing.x_read_and_process__mutmut_17: no tests
-    safep.processing.x_read_and_process__mutmut_18: no tests
-    safep.processing.x_read_and_process__mutmut_19: no tests
-    safep.processing.x_read_and_process__mutmut_20: no tests
-    safep.processing.x_read_and_process__mutmut_21: no tests
-    safep.processing.x_subsample__mutmut_4: survived
+    safep.processing.x_decorrelate_u_nk__mutmut_1: survived
+    safep.processing.x_decorrelate_u_nk__mutmut_2: survived
+    safep.processing.x_decorrelate_u_nk__mutmut_3: survived
+    safep.processing.x_decorrelate_u_nk__mutmut_7: survived
+    safep.processing.x_decorrelate_u_nk__mutmut_8: survived
+    safep.processing.x_decorrelate_u_nk__mutmut_9: survived
+    safep.processing.x_decorrelate_u_nk__mutmut_10: survived
+    safep.processing.x_decorrelate_u_nk__mutmut_17: survived
+    safep.processing.x_decorrelate_u_nk__mutmut_18: survived
+    safep.processing.x_read_and_process__mutmut_8: survived
+    safep.processing.x_read_and_process__mutmut_9: survived
+    safep.processing.x_read_and_process__mutmut_10: survived
+    safep.processing.x_read_and_process__mutmut_11: survived
+    safep.processing.x_read_and_process__mutmut_12: survived
+    safep.processing.x_read_and_process__mutmut_13: survived
+    safep.processing.x_read_and_process__mutmut_14: survived
+    safep.processing.x_read_and_process__mutmut_15: survived
+    safep.processing.x_read_and_process__mutmut_16: survived
+    safep.processing.x_read_and_process__mutmut_18: survived
+    safep.processing.x_read_and_process__mutmut_19: survived
+    safep.processing.x_read_and_process__mutmut_21: survived
     safep.processing.x_subsample__mutmut_11: survived
     safep.processing.x_subsample__mutmut_20: survived
-    safep.processing.x_subsample__mutmut_28: survived
-    safep.processing.x_subsample__mutmut_29: survived
     safep.processing.x_subsample__mutmut_32: survived
     safep.processing.x_subsample__mutmut_33: survived
     safep.processing.x_subsample__mutmut_34: survived
@@ -1835,7 +1367,7 @@
     safep.processing.x_do_convergence__mutmut_83: survived
     safep.processing.x_do_convergence__mutmut_89: survived
     safep.processing.x_do_convergence__mutmut_90: survived
-    safep.processing.x_do_convergence__mutmut_92: survived
+    safep.processing.x_do_convergence__mutmut_93: survived
     safep.processing.x_do_convergence__mutmut_94: survived
     safep.processing.x_do_convergence__mutmut_95: survived
     safep.processing.x_do_convergence__mutmut_96: survived
@@ -1864,309 +1396,83 @@
     safep.processing.x_do_per_lambda_convergence__mutmut_49: survived
     safep.processing.x_do_per_lambda_convergence__mutmut_50: survived
     safep.processing.x_do_per_lambda_convergence__mutmut_51: survived
-    safep.processing.x_bootstrap_estimate__mutmut_1: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_2: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_3: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_4: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_5: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_6: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_7: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_8: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_9: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_10: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_11: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_12: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_13: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_14: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_15: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_16: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_17: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_18: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_19: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_20: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_21: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_22: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_23: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_24: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_25: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_26: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_27: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_28: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_29: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_30: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_31: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_32: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_33: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_34: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_35: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_36: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_37: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_38: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_39: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_40: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_41: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_42: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_43: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_44: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_45: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_46: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_47: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_48: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_49: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_50: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_51: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_52: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_53: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_54: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_55: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_56: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_57: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_58: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_59: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_60: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_61: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_62: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_63: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_64: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_65: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_66: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_67: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_68: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_69: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_70: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_71: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_72: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_73: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_74: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_75: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_76: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_77: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_78: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_79: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_80: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_81: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_82: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_83: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_84: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_85: no tests
-    safep.processing.x_bootstrap_estimate__mutmut_86: no tests
-    safep.processing.x_get_limits__mutmut_1: no tests
-    safep.processing.x_get_limits__mutmut_2: no tests
-    safep.processing.x_get_limits__mutmut_3: no tests
-    safep.processing.x_get_limits__mutmut_4: no tests
-    safep.processing.x_get_limits__mutmut_5: no tests
-    safep.processing.x_get_limits__mutmut_6: no tests
-    safep.processing.x_get_limits__mutmut_7: no tests
-    safep.processing.x_get_limits__mutmut_8: no tests
-    safep.processing.x_get_limits__mutmut_9: no tests
-    safep.processing.x_get_limits__mutmut_10: no tests
-    safep.processing.x_get_limits__mutmut_11: no tests
-    safep.processing.x_get_limits__mutmut_12: no tests
-    safep.processing.x_get_limits__mutmut_13: no tests
-    safep.processing.x_get_limits__mutmut_14: no tests
-    safep.processing.x_get_limits__mutmut_15: no tests
-    safep.processing.x_get_limits__mutmut_16: no tests
-    safep.processing.x_get_limits__mutmut_17: no tests
-    safep.processing.x_get_limits__mutmut_18: no tests
-    safep.processing.x_get_limits__mutmut_19: no tests
-    safep.processing.x_get_limits__mutmut_20: no tests
-    safep.processing.x_get_limits__mutmut_21: no tests
-    safep.processing.x_get_limits__mutmut_22: no tests
-    safep.processing.x_get_limits__mutmut_23: no tests
-    safep.processing.x_get_limits__mutmut_24: no tests
-    safep.processing.x_get_limits__mutmut_25: no tests
-    safep.processing.x_get_limits__mutmut_26: no tests
-    safep.processing.x_get_limits__mutmut_27: no tests
-    safep.processing.x_get_empirical_CI__mutmut_1: no tests
-    safep.processing.x_get_empirical_CI__mutmut_2: no tests
-    safep.processing.x_get_empirical_CI__mutmut_3: no tests
-    safep.processing.x_get_empirical_CI__mutmut_4: no tests
-    safep.processing.x_get_empirical_CI__mutmut_5: no tests
-    safep.processing.x_get_empirical_CI__mutmut_6: no tests
-    safep.processing.x_get_empirical_CI__mutmut_7: no tests
-    safep.processing.x_get_empirical_CI__mutmut_8: no tests
-    safep.processing.x_get_empirical_CI__mutmut_9: no tests
-    safep.processing.x_get_empirical_CI__mutmut_10: no tests
-    safep.processing.x_get_empirical_CI__mutmut_11: no tests
-    safep.processing.x_get_empirical_CI__mutmut_12: no tests
-    safep.processing.x_get_empirical_CI__mutmut_13: no tests
-    safep.processing.x_get_empirical_CI__mutmut_14: no tests
-    safep.processing.x_get_empirical_CI__mutmut_15: no tests
-    safep.processing.x_get_empirical_CI__mutmut_16: no tests
-    safep.processing.x_get_empirical_CI__mutmut_17: no tests
-    safep.processing.x_get_empirical_CI__mutmut_18: no tests
-    safep.processing.x_get_empirical_CI__mutmut_19: no tests
-    safep.processing.x_get_empirical_CI__mutmut_20: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_1: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_2: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_3: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_4: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_5: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_6: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_7: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_8: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_9: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_10: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_11: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_12: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_13: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_14: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_15: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_16: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_17: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_18: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_19: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_20: no tests
-    safep.processing.x_get_moving_ave_slope__mutmut_21: no tests
-    safep.processing.x_get_PDF__mutmut_1: no tests
-    safep.processing.x_get_PDF__mutmut_2: no tests
-    safep.processing.x_get_PDF__mutmut_3: no tests
-    safep.processing.x_get_PDF__mutmut_4: no tests
-    safep.processing.x_get_PDF__mutmut_5: no tests
-    safep.processing.x_get_PDF__mutmut_6: no tests
-    safep.processing.x_get_PDF__mutmut_7: no tests
-    safep.processing.x_get_PDF__mutmut_8: no tests
-    safep.processing.x_get_PDF__mutmut_9: no tests
-    safep.processing.x_get_PDF__mutmut_10: no tests
-    safep.processing.x_get_PDF__mutmut_11: no tests
-    safep.processing.x_get_PDF__mutmut_12: no tests
-    safep.processing.x_get_PDF__mutmut_13: no tests
-    safep.processing.x_get_PDF__mutmut_14: no tests
-    safep.processing.x_get_PDF__mutmut_15: no tests
-    safep.processing.x_get_PDF__mutmut_16: no tests
-    safep.processing.x_get_PDF__mutmut_17: no tests
-    safep.processing.x_get_PDF__mutmut_18: no tests
-    safep.processing.x_get_PDF__mutmut_19: no tests
-    safep.processing.x_get_PDF__mutmut_20: no tests
-    safep.processing.x_get_PDF__mutmut_21: no tests
-    safep.processing.x_get_PDF__mutmut_22: no tests
-    safep.processing.x_get_PDF__mutmut_23: no tests
-    safep.processing.x_get_PDF__mutmut_24: no tests
-    safep.processing.x_get_PDF__mutmut_25: no tests
-    safep.processing.x_get_PDF__mutmut_26: no tests
-    safep.processing.x_get_PDF__mutmut_27: no tests
-    safep.processing.x_get_PDF__mutmut_28: no tests
-    safep.processing.x_get_PDF__mutmut_29: no tests
-    safep.processing.x_get_PDF__mutmut_30: no tests
-    safep.processing.x_get_PDF__mutmut_31: no tests
-    safep.processing.x_get_PDF__mutmut_32: no tests
-    safep.processing.x_get_PDF__mutmut_33: no tests
-    safep.processing.x_get_PDF__mutmut_34: no tests
-    safep.processing.x_get_PDF__mutmut_35: no tests
-    safep.processing.x_get_PDF__mutmut_36: no tests
-    safep.processing.x_get_PDF__mutmut_37: no tests
-    safep.processing.x_get_PDF__mutmut_38: no tests
-    safep.processing.x_get_PDF__mutmut_39: no tests
-    safep.processing.x_get_PDF__mutmut_40: no tests
-    safep.processing.x_get_PDF__mutmut_41: no tests
-    safep.processing.x_get_PDF__mutmut_42: no tests
-    safep.processing.x_get_PDF__mutmut_43: no tests
-    safep.processing.x_get_PDF__mutmut_44: no tests
-    safep.processing.x_get_PDF__mutmut_45: no tests
-    safep.processing.x_get_PDF__mutmut_46: no tests
-    safep.processing.x_get_PDF__mutmut_47: no tests
-    safep.processing.x_get_PDF__mutmut_48: no tests
-    safep.processing.x_get_PDF__mutmut_49: no tests
-    safep.processing.x_get_PDF__mutmut_50: no tests
-    safep.processing.x_get_PDF__mutmut_51: no tests
-    safep.processing.x_get_PDF__mutmut_52: no tests
-    safep.processing.x_get_PDF__mutmut_53: no tests
-    safep.processing.x_get_PDF__mutmut_54: no tests
-    safep.processing.x_get_PDF__mutmut_55: no tests
-    safep.processing.x_get_PDF__mutmut_56: no tests
-    safep.processing.x_get_PDF__mutmut_57: no tests
-    safep.processing.x_get_PDF__mutmut_58: no tests
-    safep.processing.x_get_PDF__mutmut_59: no tests
-    safep.processing.x_get_PDF__mutmut_60: no tests
-    safep.processing.x_get_PDF__mutmut_61: no tests
-    safep.processing.x_get_PDF__mutmut_62: no tests
-    safep.processing.x_get_PDF__mutmut_63: no tests
-    safep.processing.x_get_PDF__mutmut_64: no tests
-    safep.processing.x_get_PDF__mutmut_65: no tests
-    safep.processing.x_get_PDF__mutmut_66: no tests
-    safep.processing.x_get_PDF__mutmut_67: no tests
-    safep.processing.x_get_PDF__mutmut_68: no tests
-    safep.processing.x_get_PDF__mutmut_69: no tests
-    safep.processing.x_get_PDF__mutmut_70: no tests
-    safep.processing.x_get_PDF__mutmut_71: no tests
-    safep.processing.x_get_PDF__mutmut_72: no tests
-    safep.processing.x_get_PDF__mutmut_73: no tests
-    safep.processing.x_get_PDF__mutmut_74: no tests
-    safep.processing.x_get_PDF__mutmut_75: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_1: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_2: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_3: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_4: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_5: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_6: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_7: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_8: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_9: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_10: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_11: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_12: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_13: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_14: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_15: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_16: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_17: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_18: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_19: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_20: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_21: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_22: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_23: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_24: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_25: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_26: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_27: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_28: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_29: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_30: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_31: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_32: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_33: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_34: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_35: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_36: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_37: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_38: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_39: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_40: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_41: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_42: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_43: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_44: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_45: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_46: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_47: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_48: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_49: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_50: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_51: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_52: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_53: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_54: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_55: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_56: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_57: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_58: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_59: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_60: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_61: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_62: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_63: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_64: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_65: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_66: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_67: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_68: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_69: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_70: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_71: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_72: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_73: no tests
-    safep.processing.x_u_nk_from_DF__mutmut_74: no tests
+    safep.processing.x_bootstrap_estimate__mutmut_1: survived
+    safep.processing.x_bootstrap_estimate__mutmut_2: survived
+    safep.processing.x_bootstrap_estimate__mutmut_3: survived
+    safep.processing.x_bootstrap_estimate__mutmut_15: survived
+    safep.processing.x_bootstrap_estimate__mutmut_16: survived
+    safep.processing.x_bootstrap_estimate__mutmut_17: survived
+    safep.processing.x_bootstrap_estimate__mutmut_18: survived
+    safep.processing.x_bootstrap_estimate__mutmut_22: survived
+    safep.processing.x_bootstrap_estimate__mutmut_25: survived
+    safep.processing.x_bootstrap_estimate__mutmut_26: survived
+    safep.processing.x_bootstrap_estimate__mutmut_29: survived
+    safep.processing.x_bootstrap_estimate__mutmut_30: survived
+    safep.processing.x_bootstrap_estimate__mutmut_31: survived
+    safep.processing.x_bootstrap_estimate__mutmut_32: survived
+    safep.processing.x_bootstrap_estimate__mutmut_33: survived
+    safep.processing.x_bootstrap_estimate__mutmut_34: survived
+    safep.processing.x_bootstrap_estimate__mutmut_35: survived
+    safep.processing.x_bootstrap_estimate__mutmut_59: survived
+    safep.processing.x_bootstrap_estimate__mutmut_60: survived
+    safep.processing.x_bootstrap_estimate__mutmut_61: survived
+    safep.processing.x_bootstrap_estimate__mutmut_62: survived
+    safep.processing.x_bootstrap_estimate__mutmut_63: survived
+    safep.processing.x_bootstrap_estimate__mutmut_64: survived
+    safep.processing.x_bootstrap_estimate__mutmut_65: survived
+    safep.processing.x_bootstrap_estimate__mutmut_66: survived
+    safep.processing.x_bootstrap_estimate__mutmut_67: survived
+    safep.processing.x_bootstrap_estimate__mutmut_68: survived
+    safep.processing.x_bootstrap_estimate__mutmut_75: survived
+    safep.processing.x_bootstrap_estimate__mutmut_85: survived
+    safep.processing.x_bootstrap_estimate__mutmut_86: survived
+    safep.processing.x_get_limits__mutmut_16: survived
+    safep.processing.x_get_limits__mutmut_18: survived
+    safep.processing.x_get_limits__mutmut_24: survived
+    safep.processing.x_get_empirical_CI__mutmut_1: survived
+    safep.processing.x_get_PDF__mutmut_1: survived
+    safep.processing.x_get_PDF__mutmut_2: survived
+    safep.processing.x_get_PDF__mutmut_3: survived
+    safep.processing.x_get_PDF__mutmut_4: survived
+    safep.processing.x_get_PDF__mutmut_6: survived
+    safep.processing.x_get_PDF__mutmut_13: survived
+    safep.processing.x_get_PDF__mutmut_14: survived
+    safep.processing.x_get_PDF__mutmut_15: survived
+    safep.processing.x_get_PDF__mutmut_16: survived
+    safep.processing.x_get_PDF__mutmut_17: survived
+    safep.processing.x_get_PDF__mutmut_18: survived
+    safep.processing.x_get_PDF__mutmut_19: survived
+    safep.processing.x_get_PDF__mutmut_20: survived
+    safep.processing.x_get_PDF__mutmut_21: survived
+    safep.processing.x_get_PDF__mutmut_22: survived
+    safep.processing.x_get_PDF__mutmut_28: survived
+    safep.processing.x_get_PDF__mutmut_29: survived
+    safep.processing.x_get_PDF__mutmut_30: survived
+    safep.processing.x_get_PDF__mutmut_32: survived
+    safep.processing.x_get_PDF__mutmut_37: survived
+    safep.processing.x_get_PDF__mutmut_40: survived
+    safep.processing.x_get_PDF__mutmut_41: survived
+    safep.processing.x_get_PDF__mutmut_43: survived
+    safep.processing.x_get_PDF__mutmut_44: survived
+    safep.processing.x_get_PDF__mutmut_46: survived
+    safep.processing.x_get_PDF__mutmut_48: survived
+    safep.processing.x_get_PDF__mutmut_63: survived
+    safep.processing.x_get_PDF__mutmut_64: survived
+    safep.processing.x_get_PDF__mutmut_65: survived
+    safep.processing.x_get_PDF__mutmut_72: survived
+    safep.processing.x_get_PDF__mutmut_73: survived
+    safep.processing.x_get_PDF__mutmut_74: survived
+    safep.processing.x_u_nk_from_DF__mutmut_1: survived
+    safep.processing.x_u_nk_from_DF__mutmut_34: survived
+    safep.processing.x_u_nk_from_DF__mutmut_35: survived
+    safep.processing.x_u_nk_from_DF__mutmut_37: survived
+    safep.processing.x_u_nk_from_DF__mutmut_54: survived
+    safep.processing.x_u_nk_from_DF__mutmut_61: survived
+    safep.processing.x_u_nk_from_DF__mutmut_62: survived
+    safep.processing.x_u_nk_from_DF__mutmut_63: survived
+    safep.processing.x_u_nk_from_DF__mutmut_64: survived
+    safep.processing.x_u_nk_from_DF__mutmut_65: survived
+    safep.processing.x_u_nk_from_DF__mutmut_71: survived
     safep.AFEP_parse.x_do_agg_data__mutmut_1: no tests
     safep.AFEP_parse.x_do_agg_data__mutmut_2: no tests
     safep.AFEP_parse.x_do_agg_data__mutmut_3: no tests
@@ -2676,15 +1982,15 @@
     safep.AFEP_parse.x_do_general_figures_plot__mutmut_25: no tests
     safep.AFEP_parse.x_do_general_figures_plot__mutmut_26: no tests
     safep.AFEP_parse.x_do_general_figures_plot__mutmut_27: no tests
+    safep.AFEP_parse.x_get_summary_statistics__mutmut_19: survived
     safep.AFEP_parse.x_get_summary_statistics__mutmut_20: survived
     safep.AFEP_parse.x_get_summary_statistics__mutmut_22: survived
     safep.AFEP_parse.x_get_summary_statistics__mutmut_23: survived
     safep.AFEP_parse.x_get_summary_statistics__mutmut_26: survived
-    safep.AFEP_parse.x_get_summary_statistics__mutmut_28: survived
     safep.AFEP_parse.x_get_summary_statistics__mutmut_29: survived
-    safep.AFEP_parse.x_get_summary_statistics__mutmut_42: survived
+    safep.AFEP_parse.x_get_summary_statistics__mutmut_41: survived
     safep.AFEP_parse.x_get_summary_statistics__mutmut_44: survived
-    safep.AFEP_parse.x_get_summary_statistics__mutmut_47: survived
+    safep.AFEP_parse.x_get_summary_statistics__mutmut_48: survived
     safep.AFEP_parse.x_get_summary_statistics__mutmut_52: survived
     safep.AFEP_parse.x_get_summary_statistics__mutmut_53: survived
     safep.AFEP_parse.x_get_summary_statistics__mutmut_54: survived
@@ -2723,221 +2029,165 @@
     safep.AFEP_parse.x_main__mutmut_26: no tests
     safep.AFEP_parse.x_main__mutmut_27: no tests
     safep.AFEP_parse.x_main__mutmut_28: no tests
-    safep.helpers.x_get_Rsq__mutmut_1: no tests
-    safep.helpers.x_get_Rsq__mutmut_2: no tests
-    safep.helpers.x_get_Rsq__mutmut_3: no tests
-    safep.helpers.x_get_Rsq__mutmut_4: no tests
-    safep.helpers.x_get_Rsq__mutmut_5: no tests
-    safep.helpers.x_get_Rsq__mutmut_6: no tests
-    safep.helpers.x_get_Rsq__mutmut_7: no tests
-    safep.helpers.x_get_Rsq__mutmut_8: no tests
-    safep.helpers.x_get_Rsq__mutmut_9: no tests
-    safep.helpers.x_get_Rsq__mutmut_10: no tests
-    safep.helpers.x_get_Rsq__mutmut_11: no tests
-    safep.helpers.x_get_Rsq__mutmut_12: no tests
-    safep.helpers.x_get_Rsq__mutmut_13: no tests
-    safep.helpers.x_get_Rsq__mutmut_14: no tests
-    safep.helpers.x_get_Rsq__mutmut_15: no tests
-    safep.helpers.x_get_Rsq__mutmut_16: no tests
-    safep.helpers.x_cum_Fn__mutmut_1: no tests
-    safep.helpers.x_cum_Fn__mutmut_2: no tests
-    safep.helpers.x_cum_Fn__mutmut_3: no tests
-    safep.helpers.x_cum_Fn__mutmut_4: no tests
-    safep.helpers.x_cum_Fn__mutmut_5: no tests
-    safep.helpers.x_cum_Fn__mutmut_6: no tests
-    safep.helpers.x_cum_Fn__mutmut_7: no tests
-    safep.helpers.x_pdf_Fn__mutmut_1: no tests
-    safep.helpers.x_pdf_Fn__mutmut_2: no tests
-    safep.helpers.x_pdf_Fn__mutmut_3: no tests
-    safep.helpers.x_pdf_Fn__mutmut_4: no tests
-    safep.helpers.x_pdf_Fn__mutmut_5: no tests
-    safep.helpers.x_pdf_Fn__mutmut_6: no tests
-    safep.helpers.x_pdf_Fn__mutmut_7: no tests
-    safep.helpers.x_moving_average__mutmut_1: no tests
-    safep.helpers.x_moving_average__mutmut_2: no tests
-    safep.helpers.x_moving_average__mutmut_3: no tests
-    safep.helpers.x_moving_average__mutmut_4: no tests
-    safep.helpers.x_moving_average__mutmut_5: no tests
-    safep.helpers.x_moving_average__mutmut_6: no tests
-    safep.helpers.x_moving_average__mutmut_7: no tests
-    safep.helpers.x_moving_average__mutmut_8: no tests
-    safep.helpers.x_moving_average__mutmut_9: no tests
-    safep.helpers.x_moving_average__mutmut_10: no tests
-    safep.fileIO.x_guess_lambda__mutmut_1: no tests
-    safep.fileIO.x_guess_lambda__mutmut_2: no tests
-    safep.fileIO.x_guess_lambda__mutmut_3: no tests
-    safep.fileIO.x_guess_lambda__mutmut_4: no tests
-    safep.fileIO.x_guess_lambda__mutmut_5: no tests
-    safep.fileIO.x_guess_lambda__mutmut_6: no tests
-    safep.fileIO.x_guess_lambda__mutmut_7: no tests
-    safep.fileIO.x_guess_lambda__mutmut_8: no tests
-    safep.fileIO.x_guess_lambda__mutmut_9: no tests
-    safep.fileIO.x_guess_lambda__mutmut_10: no tests
-    safep.fileIO.x_guess_lambda__mutmut_11: no tests
-    safep.fileIO.x_save_UNK__mutmut_1: no tests
-    safep.fileIO.x_save_UNK__mutmut_2: no tests
-    safep.fileIO.x_save_UNK__mutmut_3: no tests
-    safep.fileIO.x_save_UNK__mutmut_4: no tests
-    safep.fileIO.x_save_UNK__mutmut_5: no tests
-    safep.fileIO.x_save_UNK__mutmut_6: no tests
-    safep.fileIO.x_save_UNK__mutmut_7: no tests
+    safep.helpers.x_get_Rsq__mutmut_5: survived
+    safep.helpers.x_get_Rsq__mutmut_6: survived
+    safep.helpers.x_get_Rsq__mutmut_10: survived
+    safep.helpers.x_get_Rsq__mutmut_14: survived
+    safep.helpers.x_get_Rsq__mutmut_16: survived
+    safep.helpers.x_cum_Fn__mutmut_7: survived
+    safep.fileIO.x_guess_lambda__mutmut_9: survived
+    safep.fileIO.x_save_UNK__mutmut_5: survived
+    safep.fileIO.x_save_UNK__mutmut_6: survived
     safep.fileIO.x_read_UNK__mutmut_4: survived
     safep.fileIO.x_read_UNK__mutmut_7: survived
-    safep.fileIO.x_read_FEPOUT__mutmut_1: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_2: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_3: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_4: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_5: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_6: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_7: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_8: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_9: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_10: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_11: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_12: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_13: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_14: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_15: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_16: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_17: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_18: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_19: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_20: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_21: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_22: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_23: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_24: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_25: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_26: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_27: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_28: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_29: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_30: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_31: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_32: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_33: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_34: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_35: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_36: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_37: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_38: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_39: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_40: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_41: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_42: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_43: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_44: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_45: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_46: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_47: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_48: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_49: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_50: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_51: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_52: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_53: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_54: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_55: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_56: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_57: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_58: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_59: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_60: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_61: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_62: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_63: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_64: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_65: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_66: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_67: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_68: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_69: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_70: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_71: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_72: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_73: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_74: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_75: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_76: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_77: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_78: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_79: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_80: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_81: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_82: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_83: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_84: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_85: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_86: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_87: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_88: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_89: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_90: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_91: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_92: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_93: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_94: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_95: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_96: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_97: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_98: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_99: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_100: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_101: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_102: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_103: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_104: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_105: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_106: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_107: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_108: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_109: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_110: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_111: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_112: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_113: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_114: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_115: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_116: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_117: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_118: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_119: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_120: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_121: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_122: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_123: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_124: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_125: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_126: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_127: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_128: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_129: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_130: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_131: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_132: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_133: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_134: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_135: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_136: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_137: no tests
-    safep.fileIO.x_read_FEPOUT__mutmut_138: no tests
-    safep.fileIO.x_read_Files__mutmut_1: no tests
-    safep.fileIO.x_read_Files__mutmut_2: no tests
-    safep.fileIO.x_read_Files__mutmut_3: no tests
-    safep.fileIO.x_read_Files__mutmut_4: no tests
-    safep.fileIO.x_read_Files__mutmut_5: no tests
-    safep.fileIO.x_read_Files__mutmut_6: no tests
-    safep.fileIO.x_read_Files__mutmut_7: no tests
-    safep.fileIO.x_read_Files__mutmut_8: no tests
-    safep.fileIO.x_read_Files__mutmut_9: no tests
-    safep.fileIO.x_read_Files__mutmut_10: no tests
-    safep.fileIO.x_read_Files__mutmut_11: no tests
-    safep.fileIO.x_read_Files__mutmut_12: no tests
-    safep.fileIO.x_read_Files__mutmut_13: no tests
-    safep.fileIO.x_read_Files__mutmut_14: no tests
-    safep.fileIO.x_read_Files__mutmut_15: no tests
-    safep.fileIO.x_read_Files__mutmut_16: no tests
-    safep.fileIO.x_parse_Colvars_log__mutmut_2: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_1: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_2: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_3: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_4: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_5: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_6: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_7: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_8: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_9: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_10: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_11: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_12: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_13: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_14: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_15: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_16: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_17: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_18: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_19: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_20: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_21: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_22: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_23: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_24: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_25: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_26: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_27: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_28: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_29: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_30: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_31: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_32: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_33: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_34: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_35: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_36: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_37: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_38: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_39: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_40: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_41: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_42: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_43: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_44: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_45: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_46: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_47: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_48: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_50: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_51: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_52: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_53: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_56: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_57: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_58: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_59: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_60: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_61: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_62: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_63: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_64: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_65: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_66: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_67: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_68: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_69: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_70: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_72: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_73: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_75: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_76: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_77: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_78: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_79: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_80: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_81: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_82: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_83: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_84: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_85: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_86: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_87: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_88: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_89: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_90: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_91: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_92: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_93: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_94: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_95: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_96: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_97: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_98: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_99: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_100: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_101: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_102: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_103: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_104: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_105: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_106: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_107: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_108: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_109: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_110: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_111: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_112: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_113: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_114: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_115: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_116: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_117: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_118: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_119: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_120: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_121: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_122: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_123: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_124: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_125: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_126: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_127: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_128: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_129: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_130: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_131: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_132: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_133: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_134: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_135: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_136: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_137: survived
+    safep.fileIO.x_read_FEPOUT__mutmut_138: survived
+    safep.fileIO.x_read_Files__mutmut_1: survived
+    safep.fileIO.x_read_Files__mutmut_2: survived
+    safep.fileIO.x_read_Files__mutmut_4: survived
+    safep.fileIO.x_read_Files__mutmut_5: survived
+    safep.fileIO.x_read_Files__mutmut_7: survived
+    safep.fileIO.x_read_Files__mutmut_8: survived
+    safep.fileIO.x_read_Files__mutmut_9: survived
+    safep.fileIO.x_read_Files__mutmut_10: survived
+    safep.fileIO.x_read_Files__mutmut_11: survived
+    safep.fileIO.x_read_Files__mutmut_12: survived
+    safep.fileIO.x_read_Files__mutmut_13: survived
+    safep.fileIO.x_read_Files__mutmut_14: survived
+    safep.fileIO.x_read_Files__mutmut_15: survived
+    safep.fileIO.x_read_Files__mutmut_16: survived
+    safep.fileIO.x_parse_Colvars_log__mutmut_1: survived
     safep.fileIO.x_parse_Colvars_log__mutmut_11: survived
     safep.fileIO.x_parse_Colvars_log__mutmut_16: survived
     safep.fileIO.x_parse_Colvars_log__mutmut_17: survived
@@ -2946,17 +2196,15 @@
     safep.fileIO.x_parse_Colvars_log__mutmut_20: survived
     safep.fileIO.x_parse_Colvars_log__mutmut_63: survived
     safep.fileIO.x_parse_Colvars_log__mutmut_71: survived
-    safep.fileIO.x_parse_Colvars_log__mutmut_83: survived
-    safep.fileIO.x_parse_Colvars_log__mutmut_106: survived
+    safep.fileIO.x_parse_Colvars_log__mutmut_84: survived
+    safep.fileIO.x_parse_Colvars_log__mutmut_107: survived
     safep.fileIO.x_parse_Colvars_log__mutmut_118: survived
     safep.fileIO.x_parse_Colvars_log__mutmut_120: survived
     safep.fileIO.x_parse_Colvars_log__mutmut_150: survived
     safep.fileIO.x_parse_Colvars_log__mutmut_226: survived
     safep.fileIO.x_initialize_global_conf__mutmut_4: survived
     safep.fileIO.x_initialize_global_conf__mutmut_5: survived
-    safep.fileIO.x_initialize_global_conf__mutmut_6: survived
     safep.fileIO.x_initialize_global_conf__mutmut_7: survived
     safep.fileIO.x_initialize_global_conf__mutmut_23: survived
     safep.fileIO.x_initialize_global_conf__mutmut_27: survived
     safep.fileIO.x_initialize_global_conf__mutmut_28: survived
-    safep.fileIO.x_initialize_global_conf__mutmut_29: survived
