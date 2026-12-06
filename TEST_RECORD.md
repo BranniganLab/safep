@@ -26,3 +26,5 @@ Potential issues or unclear contracts found during review:
 - Before these additions, the fresh single-threaded run reported 1,098 survivors out of 4,407 mutants (24.9% overall), and 1,042 mutants with no selected tests. A new mutation assessment is needed to measure the changes.
 
 The subsequent fresh assessment reported 899 survivors of 4,407 mutants (20.4% of all mutants; 26.7% of mutants with selected tests), 1,042 without selected tests, and 2,466 killed. Tests added afterward cover convergence error bars and sampling, discrepancy line data, textbox statistics, and log initialization; their mutation impact awaits assessment.
+
+The next fresh assessment reported 862 survivors of 4,407 mutants (19.6% overall; 25.6% among mutants with selected tests), 1,042 without selected tests, and 2,503 killed. Additional tests cover FEP parsing when lambda is inferred from the filename, unexpected records, and maximum-likelihood PDF results. The real-file lambda-string failure remains an expected failure.
