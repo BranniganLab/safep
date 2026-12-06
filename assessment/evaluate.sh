@@ -98,7 +98,7 @@ fi
 # Publish before mutmut starts so interrupted runs can also be resumed.
 printf '%s\n' "$(basename "$workspace")" > "$report_dir/.latest-workspace.$$" || exit 1
 mv "$report_dir/.latest-workspace.$$" "$report_dir/.latest-workspace" || exit 1
-MPLBACKEND=Agg PYTHONPATH="$assessment_dir${PYTHONPATH:+:$PYTHONPATH}" \
+VECLIB_MAXIMUM_THREADS=1 MPLBACKEND=Agg PYTHONPATH="$assessment_dir${PYTHONPATH:+:$PYTHONPATH}" \
     PYTEST_ADDOPTS="${PYTEST_ADDOPTS:+$PYTEST_ADDOPTS }-p approval_reset" \
     "$python" -m mutmut run --max-children 2 2>&1 | tee "$workspace/mutmut-run.txt"
 mutation_status=${PIPESTATUS[0]}
