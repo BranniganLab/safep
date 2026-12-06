@@ -95,25 +95,11 @@ if (( pytest_status != 0 )); then
     exit "$pytest_status"
 fi
 
-# Mutmut reads setup.cfg in the project directory unless pyproject.toml has
-# its own [tool.mutmut] section. Never overwrite project configuration.
-if ! "$python" -c 'import importlib, pathlib, sys; toml = importlib.import_module("tomllib" if sys.version_info >= (3, 11) else "toml"); p = pathlib.Path("pyproject.toml"); raise SystemExit(bool(p.exists() and "mutmut" in toml.loads(p.read_text()).get("tool", {})))'; then
-    echo "Project already has [tool.mutmut] configuration; cannot apply assessment settings." >&2
-    exit 2
-fi
-if ! (set -o noclobber; : > setup.cfg) 2>/dev/null; then
-    echo "setup.cfg already exists or cannot be created; cannot apply assessment settings." >&2
-    exit 2
-fi
-if ! printf '%s\n' '[mutmut]' 'source_paths=safep/' 'do_not_mutate=safep/tests/*' 'pytest_add_cli_args_test_selection=safep/tests' 'pytest_add_cli_args=' '    -p' '    approval_reset' 'also_copy=Sample_Notebooks' > setup.cfg; then
-    echo "Could not write temporary mutmut configuration." >&2
-    exit 2
-fi
-
 # Publish before mutmut starts so interrupted runs can also be resumed.
 printf '%s\n' "$(basename "$workspace")" > "$report_dir/.latest-workspace.$$" || exit 1
 mv "$report_dir/.latest-workspace.$$" "$report_dir/.latest-workspace" || exit 1
 MPLBACKEND=Agg PYTHONPATH="$assessment_dir${PYTHONPATH:+:$PYTHONPATH}" \
+    PYTEST_ADDOPTS="${PYTEST_ADDOPTS:+$PYTEST_ADDOPTS }-p approval_reset" \
     "$python" -m mutmut run --max-children 2 2>&1 | tee "$workspace/mutmut-run.txt"
 mutation_status=${PIPESTATUS[0]}
 "$python" -m mutmut results 2>&1 | tee "$workspace/mutmut-results.txt"

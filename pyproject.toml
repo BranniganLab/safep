@@ -43,4 +43,6 @@ dev = [
 
 [tool.mutmut]
 source_paths = ["safep/"]
-pytest_add_cli_args_test_selection = ["tests/"]
+do_not_mutate = ["safep/tests/*"]
+pytest_add_cli_args_test_selection = ["safep/tests"]
+also_copy = ["Sample_Notebooks"]
