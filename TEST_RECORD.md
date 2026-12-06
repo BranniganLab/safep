@@ -18,3 +18,9 @@ Potential issues or unclear contracts found during review:
 - `processing.get_empirical_CI` uses indices that can exceed the final element for small samples and uses CI and 1-CI as quantiles, leaving ambiguity about whether CI is intended as a central interval.
 - `plotting.plot_general` scales free-energy estimates by RT but does not scale their errors; `plot_hysteresis` and `processing.get_PDF` attempt to raise strings for invalid options.
 - `processing.do_convergence` averages the last forward and backward EXP estimates without reversing the backward sign, unlike `do_estimation` and `bootstrap_estimate`.
+
+## Additional mutation-focused tests
+
+- `test_plot_properties.py` checks plotted series, axis reuse and limits, errors, legends, histogram data, annotations, TI plots, and wall factory defaults.
+- `test_analysis_contracts.py` checks gradient conversion, trajectory filenames, summary ordering, and convergence sampling. The convergence test records current EXP averaging; the sign concern above remains unresolved.
+- Before these additions, the fresh single-threaded run reported 1,098 survivors out of 4,407 mutants (24.9% overall), and 1,042 mutants with no selected tests. A new mutation assessment is needed to measure the changes.
