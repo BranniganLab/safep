@@ -24,3 +24,5 @@ Potential issues or unclear contracts found during review:
 - `test_plot_properties.py` checks plotted series, axis reuse and limits, errors, legends, histogram data, annotations, TI plots, and wall factory defaults.
 - `test_analysis_contracts.py` checks gradient conversion, trajectory filenames, summary ordering, and convergence sampling. The convergence test records current EXP averaging; the sign concern above remains unresolved.
 - Before these additions, the fresh single-threaded run reported 1,098 survivors out of 4,407 mutants (24.9% overall), and 1,042 mutants with no selected tests. A new mutation assessment is needed to measure the changes.
+
+The subsequent fresh assessment reported 899 survivors of 4,407 mutants (20.4% of all mutants; 26.7% of mutants with selected tests), 1,042 without selected tests, and 2,466 killed. Tests added afterward cover convergence error bars and sampling, discrepancy line data, textbox statistics, and log initialization; their mutation impact awaits assessment.

@@ -112,3 +112,41 @@ def test_ti_plot_values_dimensions_and_legend():
     assert any('Final Value:' in text.get_text() for text in cum.get_legend().get_texts())
     assert cum.yaxis.label.get_fontsize() == 14
     assert each.get_xlabel() == r'$\lambda$'
+
+
+def test_minimal_convergence_plot_error_intervals():
+    _, ax = plt.subplots()
+    assert plotting.do_conv_plot(ax, [0.2, .9], [2., 4.], [.5, 1.], 'purple', label='Replica') is ax
+    line = ax.lines[0]
+    np.testing.assert_allclose(numeric(line.get_xdata()), [.2, .9])
+    np.testing.assert_allclose(numeric(line.get_ydata()), [2., 4.])
+    assert line.get_color() == 'purple'
+    container = ax.containers[0]
+    assert container.get_label() == 'Replica'
+    assert container.has_yerr
+    segments = container.lines[2][0].get_segments()
+    np.testing.assert_allclose(segments[0], [[.2, 1.5], [.2, 2.5]])
+    np.testing.assert_allclose(segments[1], [[.9, 3.], [.9, 5.]])
+
+
+def test_textbox_statistics_and_options():
+    _, ax = plt.subplots()
+    assert plotting.add_hyst_textbox([1, 2, 3], [-2, 0, 2], [.1, .6, .3], ax, xoffset=.3, yoffset=.7, fs=9) is ax
+    annotation = ax.texts[0]
+    assert annotation.get_position() == (.3, .7)
+    assert annotation.get_fontsize() == 9
+    assert 'mode=$0' in annotation.get_text()
+    assert r'$\mu$=2.0' in annotation.get_text()
+    assert r'$\sigma$=0.82' in annotation.get_text()
+    assert annotation.get_transform() == ax.transAxes
+
+
+def test_discrepancy_plot_uses_sum_and_lambda_values():
+    _, ax = plt.subplots()
+    result = plotting.fb_discrepancy_plot([.25, .75], np.array([2., 5.]), [-1., -3.])
+    assert result is ax
+    segments = ax.collections[0].get_segments()
+    np.testing.assert_allclose(segments[0], [[.25, 0], [.25, 1]])
+    np.testing.assert_allclose(segments[1], [[.75, 0], [.75, 2]])
+    assert ax.get_xlabel() == 'Lambda'
+    assert ax.get_ylabel() == 'Diff. in delta-G'

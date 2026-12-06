@@ -60,3 +60,28 @@ def test_convergence_exp_uses_sample_percentiles(monkeypatch):
     np.testing.assert_allclose(berr, [26, 51])
     with pytest.raises(AssertionError):
         processing.do_convergence(data, estimator='bad')
+
+
+def test_convergence_bar_returns_estimate_and_error_for_each_direction(monkeypatch):
+    idx = pd.MultiIndex.from_product([range(4), [0., 1.]], names=['time', 'fep-lambda'])
+    data = pd.DataFrame({'energy': range(8)}, index=idx)
+    monkeypatch.setattr(processing, 'subsample', lambda groups, low, high: (low, high))
+    class FakeBAR:
+        def fit(self, sample):
+            return sample
+    monkeypatch.setattr(processing, 'BAR', FakeBAR)
+    monkeypatch.setattr(processing, 'get_BAR', lambda sample: (None, None, pd.Series([0, sample[0] + sample[1]]), None, None, [0, sample[1] - sample[0]]))
+    forward, ferr, backward, berr = processing.do_convergence(data, num_points=2, estimator='BAR')
+    np.testing.assert_allclose(forward, [50, 100])
+    np.testing.assert_allclose(ferr, [50, 100])
+    np.testing.assert_allclose(backward, [150, 100])
+    np.testing.assert_allclose(berr, [50, 100])
+
+
+def test_missing_initialization_and_empty_log():
+    from safep.fileIO import initialize_global_conf
+    with pytest.raises(ValueError, match='empty'):
+        initialize_global_conf([])
+    result, line = initialize_global_conf(['header\n', 'colvars: Initializing the collective variables module, version 2024.\n', 'other\n'])
+    assert result == {'version': '2024'}
+    assert line == 1
