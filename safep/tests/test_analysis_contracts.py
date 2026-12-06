@@ -128,3 +128,86 @@ def test_pdf_ml_grid_histogram_and_fit():
     np.testing.assert_allclose(grid, np.arange(min(differences), max(differences), .25))
     np.testing.assert_allclose(density, norm.pdf(grid, *params))
     np.testing.assert_allclose(expected, norm.pdf(centers, *params))
+
+
+def test_per_lambda_convergence_uses_half_windows_and_error_quadrature(monkeypatch):
+    idx = pd.MultiIndex.from_product([range(2), [0., 1.]], names=['time', 'fep-lambda'])
+    data = pd.DataFrame({'energy': range(4)}, index=idx)
+    calls = []
+    def subsample(groups, low, high):
+        calls.append((low, high))
+        return low
+    def estimate(partial, method):
+        assert method == 'BAR'
+        if partial == 0:
+            return pd.DataFrame({('BAR', 'df'): [1., 4.], ('BAR', 'ddf'): [.3, .5]}, index=[.25, .75]), None
+        return pd.DataFrame({('BAR', 'df'): [3., 3.], ('BAR', 'ddf'): [.4, 1.2]}, index=[.25, .75]), None
+    monkeypatch.setattr(processing, 'subsample', subsample)
+    monkeypatch.setattr(processing, 'do_estimation', estimate)
+    result = processing.do_per_lambda_convergence(data)
+    assert calls == [(0, 50), (50, 100)]
+    np.testing.assert_allclose(result.BAR.df, [2, -1])
+    np.testing.assert_allclose(result.BAR.ddf, [.5, 1.3])
+    np.testing.assert_allclose(result.index, [.25, .75])
+
+
+def test_bootstrap_exp_aggregates_windows_and_respects_sample_size(monkeypatch):
+    idx = pd.MultiIndex.from_product([range(4), [0., .5, 1.]], names=['time', 'fep-lambda'])
+    data = pd.DataFrame({'energy': range(12)}, index=idx)
+    sizes = []
+    def fake_choice(n, size):
+        sizes.append((n, size))
+        return np.arange(size) % n
+    def estimate(sample):
+        assert len(sample) in (3, 6)
+        return [0, .5, 1], [.25, .75], np.array([1., 3.]), np.array([-2., -4.])
+    monkeypatch.setattr(processing.np.random, 'choice', fake_choice)
+    monkeypatch.setattr(processing, 'get_exponential', estimate)
+    mean, forward, backward = processing.bootstrap_estimate(data, estimator='EXP', iterations=2, schedule=[10, 50])
+    assert sizes == [(4, 1)]*6 + [(4, 2)]*6
+    assert mean.variable.tolist() == [10, 10, 50, 50]
+    np.testing.assert_allclose(forward.value, [4]*4)
+    np.testing.assert_allclose(backward.value, [6]*4)
+    np.testing.assert_allclose(mean.value, [5]*4)
+
+
+def test_estimation_both_returns_per_window_and_cumulative(monkeypatch):
+    from safep import estimators
+    idx = pd.MultiIndex.from_tuples([(0, 0.), (0, .5), (0, 1.)], names=['time', 'fep-lambda'])
+    data = pd.DataFrame([[0, 1, 2], [-1, 0, 1], [-2, -1, 0]], index=idx, columns=[0., .5, 1.])
+    class FakeBAR:
+        def fit(self, samples):
+            assert len(samples) == 3
+            return self
+    monkeypatch.setattr(estimators, 'BAR', FakeBAR)
+    monkeypatch.setattr(estimators, 'get_BAR', lambda bar: (np.array([0., .5, 1.]), np.array([.25, .75]), pd.Series([0., 2., 5.]), np.array([2., 3.]), np.array([.3, .4]), np.array([0., .3, .5])))
+    monkeypatch.setattr(estimators, 'get_exponential', lambda samples: ([0., .5, 1.], [.25, .75], [1., 4.], [-2., -3.]))
+    per, cum = estimators.do_estimation(data, method='both')
+    np.testing.assert_allclose(per.index, [.25, .75])
+    np.testing.assert_allclose(per.BAR.df, [2, 3])
+    np.testing.assert_allclose(per.BAR.ddf, [.3, .4])
+    np.testing.assert_allclose(per.EXP.difference, [-1, 1])
+    np.testing.assert_allclose(cum.index, [0, .5, 1])
+    np.testing.assert_allclose(cum.BAR.f, [0, 2, 5])
+    np.testing.assert_allclose(cum.BAR.errors, [0, .3, .5])
+    np.testing.assert_allclose(cum.EXP.ff, [0, 1, 5])
+    np.testing.assert_allclose(cum.EXP.fb, [0, 2, 5])
+
+
+def test_process_replicas_uses_cache_or_raw_and_skips_missing(tmp_path, monkeypatch):
+    from safep import fepruns
+    for name in ('replica1', 'replica2', 'replica3'):
+        (tmp_path / name).mkdir()
+    (tmp_path / 'replica1' / 'decorrelated.csv').write_text('cached')
+    (tmp_path / 'replica2' / 'raw.fepout').write_text('raw')
+    args = SimpleNamespace(dataroot=tmp_path, replicas=['replica1', 'replica2', 'replica3'], filename_pattern='*.fepout')
+    calls = []
+    monkeypatch.setattr(fepruns.safep, 'read_UNK', lambda path: calls.append(('cache', path)) or 'cached-data')
+    monkeypatch.setattr(fepruns, 'read_and_decorrelate', lambda args, replica, path, files: calls.append(('raw', replica, path, files)) or 'raw-data')
+    monkeypatch.setattr(fepruns, 'FepRun', lambda *args: args)
+    result = fepruns.process_replicas(args, iter(['red', 'blue']))
+    assert list(result) == ['replica1', 'replica2']
+    assert result['replica1'][0] == 'cached-data' and result['replica1'][-1] == 'red'
+    assert result['replica2'][0] == 'raw-data' and result['replica2'][-1] == 'blue'
+    assert calls[0] == ('cache', tmp_path / 'replica1' / 'decorrelated.csv')
+    assert calls[1] == ('raw', 'replica2', tmp_path / 'replica2' / 'decorrelated.csv', [tmp_path / 'replica2' / 'raw.fepout'])
