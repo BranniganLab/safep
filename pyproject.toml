@@ -40,3 +40,7 @@ dev = [
     "approvaltests>=17.2.1",
     "pytest>=9.0.2",
 ]
+
+[tool.mutmut]
+source_paths = ["safep/"]
+pytest_add_cli_args_test_selection = ["tests/"]
