@@ -34,13 +34,3 @@ The following fresh assessment reported 729 survivors of 4,407 mutants (16.5% ov
 The next assessment reported 687 survivors of 4,407 total (15.6%) and 687 of 3,365 tested mutants (20.4%), with 87.7% combined coverage. Additional tests check changing-bias selection and FEP file-size reporting; their mutation impact awaits assessment.
 
 The latest fresh assessment meets the under-20% survival target: 671 of 3,365 mutants with selected tests survived (19.94%); 2,694 were killed and 1,042 had no selected tests. Survival among all 4,407 mutants was 15.23%. Combined statement and branch coverage was 87.9%, including test files. Pytest reported 76 passed and one expected failure; the expected failure documents the bundled FEP parser bug described above.
-
-## Previously untested active paths
-
-`test_previously_untested.py` covers CLI defaults and conversion, sample plots, aggregate and shared convergence figures, figure creation and filenames, equilibrium selection, alternative convergence, reading/decorrelation, and batch aggregation. Each test uses Given-When-Then documentation. The user excluded the legacy plotting function from testing; its mutants remain in the assessment denominator.
-
-Potential issue: `processing.batch_process` unpacks `read_and_process` into two values, but `read_and_process` returns only a dataframe. The batch aggregation test substitutes a tuple-returning reader to exercise downstream aggregation; it does not demonstrate that the real integration works.
-
-The next full assessment reported 3,232 killed, 860 survived and 315 with no tests: 1,175 of 4,407 undetected (26.66%). The 315 untested included 287 legacy-plot mutants, which the user excluded from testing. Additional tests now check the AFEP entry point, convergence error bars, KDE curves and general plot uncertainty intervals; the effect awaits assessment.
-
-The next fresh assessment reported 3,311 killed, 809 survived and 287 untested, all in excluded legacy plotting: 1,096 of 4,407 undetected (24.87%) overall and 809 of 4,120 (19.64%) outside legacy. New tests cover CLI validation and help, all parsed FEP record fields, aggregate statistics and shared convergence traces. Their mutation impact awaits assessment.
