@@ -211,3 +211,46 @@ def test_process_replicas_uses_cache_or_raw_and_skips_missing(tmp_path, monkeypa
     assert result['replica2'][0] == 'raw-data' and result['replica2'][-1] == 'blue'
     assert calls[0] == ('cache', tmp_path / 'replica1' / 'decorrelated.csv')
     assert calls[1] == ('raw', 'replica2', tmp_path / 'replica2' / 'decorrelated.csv', [tmp_path / 'replica2' / 'raw.fepout'])
+
+
+@pytest.mark.parametrize('force,decoupling,selected', [('-1', 'off', False), ('0', 'off', True), ('2', 'off', True), ('-1', 'on', True), ('-1', 'yes', True), ('-1', 'true', True)])
+def test_find_changing_bias(force, decoupling, selected, monkeypatch):
+    bias = {'targetForceConstant': force, 'decoupling': decoupling}
+    converted = {'name': 'selected'}
+    calls = []
+    monkeypatch.setattr(RFEP_analysis.safep, 'make_harmonicWall_from_Colvars', lambda item: calls.append(item) or converted)
+    result = RFEP_analysis.get_changing_bias([bias])
+    assert result == (converted if selected else None)
+    assert calls == ([bias] if selected else [])
+
+
+def test_find_changing_bias_skips_unchanging_and_stops_after_first(monkeypatch):
+    biases = [{'targetForceConstant': '-1', 'decoupling': 'off'}, {'targetForceConstant': '0', 'decoupling': 'off'}, {'targetForceConstant': '1', 'decoupling': 'off'}]
+    calls = []
+    monkeypatch.setattr(RFEP_analysis.safep, 'make_harmonicWall_from_Colvars', lambda b: calls.append(b) or b)
+    assert RFEP_analysis.get_changing_bias(biases) is biases[1]
+    assert calls == [biases[1]]
+    assert RFEP_analysis.get_changing_bias([]) is None
+
+
+def test_report_fepout_total_size_and_count(tmp_path, capsys):
+    from safep.fepruns import report_number_and_size_of_fepout_files
+    one, two = tmp_path / 'first', tmp_path / 'second'
+    one.write_bytes(b'a' * 10)
+    two.write_bytes(b'b' * 20)
+    report_number_and_size_of_fepout_files([one, two])
+    out = capsys.readouterr().out
+    assert 'Will process 2 fepout files.' in out
+    assert 'Total size:0.0GB' in out
+    report_number_and_size_of_fepout_files([])
+    assert 'Will process 0 fepout files.' in capsys.readouterr().out
+
+
+def test_report_file_sizes_in_gigabytes(monkeypatch, capsys):
+    from safep import fepruns
+    sizes = {'a': 1_000_000_000, 'b': 280_000_000}
+    monkeypatch.setattr(fepruns.os.path, 'getsize', sizes.__getitem__)
+    fepruns.report_number_and_size_of_fepout_files(['a', 'b'])
+    output = capsys.readouterr().out
+    assert '2 fepout files' in output
+    assert 'Total size:1.28GB' in output
