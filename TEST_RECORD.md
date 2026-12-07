@@ -32,3 +32,5 @@ The next fresh assessment reported 862 survivors of 4,407 mutants (19.6% overall
 The following fresh assessment reported 729 survivors of 4,407 mutants (16.5% overall; 21.7% of the 3,365 mutants with selected tests), 2,636 killed, and 87.1% combined coverage. New tests exercise per-window convergence, bootstrap sampling and aggregation, combined BAR/EXP output, and replica cache/raw selection; their mutation impact awaits assessment.
 
 The next assessment reported 687 survivors of 4,407 total (15.6%) and 687 of 3,365 tested mutants (20.4%), with 87.7% combined coverage. Additional tests check changing-bias selection and FEP file-size reporting; their mutation impact awaits assessment.
+
+The latest fresh assessment meets the under-20% survival target: 671 of 3,365 mutants with selected tests survived (19.94%); 2,694 were killed and 1,042 had no selected tests. Survival among all 4,407 mutants was 15.23%. Combined statement and branch coverage was 87.9%, including test files. Pytest reported 76 passed and one expected failure; the expected failure documents the bundled FEP parser bug described above.
