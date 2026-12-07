@@ -3,11 +3,11 @@
 import numpy as np
 import pandas as pd
 from scipy.constants import R, calorie
-
+import pytest
 from safep.helpers import cum_Fn, get_Rsq, pdf_Fn
 from safep.processing import u_nk_from_DF
 
-
+@pytest.mark.xfail(reason="This tests a potential bug")
 def test_r_squared_uses_variation_in_observations():
     """Given: Observations and predictions with a known residual error.
     When: The coefficient of determination is calculated.

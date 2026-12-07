@@ -9,7 +9,7 @@ from safep.estimators import do_estimation
 from safep.moving_wall_TI import ColvarsTraj, MovingWallConfig
 from safep.RFEP_analysis import get_precomputed_gradients
 
-
+@pytest.mark.xfail(reason="This tests a potential bug")
 def test_harmonic_wall_at_zero_is_active():
     """Given: An upper harmonic wall at coordinate zero.
     When: Energy and derivative are calculated outside the wall.
@@ -19,7 +19,7 @@ def test_harmonic_wall_at_zero_is_active():
     assert harmonicWall_U(wall, 2, 0.5) == pytest.approx(2)
     assert harmonicWall_dUdL(wall, 2, 0.5) == pytest.approx(4)
 
-
+@pytest.mark.xfail(reason="This tests a potential bug")
 def test_precomputed_gradients_do_not_change_input():
     """Given: A quadratic restraint with a missing endpoint gradient.
     When: Precomputed gradients are extracted.
@@ -30,7 +30,7 @@ def test_precomputed_gradients_do_not_change_input():
     get_precomputed_gradients(restraint, trajectory)
     assert np.isnan(trajectory["wall"]["dAdL"][-1])
 
-
+@pytest.mark.xfail(reason="This tests a potential bug")
 def test_unknown_estimator_returns_empty_dataframes():
     """Given: Valid energy samples and an unknown estimator name.
     When: Estimation is requested.

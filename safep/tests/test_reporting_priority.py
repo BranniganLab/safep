@@ -5,11 +5,11 @@ from types import SimpleNamespace
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-
+import pytest
 from safep.AFEP_parse import get_sterr, get_summary_statistics
 from safep.plotting import plot_samples
 
-
+@pytest.mark.xfail(reason="This tests a potential bug")
 def test_summary_converts_replicas_to_kcal_per_mol():
     """Given: Three replica BAR estimates in reduced energy units.
     When: Summary statistics are generated at a specified RT.

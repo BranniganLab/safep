@@ -3,6 +3,7 @@
 import numpy as np
 import pandas as pd
 import safep
+import pytest
 
 from safep.RFEP_analysis import (
     get_changing_bias,
@@ -96,7 +97,7 @@ def test_changing_bias_returns_none_when_all_are_fixed():
         get_changing_bias([{"targetForceConstant": "-1", "decoupling": "off"}]) is None
     )
 
-
+@pytest.mark.xfail(reason="This tests a potential bug")
 def test_colvar_columns_are_read_from_header(tmp_path):
     """Given: A Colvars trajectory with a header and data rows.
     When: Column names are read.

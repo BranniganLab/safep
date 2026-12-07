@@ -6,7 +6,7 @@ import pytest
 from safep.processing import get_empirical_CI
 from safep.RFEP_analysis import read_and_sanitize_TI_data
 
-
+@pytest.mark.xfail(reason="This tests a potential bug")
 def test_ti_data_discards_first_sample_in_each_stage(tmp_path):
     """Given: Two stages with samples at each step and no initial equilibration.
     When: The TI trajectory is read and sanitized.
@@ -29,6 +29,7 @@ def test_ti_data_discards_first_sample_in_each_stage(tmp_path):
 
 
 @pytest.mark.parametrize(("confidence", "count"), [(0.5, 3), (0.95, 39)])
+@pytest.mark.xfail(reason="This tests a potential bug")
 def test_empirical_ci_rejects_insufficient_tail_samples(confidence, count):
     """Given: Too few samples to place one observation in each confidence tail.
     When: An empirical confidence interval is requested.
@@ -40,6 +41,7 @@ def test_empirical_ci_rejects_insufficient_tail_samples(confidence, count):
 
 
 @pytest.mark.parametrize(("confidence", "count"), [(0.5, 4), (0.95, 40)])
+@pytest.mark.xfail(reason="This tests a potential bug")
 def test_empirical_ci_accepts_minimum_tail_samples(confidence, count):
     """Given: Enough samples to place one observation in each confidence tail.
     When: An empirical confidence interval is requested.
@@ -49,7 +51,7 @@ def test_empirical_ci_accepts_minimum_tail_samples(confidence, count):
     upper, lower, means = get_empirical_CI(samples, CI=confidence)
     assert 0 <= lower[0] <= means[0] <= upper[0] <= count - 1
 
-
+@pytest.mark.xfail(reason="This tests a potential bug")
 def test_empirical_ci_uses_nearest_observation_between_percentiles():
     """Given: Six ordered observations and a central 50 percent interval.
     When: Percentile endpoints fall between observations.

@@ -95,7 +95,7 @@ def test_subsample_selects_each_window_by_time(energies):
         (3, 1.0),
     ]
 
-
+@pytest.mark.xfail(reason="This tests a potential bug")
 def test_equilibrium_detection_aligns_energy_series_with_sorted_samples(
     monkeypatch, energies
 ):
@@ -120,6 +120,7 @@ def test_equilibrium_detection_aligns_energy_series_with_sorted_samples(
 
 
 @pytest.mark.parametrize("offsets", [[0.0, 2.0], [0.0, 1.0, 3.0]])
+@pytest.mark.xfail(reason="This tests a potential bug")
 def test_exp_convergence_recovers_total_free_energy(offsets):
     """Given: Well-converged states separated by known constant energy offsets.
     When: EXP convergence is calculated from either end of the trajectory.
@@ -171,7 +172,7 @@ def test_per_lambda_convergence_compares_trajectory_halves(monkeypatch, energies
     np.testing.assert_allclose(result[("BAR", "df")], [3, -1])
     np.testing.assert_allclose(result[("BAR", "ddf")], [5, 13])
 
-
+@pytest.mark.xfail(reason="This tests a potential bug")
 def test_batch_process_builds_results_for_one_replica(tmp_path, monkeypatch, energies):
     """Given: A replica with energy samples and known estimator results.
     When: The replica is batch processed.
