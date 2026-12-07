@@ -9,6 +9,11 @@ from safep import AFEP_parse, RFEP_analysis, processing
 
 
 def test_precomputed_gradients_decoupling_and_missing_endpoint():
+    """
+    Given decoupling gradients with a missing final value,
+    When precomputed gradients are converted,
+    Then the endpoint is zeroed and lambda and gradient signs are reversed.
+    """
     restraint = {'name': 'wall', 'lambdaExponent': 2, 'decoupling': True}
     trajectory = {'wall': {'L': [0., .4, 1.], 'dAdL': [2., 3., np.nan]}}
     result = RFEP_analysis.get_precomputed_gradients(restraint, trajectory)
@@ -18,6 +23,11 @@ def test_precomputed_gradients_decoupling_and_missing_endpoint():
 
 
 def test_precomputed_gradients_coupling_preserves_values():
+    """
+    Given coupling gradients with no conversion requested,
+    When precomputed gradients are read,
+    Then their lambda indices and values are preserved.
+    """
     trajectory = {'bias': {'L': [0., 1.], 'dAdL': [4., 7.]}}
     result = RFEP_analysis.get_precomputed_gradients({'name': 'bias'}, trajectory)
     np.testing.assert_allclose(result.index, [0, 1])
@@ -25,11 +35,21 @@ def test_precomputed_gradients_coupling_preserves_values():
 
 
 def test_trajectory_filename_selection(tmp_path):
+    """
+    Given explicit and prefix-based trajectory configurations,
+    When the trajectory filename is resolved,
+    Then the explicit filename takes precedence and the prefix provides a fallback.
+    """
     assert RFEP_analysis.get_colvars_traj_filename({'traj_file': 'custom.traj', 'output_prefix': 'ignored'}, tmp_path) == tmp_path / 'custom.traj'
     assert RFEP_analysis.get_colvars_traj_filename({'output_prefix': 'result'}, tmp_path) == tmp_path / 'result.colvars.traj'
 
 
 def test_summary_statistics_natural_order_and_error():
+    """
+    Given two replicas with known BAR values and errors,
+    When summary statistics are calculated,
+    Then replicas are naturally ordered and the mean and propagated error are correct.
+    """
     def run(value, error):
         return SimpleNamespace(cumulative=pd.DataFrame({('BAR', 'f'): [0, value], ('BAR', 'errors'): [0, error]}))
     args = SimpleNamespace(RT_kcal_per_mol=2.)
@@ -41,6 +61,11 @@ def test_summary_statistics_natural_order_and_error():
 
 
 def test_convergence_exp_uses_sample_percentiles(monkeypatch):
+    """
+    Given lambda-window data and deterministic exponential estimates,
+    When forward and backward convergence are computed,
+    Then the requested percentile ranges and returned estimates and errors match.
+    """
     idx = pd.MultiIndex.from_product([range(4), [0., 1.]], names=['time', 'fep-lambda'])
     data = pd.DataFrame({'energy': range(8)}, index=idx)
     calls = []
@@ -63,6 +88,11 @@ def test_convergence_exp_uses_sample_percentiles(monkeypatch):
 
 
 def test_convergence_bar_returns_estimate_and_error_for_each_direction(monkeypatch):
+    """
+    Given lambda-window data and deterministic BAR estimates,
+    When forward and backward convergence are computed,
+    Then each sampling range yields the expected estimate and error.
+    """
     idx = pd.MultiIndex.from_product([range(4), [0., 1.]], names=['time', 'fep-lambda'])
     data = pd.DataFrame({'energy': range(8)}, index=idx)
     monkeypatch.setattr(processing, 'subsample', lambda groups, low, high: (low, high))
@@ -79,6 +109,11 @@ def test_convergence_bar_returns_estimate_and_error_for_each_direction(monkeypat
 
 
 def test_missing_initialization_and_empty_log():
+    """
+    Given an empty log and a log with a Colvars initialization line,
+    When global configuration is initialized,
+    Then the empty log is rejected and the version and line number are returned.
+    """
     from safep.fileIO import initialize_global_conf
     with pytest.raises(ValueError, match='empty'):
         initialize_global_conf([])
@@ -88,6 +123,11 @@ def test_missing_initialization_and_empty_log():
 
 
 def test_fepout_guess_lambda_and_both_directions(tmp_path, capsys):
+    """
+    Given FEP records without an initial lambda but with forward and backward targets,
+    When the files are parsed using the filename-derived lambda,
+    Then the resulting windows, directions and energy differences are correct.
+    """
     from safep.fileIO import read_FEPOUT, read_Files
     path = tmp_path / 'window75.fepout'
     path.write_text('# LAMBDA2 0.90 LAMBDA_IDWS 0.50\nFepEnergy: 10 1 2 3 5 6 7 300 8\nFepE_back: 20 2 3 4 7 -1 -2 301 -3\n')
@@ -106,6 +146,11 @@ def test_fepout_guess_lambda_and_both_directions(tmp_path, capsys):
 
 
 def test_fepout_unexpected_record_is_reported(tmp_path, capsys):
+    """
+    Given an FEP file containing an unrecognized record,
+    When the file is parsed,
+    Then the parser reports the unexpected record.
+    """
     from safep.fileIO import read_FEPOUT
     path = tmp_path / 'window50.fepout'
     path.write_text('not_an_energy_record 1 2\n')
@@ -114,6 +159,11 @@ def test_fepout_unexpected_record_is_reported(tmp_path, capsys):
 
 
 def test_pdf_ml_grid_histogram_and_fit():
+    """
+    Given asymmetric forward and backward discrepancies,
+    When a maximum-likelihood PDF is calculated,
+    Then the sorted data, fit, histogram and density grids agree with independent calculations.
+    """
     from scipy.stats import norm
     forward = np.array([1., 4., 0., 3., 2.])
     backward = np.array([.5, -1., 0., .5, -2.])
@@ -131,6 +181,11 @@ def test_pdf_ml_grid_histogram_and_fit():
 
 
 def test_per_lambda_convergence_uses_half_windows_and_error_quadrature(monkeypatch):
+    """
+    Given BAR estimates and uncertainties for the first and second halves,
+    When per-lambda convergence is calculated,
+    Then window differences and quadrature-combined errors are returned.
+    """
     idx = pd.MultiIndex.from_product([range(2), [0., 1.]], names=['time', 'fep-lambda'])
     data = pd.DataFrame({'energy': range(4)}, index=idx)
     calls = []
@@ -152,6 +207,11 @@ def test_per_lambda_convergence_uses_half_windows_and_error_quadrature(monkeypat
 
 
 def test_bootstrap_exp_aggregates_windows_and_respects_sample_size(monkeypatch):
+    """
+    Given three lambda windows and deterministic bootstrap draws,
+    When exponential bootstrap estimates are calculated at two sample sizes,
+    Then the sampled sizes and forward, backward and mean totals are correct.
+    """
     idx = pd.MultiIndex.from_product([range(4), [0., .5, 1.]], names=['time', 'fep-lambda'])
     data = pd.DataFrame({'energy': range(12)}, index=idx)
     sizes = []
@@ -172,6 +232,11 @@ def test_bootstrap_exp_aggregates_windows_and_respects_sample_size(monkeypatch):
 
 
 def test_estimation_both_returns_per_window_and_cumulative(monkeypatch):
+    """
+    Given known BAR and exponential estimator results for three states,
+    When both estimates are combined,
+    Then per-window and cumulative results contain the expected values and errors.
+    """
     from safep import estimators
     idx = pd.MultiIndex.from_tuples([(0, 0.), (0, .5), (0, 1.)], names=['time', 'fep-lambda'])
     data = pd.DataFrame([[0, 1, 2], [-1, 0, 1], [-2, -1, 0]], index=idx, columns=[0., .5, 1.])
@@ -195,6 +260,11 @@ def test_estimation_both_returns_per_window_and_cumulative(monkeypatch):
 
 
 def test_process_replicas_uses_cache_or_raw_and_skips_missing(tmp_path, monkeypatch):
+    """
+    Given replicas with cached data, raw data and no files,
+    When the replicas are processed,
+    Then cache and raw paths are selected, missing input is skipped and colors are assigned.
+    """
     from safep import fepruns
     for name in ('replica1', 'replica2', 'replica3'):
         (tmp_path / name).mkdir()
@@ -215,6 +285,11 @@ def test_process_replicas_uses_cache_or_raw_and_skips_missing(tmp_path, monkeypa
 
 @pytest.mark.parametrize('force,decoupling,selected', [('-1', 'off', False), ('0', 'off', True), ('2', 'off', True), ('-1', 'on', True), ('-1', 'yes', True), ('-1', 'true', True)])
 def test_find_changing_bias(force, decoupling, selected, monkeypatch):
+    """
+    Given a bias with specified target force and decoupling setting,
+    When the changing bias is selected,
+    Then the bias is converted only when its settings indicate a change.
+    """
     bias = {'targetForceConstant': force, 'decoupling': decoupling}
     converted = {'name': 'selected'}
     calls = []
@@ -225,6 +300,11 @@ def test_find_changing_bias(force, decoupling, selected, monkeypatch):
 
 
 def test_find_changing_bias_skips_unchanging_and_stops_after_first(monkeypatch):
+    """
+    Given multiple biases including an unchanged bias and two changing biases,
+    When the changing bias is selected,
+    Then the first changing bias is returned and later biases are ignored.
+    """
     biases = [{'targetForceConstant': '-1', 'decoupling': 'off'}, {'targetForceConstant': '0', 'decoupling': 'off'}, {'targetForceConstant': '1', 'decoupling': 'off'}]
     calls = []
     monkeypatch.setattr(RFEP_analysis.safep, 'make_harmonicWall_from_Colvars', lambda b: calls.append(b) or b)
@@ -234,6 +314,11 @@ def test_find_changing_bias_skips_unchanging_and_stops_after_first(monkeypatch):
 
 
 def test_report_fepout_total_size_and_count(tmp_path, capsys):
+    """
+    Given two small FEP files or an empty file list,
+    When file totals are reported,
+    Then the printed counts and total sizes match the input.
+    """
     from safep.fepruns import report_number_and_size_of_fepout_files
     one, two = tmp_path / 'first', tmp_path / 'second'
     one.write_bytes(b'a' * 10)
@@ -247,6 +332,11 @@ def test_report_fepout_total_size_and_count(tmp_path, capsys):
 
 
 def test_report_file_sizes_in_gigabytes(monkeypatch, capsys):
+    """
+    Given two files with known sizes,
+    When their total size is reported,
+    Then the count and rounded total in gigabytes are correct.
+    """
     from safep import fepruns
     sizes = {'a': 1_000_000_000, 'b': 280_000_000}
     monkeypatch.setattr(fepruns.os.path, 'getsize', sizes.__getitem__)

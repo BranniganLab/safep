@@ -16,6 +16,11 @@ def close_figures():
 
 @pytest.mark.parametrize('style,pdf', [('classic', 'Histogram'), ('lines', 'KDE')])
 def test_general_plot_data_and_hysteresis(style, pdf):
+    """
+    Given cumulative and per-window estimates,
+    When a general plot is made with histogram or KDE hysteresis,
+    Then the plotted values, axes and annotation reflect the supplied data.
+    """
     cumulative = pd.DataFrame({('BAR','f'): [0., 1., 3., 4.], ('BAR','errors'): [0., .1, .2, .3]}, index=[0., .3, .6, 1.])
     per = pd.DataFrame({('BAR','df'): [1., 2., 1.], ('BAR','ddf'): [.1, .2, .1], ('EXP','dG_f'): [1., 2., 1.], ('EXP','dG_b'): [-.9, -1.8, -1.3], ('EXP','difference'): [.1, .2, -.3]}, index=[.15, .45, .8])
     fig, axes = plotting.plot_general(cumulative, (-1, 10), per, (-3, 5), 2, hysttype=style, pdf_type=pdf, errorbars=False)
@@ -27,6 +32,11 @@ def test_general_plot_data_and_hysteresis(style, pdf):
 
 
 def test_convergence_and_discrepancy_plots():
+    """
+    Given forward and backward convergence and discrepancy values,
+    When the plotting helpers are called,
+    Then the returned axes show the expected labels and limits.
+    """
     fig, ax = plt.subplots()
     plotting.convergence_plot(ax, np.array([1., 2.]), np.array([.1, .2]), np.array([1.5, 2.]), np.array([.3, .2]), errorbars=False)
     assert ax.get_xlabel() == 'Fraction of Simulation Time'

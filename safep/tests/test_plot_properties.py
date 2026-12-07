@@ -27,6 +27,11 @@ def numeric(values):
 
 
 def test_general_plot_reuses_axes_and_plots_window_data(plot_data):
+    """
+    Given existing axes and cumulative and per-window estimates,
+    When a general plot is drawn with custom options,
+    Then the existing axes show the expected data, labels, size and limits.
+    """
     cumulative, per = plot_data
     fig, axes = plt.subplots(4, 1)
     result, actual_axes = plotting.plot_general(cumulative, (-2, 9), per, (-4, 6), 2, fig=fig, axes=axes, width=7, height=2, pdf_type='Histogram', color='green', label='sample', hysttype='lines', xlim=[-.8, .8], fontsize=10)
@@ -50,6 +55,11 @@ def test_general_plot_reuses_axes_and_plots_window_data(plot_data):
 
 @pytest.mark.parametrize('errorbars', [True, False])
 def test_convergence_plot_displays_both_directions(errorbars):
+    """
+    Given forward and backward estimates with uncertainties,
+    When a convergence plot is drawn with error bars enabled or disabled,
+    Then both series, colors, legend and uncertainty settings are displayed.
+    """
     fig, ax = plt.subplots()
     fs = np.array([1., 2., 3.]); ferr = np.array([.1, .2, .3])
     bs = np.array([2.5, 2.8, 3.]); berr = np.array([.4, .3, .2])
@@ -66,6 +76,11 @@ def test_convergence_plot_displays_both_directions(errorbars):
 
 
 def test_hysteresis_histogram_and_annotation(plot_data):
+    """
+    Given per-window discrepancies,
+    When classic hysteresis and a histogram are plotted,
+    Then the line segments, histogram bins and annotation reflect the input.
+    """
     _, per = plot_data
     fig, (hyst, pdf) = plt.subplots(1, 2)
     a, b = plotting.plot_hysteresis((hyst, pdf), per, 'classic', color='orange', fontsize=9, pdf_type='Histogram', xlim=[-1, 1])
@@ -83,6 +98,11 @@ def test_hysteresis_histogram_and_annotation(plot_data):
 
 
 def test_hysteresis_without_text_and_bad_style(plot_data):
+    """
+    Given per-window discrepancies and plotting options,
+    When hysteresis is drawn without a textbox or with an invalid style,
+    Then the textbox is omitted and the invalid style is rejected.
+    """
     _, per = plot_data
     fig, axes = plt.subplots(1, 2)
     plotting.plot_hysteresis(axes, per, 'lines', pdf_type='Histogram', textbox=False)
@@ -92,6 +112,11 @@ def test_hysteresis_without_text_and_bad_style(plot_data):
 
 
 def test_harmonic_wall_factory_arguments_and_default_decoupling():
+    """
+    Given explicit harmonic-wall parameters and different force constants,
+    When walls are constructed with default and explicit decoupling,
+    Then the settings and inferred decoupling flags are preserved.
+    """
     wall = TI.make_harmonicWall(FC=3, targetFC=4, targetFE=2, upperWalls=5, lowerWalls=-2, schedule=[0, 1], numSteps=40, targetEQ=12, name='test', lambdaExp=3)
     assert wall == {'name': 'test', 'targetForceConstant': 4, 'lambdaExponent': 2, 'forceConstant': 3, 'upperWalls': 5, 'schedule': [0, 1], 'targetNumSteps': 40, 'targetEquilSteps': 12, 'lowerWalls': -2, 'lambdaExp': 3, 'decoupling': False}
     assert TI.make_harmonicWall(FC=3, targetFC=0)['decoupling'] is True
@@ -100,6 +125,11 @@ def test_harmonic_wall_factory_arguments_and_default_decoupling():
 
 
 def test_ti_plot_values_dimensions_and_legend():
+    """
+    Given cumulative and per-window TI estimates,
+    When the TI plot is generated with custom dimensions and color,
+    Then the lines, labels, legend and figure dimensions match the input.
+    """
     cumulative = pd.DataFrame({'dG': [0., 2., 3.], 'error': [0., .2, .4]}, index=[0., .5, 1.])
     per = pd.DataFrame({'dGdL': [1., 4., 3.], 'error': [.1, .3, .2]}, index=[0., .5, 1.])
     fig, (cum, each) = TI.plot_TI(cumulative, per, width=5, height=2, color='brown', fontsize=14)
@@ -115,6 +145,11 @@ def test_ti_plot_values_dimensions_and_legend():
 
 
 def test_minimal_convergence_plot_error_intervals():
+    """
+    Given two convergence values and uncertainties,
+    When the minimal convergence plot is drawn,
+    Then the points and error intervals have the expected positions and label.
+    """
     _, ax = plt.subplots()
     assert plotting.do_conv_plot(ax, [0.2, .9], [2., 4.], [.5, 1.], 'purple', label='Replica') is ax
     line = ax.lines[0]
@@ -130,6 +165,11 @@ def test_minimal_convergence_plot_error_intervals():
 
 
 def test_textbox_statistics_and_options():
+    """
+    Given discrepancy values and a PDF with a known mode,
+    When the hysteresis annotation is added with custom placement,
+    Then the annotation reports the expected statistics and placement.
+    """
     _, ax = plt.subplots()
     assert plotting.add_hyst_textbox([1, 2, 3], [-2, 0, 2], [.1, .6, .3], ax, xoffset=.3, yoffset=.7, fs=9) is ax
     annotation = ax.texts[0]
@@ -142,6 +182,11 @@ def test_textbox_statistics_and_options():
 
 
 def test_discrepancy_plot_uses_sum_and_lambda_values():
+    """
+    Given forward and backward estimates at two lambda midpoints,
+    When a discrepancy plot is drawn,
+    Then the vertical segments show their sums at the correct positions.
+    """
     _, ax = plt.subplots()
     result = plotting.fb_discrepancy_plot([.25, .75], np.array([2., 5.]), [-1., -3.])
     assert result is ax

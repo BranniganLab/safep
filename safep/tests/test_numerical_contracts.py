@@ -12,6 +12,11 @@ from safep.moving_wall_TI import ColvarsTraj, MovingWallConfig, get_total_free_e
 
 
 def test_normal_helpers_and_moving_average():
+    """
+    Given known normal distributions and a short sequence,
+    When the helper functions are evaluated,
+    Then the CDF, PDF, moving average and perfect-fit score match their expected values.
+    """
     assert helpers.cum_Fn(2, 2, 3) == pytest.approx(0.5)
     assert helpers.pdf_Fn(2, 2, 3) == pytest.approx(norm.pdf(2, 2, 3))
     np.testing.assert_allclose(helpers.moving_average([1, 2, 3, 4], 3), [1, 2, 3, 7/3])
@@ -20,6 +25,11 @@ def test_normal_helpers_and_moving_average():
 
 @pytest.mark.parametrize('decoupling,energy,derivative', [(True, 1.25, -5), (False, 6.0, 4.0)])
 def test_harmonic_wall_energy_and_gradient(decoupling, energy, derivative):
+    """
+    Given a harmonic wall and coordinates inside and outside it,
+    When energy and lambda derivatives are calculated for coupling and decoupling,
+    Then the values match analytical results and finite differences.
+    """
     wall = TI.make_harmonicWall(FC=10, targetFC=18, targetFE=2, upperWalls=1, lowerWalls=-1, decoupling=decoupling)
     for coordinate in (2, -2):
         assert TI.harmonicWall_U(wall, coordinate, 0.5) == pytest.approx(energy)
@@ -32,6 +42,11 @@ def test_harmonic_wall_energy_and_gradient(decoupling, energy, derivative):
 
 
 def test_moving_wall_boundary_stages_and_force(capsys):
+    """
+    Given a linear moving wall and samples at stage boundaries,
+    When stages, positions and forces are calculated,
+    Then their values and validation warnings match the configuration.
+    """
     config = MovingWallConfig(dict(stepsperstage=10, stages=2, initialequil=5, initialWall=3, finalWall=1, spring=2))
     traj = ColvarsTraj(pd.DataFrame({'DBC': [4, 3, 3, 3, 3]}, index=[5, 14, 15, 25, 35]))
     traj.get_force(config)
@@ -47,12 +62,22 @@ def test_moving_wall_boundary_stages_and_force(capsys):
 
 
 def test_integral_nonuniform_and_reversed():
+    """
+    Given gradients on a nonuniform wall-position grid,
+    When the gradients are integrated in both directions,
+    Then the trapezoidal results have equal magnitude and opposite signs.
+    """
     frame = pd.DataFrame({'wall_position': [3., 2., 0.], 'dUdw': [1., 3., 5.]})
     assert get_total_free_energy(frame) == pytest.approx(-10)
     assert get_total_free_energy(frame.iloc[::-1]) == pytest.approx(10)
 
 
 def test_bar_extraction_uses_adjacent_differences_and_quadrature():
+    """
+    Given a fitted BAR-like result with three states,
+    When the BAR values are extracted,
+    Then state differences and accumulated errors match adjacent values and quadrature.
+    """
     bar = SimpleNamespace(states_=['0', '0.4', '1'], delta_f_=pd.DataFrame([[0, 2, 5], [-2, 0, 3], [-5, -3, 0]]), d_delta_f_=pd.DataFrame([[0, 0.3, 0], [0.3, 0, 0.4], [0, 0.4, 0]]))
     l, mid, cumulative, delta, error, total = estimators.get_BAR(bar)
     np.testing.assert_allclose(l, [0, .4, 1])
@@ -64,6 +89,11 @@ def test_bar_extraction_uses_adjacent_differences_and_quadrature():
 
 
 def test_csv_roundtrip_and_overwrite_guard(tmp_path):
+    """
+    Given an energy dataframe and a new CSV path,
+    When it is saved, reloaded and saved again with safety on and off,
+    Then the data round-trip and the overwrite guard preserves the original until disabled.
+    """
     idx = pd.MultiIndex.from_tuples([(0., 0.), (1., 1.)], names=['time', 'fep-lambda'])
     frame = pd.DataFrame([[0., 1.], [-1., 0.]], index=idx, columns=[0., 1.])
     path = tmp_path / 'unk.csv'
@@ -77,6 +107,11 @@ def test_csv_roundtrip_and_overwrite_guard(tmp_path):
 
 
 def test_statistics_and_linear_slopes():
+    """
+    Given grouped samples and a linear sequence,
+    When limits and moving slopes are calculated,
+    Then the results match the means, deviations and linear slope.
+    """
     samples = pd.DataFrame({'variable': [10, 10, 20, 20], 'value': [1, 3, 4, 8]})
     upper, lower, mean = processing.get_limits(samples)
     np.testing.assert_allclose(upper, [3, 8])
@@ -88,6 +123,11 @@ def test_statistics_and_linear_slopes():
 
 
 def test_colvars_wall_configuration_and_schedule():
+    """
+    Given Colvars wall configurations with explicit and default schedules,
+    When the configurations are converted into harmonic walls,
+    Then the settings, schedules and invalid-input handling are correct.
+    """
     conf = dict(key='harmonicwalls', colvars='{DBC}', name='wall', forceConstant='10', targetForceConstant='0', lowerWalls='{-2}', upperWalls='{2}', targetNumSteps='100', targetNumStages='2', targetEquilSteps='10', decoupling='yes', targetForceExponent='2', lambdaSchedule='{0, 0.2, 1}')
     wall = TI.make_harmonicWall_from_Colvars(conf)
     assert wall['colvar'] == 'DBC'
@@ -109,6 +149,11 @@ def test_colvars_wall_configuration_and_schedule():
 
 
 def test_process_ti_integration_and_endpoint():
+    """
+    Given two TI windows for a decoupling wall,
+    When the gradients and cumulative free energies are computed,
+    Then the missing endpoint and trapezoidal integrals have the expected values.
+    """
     wall = TI.make_harmonicWall(FC=2, targetFE=1, upperWalls=1)
     data = pd.DataFrame({'L': [0, 0, .5, .5], 'DBC': [2, 3, 2, 3]})
     per, cumulative = TI.process_TI(data, wall, [0, .5])
@@ -119,6 +164,11 @@ def test_process_ti_integration_and_endpoint():
 
 
 def test_exponential_estimation_and_bootstrap():
+    """
+    Given constant energy differences for two lambda states,
+    When exponential estimates, bootstrap samples and a percentile subset are computed,
+    Then the estimates and selected sample times match the constructed data.
+    """
     idx = pd.MultiIndex.from_product([[0, 1, 2, 3], [0., 1.]], names=['time', 'fep-lambda'])
     energies = pd.DataFrame([[0, 2] if state == 0 else [-2, 0] for _, state in idx], index=idx, columns=[0., 1.])
     per, cumulative = estimators.do_estimation(energies, method='EXP')
@@ -137,6 +187,11 @@ def test_exponential_estimation_and_bootstrap():
 
 @pytest.mark.xfail(strict=True, raises=TypeError, reason="parsed lambda is a string passed to numpy.isnan")
 def test_fepout_parser_with_real_sample():
+    """
+    Given the bundled NAMD FEP output files,
+    When the files are parsed and combined,
+    Then their window, direction and energy differences are consistent.
+    """
     from pathlib import Path
     files = sorted((Path(__file__).parent.parent.parent / 'Sample_Notebooks' / 'Sample_Data').glob('idws*.fepout'))
     data = fileIO.read_Files([str(p) for p in files])
@@ -147,6 +202,11 @@ def test_fepout_parser_with_real_sample():
 
 
 def test_reduced_energy_conversion_and_filter():
+    """
+    Given dense forward and backward energy records,
+    When they are converted to reduced energies,
+    Then the temperature scaling, state alignment and zero diagonal are correct.
+    """
     from scipy.constants import R, calorie
     data = pd.DataFrame({'step': [0, 1, 0, 1], 'FromLambda': [0., 0., 1., 1.], 'ToLambda': [1., 1., 0., 0.], 'dE': [1., 2., -1., -2.]})
     result = processing.u_nk_from_DF(data, 300, 0)
@@ -158,6 +218,11 @@ def test_reduced_energy_conversion_and_filter():
 
 
 def test_free_energy_from_dense_input():
+    """
+    Given constant forward and backward energy changes,
+    When exponential free energies are calculated at a known temperature,
+    Then the results match the analytical reduced energies.
+    """
     from scipy.constants import R, calorie
     data = pd.DataFrame({'up': [True, True, False, False], 'dE': [1., 1., -2., -2.]}, index=[.5, .5, .5, .5])
     forward, backward = estimators.get_dG_from_data(data, 300)
@@ -167,6 +232,11 @@ def test_free_energy_from_dense_input():
 
 
 def test_pdf_maximum_likelihood_and_empirical_interval():
+    """
+    Given a symmetric set of discrepancies and grouped samples,
+    When the PDF and empirical interval are calculated,
+    Then the fitted parameters, array sizes and interval values match expectations.
+    """
     x, y, centers, hist, fitted, grid, pdf, expected = processing.get_PDF(np.array([-2., -1., 0., 1., 2.]), np.zeros(5), DiscrepancyFitting='ML', dx=.5, binNum=4)
     np.testing.assert_allclose(x, [-2, -1, 0, 1, 2])
     np.testing.assert_allclose(y, [0, .2, .4, .6, .8])
@@ -180,6 +250,11 @@ def test_pdf_maximum_likelihood_and_empirical_interval():
 
 
 def test_read_and_process_option_dispatch(monkeypatch):
+    """
+    Given FEP input files and selected processing options,
+    When the input is read with and without equilibrium detection and decorrelation,
+    Then files are naturally sorted and the requested processing path is called.
+    """
     calls = []
     original = pd.DataFrame({'value': [1]})
     monkeypatch.setattr(processing.namd, 'extract_u_nk', lambda files, temperature: calls.append((files, temperature)) or original)
@@ -194,6 +269,11 @@ def test_read_and_process_option_dispatch(monkeypatch):
 
 
 def test_decorrelation_and_sample_counts(monkeypatch):
+    """
+    Given unsorted lambda windows including an empty sample,
+    When sample counts and decorrelation are computed,
+    Then counts exclude empty samples and each sorted window uses the requested method.
+    """
     idx = pd.MultiIndex.from_tuples([(1, 1.), (0, 0.), (1, 0.), (0, 1.)], names=['time', 'fep-lambda'])
     data = pd.DataFrame({1.: [3., np.nan, 2., 4.], 0.: [2., np.nan, 1., 3.]}, index=idx)
     counts = processing.get_n_samples(data)
