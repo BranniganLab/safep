@@ -1,0 +1,326 @@
+Lambda_0/Production_MD/md0.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_0/Production_MD/md0.xvg: 0.0 - 5000.0; lambda = (0, 0, 0, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (25001 pts)
+        dH/dl (coul-lambda) (25001 pts)
+        dH/dl (vdw-lambda) (25001 pts)
+        dH/dl (bonded-lambda) (25001 pts)
+        dH/dl (restraint-lambda) (25001 pts)
+        delta H to (0, 0, 0, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.05, 0, 0) (25001 pts)
+
+
+Lambda_1/Production_MD/md1.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_1/Production_MD/md1.xvg: 0.0 - 468.4; lambda = (0, 0, 0.05, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (2343 pts)
+        dH/dl (coul-lambda) (2343 pts)
+        dH/dl (vdw-lambda) (2343 pts)
+        dH/dl (bonded-lambda) (2343 pts)
+        dH/dl (restraint-lambda) (2343 pts)
+        delta H to (0, 0, 0, 0, 0) (2343 pts)
+        delta H to (0, 0, 0.05, 0, 0) (2343 pts)
+        delta H to (0, 0, 0.01, 0, 0) (2343 pts)
+
+
+Lambda_2/Production_MD/md2.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_2/Production_MD/md2.xvg: 0.0 - 5000.0; lambda = (0, 0, 0.01, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (25001 pts)
+        dH/dl (coul-lambda) (25001 pts)
+        dH/dl (vdw-lambda) (25001 pts)
+        dH/dl (bonded-lambda) (25001 pts)
+        dH/dl (restraint-lambda) (25001 pts)
+        delta H to (0, 0, 0.05, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.01, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.015, 0, 0) (25001 pts)
+
+
+Lambda_3/Production_MD/md3.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_3/Production_MD/md3.xvg: 0.0 - 5000.0; lambda = (0, 0, 0.015, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (25001 pts)
+        dH/dl (coul-lambda) (25001 pts)
+        dH/dl (vdw-lambda) (25001 pts)
+        dH/dl (bonded-lambda) (25001 pts)
+        dH/dl (restraint-lambda) (25001 pts)
+        delta H to (0, 0, 0.01, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.015, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.2, 0, 0) (25001 pts)
+
+
+Lambda_4/Production_MD/md4.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_4/Production_MD/md4.xvg: 0.0 - 5000.0; lambda = (0, 0, 0.2, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (25001 pts)
+        dH/dl (coul-lambda) (25001 pts)
+        dH/dl (vdw-lambda) (25001 pts)
+        dH/dl (bonded-lambda) (25001 pts)
+        dH/dl (restraint-lambda) (25001 pts)
+        delta H to (0, 0, 0.015, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.2, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.25, 0, 0) (25001 pts)
+
+
+Lambda_5/Production_MD/md5.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_5/Production_MD/md5.xvg: 0.0 - 5000.0; lambda = (0, 0, 0.25, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (25001 pts)
+        dH/dl (coul-lambda) (25001 pts)
+        dH/dl (vdw-lambda) (25001 pts)
+        dH/dl (bonded-lambda) (25001 pts)
+        dH/dl (restraint-lambda) (25001 pts)
+        delta H to (0, 0, 0.2, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.25, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.3, 0, 0) (25001 pts)
+
+
+Lambda_6/Production_MD/md6.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_6/Production_MD/md6.xvg: 0.0 - 5000.0; lambda = (0, 0, 0.3, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (25001 pts)
+        dH/dl (coul-lambda) (25001 pts)
+        dH/dl (vdw-lambda) (25001 pts)
+        dH/dl (bonded-lambda) (25001 pts)
+        dH/dl (restraint-lambda) (25001 pts)
+        delta H to (0, 0, 0.25, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.3, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.35, 0, 0) (25001 pts)
+
+
+Lambda_7/Production_MD/md7.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_7/Production_MD/md7.xvg: 0.0 - 5000.0; lambda = (0, 0, 0.35, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (25001 pts)
+        dH/dl (coul-lambda) (25001 pts)
+        dH/dl (vdw-lambda) (25001 pts)
+        dH/dl (bonded-lambda) (25001 pts)
+        dH/dl (restraint-lambda) (25001 pts)
+        delta H to (0, 0, 0.3, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.35, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.4, 0, 0) (25001 pts)
+
+
+Lambda_8/Production_MD/md8.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_8/Production_MD/md8.xvg: 0.0 - 3041.4; lambda = (0, 0, 0.4, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (15208 pts)
+        dH/dl (coul-lambda) (15208 pts)
+        dH/dl (vdw-lambda) (15208 pts)
+        dH/dl (bonded-lambda) (15208 pts)
+        dH/dl (restraint-lambda) (15208 pts)
+        delta H to (0, 0, 0.35, 0, 0) (15208 pts)
+        delta H to (0, 0, 0.4, 0, 0) (15208 pts)
+        delta H to (0, 0, 0.45, 0, 0) (15208 pts)
+
+
+Lambda_9/Production_MD/md9.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_9/Production_MD/md9.xvg: 0.0 - 5000.0; lambda = (0, 0, 0.45, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (25001 pts)
+        dH/dl (coul-lambda) (25001 pts)
+        dH/dl (vdw-lambda) (25001 pts)
+        dH/dl (bonded-lambda) (25001 pts)
+        dH/dl (restraint-lambda) (25001 pts)
+        delta H to (0, 0, 0.4, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.45, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.5, 0, 0) (25001 pts)
+
+
+Lambda_10/Production_MD/md10.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_10/Production_MD/md10.xvg: 0.0 - 5000.0; lambda = (0, 0, 0.5, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (25001 pts)
+        dH/dl (coul-lambda) (25001 pts)
+        dH/dl (vdw-lambda) (25001 pts)
+        dH/dl (bonded-lambda) (25001 pts)
+        dH/dl (restraint-lambda) (25001 pts)
+        delta H to (0, 0, 0.45, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.5, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.55, 0, 0) (25001 pts)
+
+
+Lambda_11/Production_MD/md11.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_11/Production_MD/md11.xvg: 0.0 - 5000.0; lambda = (0, 0, 0.55, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (25001 pts)
+        dH/dl (coul-lambda) (25001 pts)
+        dH/dl (vdw-lambda) (25001 pts)
+        dH/dl (bonded-lambda) (25001 pts)
+        dH/dl (restraint-lambda) (25001 pts)
+        delta H to (0, 0, 0.5, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.55, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.6, 0, 0) (25001 pts)
+
+
+Lambda_12/Production_MD/md12.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_12/Production_MD/md12.xvg: 0.0 - 5000.0; lambda = (0, 0, 0.6, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (25001 pts)
+        dH/dl (coul-lambda) (25001 pts)
+        dH/dl (vdw-lambda) (25001 pts)
+        dH/dl (bonded-lambda) (25001 pts)
+        dH/dl (restraint-lambda) (25001 pts)
+        delta H to (0, 0, 0.55, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.6, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.65, 0, 0) (25001 pts)
+
+
+Lambda_13/Production_MD/md13.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_13/Production_MD/md13.xvg: 0.0 - 5000.0; lambda = (0, 0, 0.65, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (25001 pts)
+        dH/dl (coul-lambda) (25001 pts)
+        dH/dl (vdw-lambda) (25001 pts)
+        dH/dl (bonded-lambda) (25001 pts)
+        dH/dl (restraint-lambda) (25001 pts)
+        delta H to (0, 0, 0.6, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.65, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.7, 0, 0) (25001 pts)
+
+
+Lambda_14/Production_MD/md14.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_14/Production_MD/md14.xvg: 0.0 - 5000.0; lambda = (0, 0, 0.7, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (25001 pts)
+        dH/dl (coul-lambda) (25001 pts)
+        dH/dl (vdw-lambda) (25001 pts)
+        dH/dl (bonded-lambda) (25001 pts)
+        dH/dl (restraint-lambda) (25001 pts)
+        delta H to (0, 0, 0.65, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.7, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.75, 0, 0) (25001 pts)
+
+
+Lambda_15/Production_MD/md15.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_15/Production_MD/md15.xvg: 0.0 - 5000.0; lambda = (0, 0, 0.75, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (25001 pts)
+        dH/dl (coul-lambda) (25001 pts)
+        dH/dl (vdw-lambda) (25001 pts)
+        dH/dl (bonded-lambda) (25001 pts)
+        dH/dl (restraint-lambda) (25001 pts)
+        delta H to (0, 0, 0.7, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.75, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.8, 0, 0) (25001 pts)
+
+
+Lambda_16/Production_MD/md16.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_16/Production_MD/md16.xvg: 0.0 - 5000.0; lambda = (0, 0, 0.8, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (25001 pts)
+        dH/dl (coul-lambda) (25001 pts)
+        dH/dl (vdw-lambda) (25001 pts)
+        dH/dl (bonded-lambda) (25001 pts)
+        dH/dl (restraint-lambda) (25001 pts)
+        delta H to (0, 0, 0.75, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.8, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.85, 0, 0) (25001 pts)
+
+
+Lambda_17/Production_MD/md17.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_17/Production_MD/md17.xvg: 0.0 - 5000.0; lambda = (0, 0, 0.85, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (25001 pts)
+        dH/dl (coul-lambda) (25001 pts)
+        dH/dl (vdw-lambda) (25001 pts)
+        dH/dl (bonded-lambda) (25001 pts)
+        dH/dl (restraint-lambda) (25001 pts)
+        delta H to (0, 0, 0.8, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.85, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.9, 0, 0) (25001 pts)
+
+
+Lambda_18/Production_MD/md18.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_18/Production_MD/md18.xvg: 0.0 - 5000.0; lambda = (0, 0, 0.9, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (25001 pts)
+        dH/dl (coul-lambda) (25001 pts)
+        dH/dl (vdw-lambda) (25001 pts)
+        dH/dl (bonded-lambda) (25001 pts)
+        dH/dl (restraint-lambda) (25001 pts)
+        delta H to (0, 0, 0.85, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.9, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.95, 0, 0) (25001 pts)
+
+
+Lambda_19/Production_MD/md19.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_19/Production_MD/md19.xvg: 0.0 - 5000.0; lambda = (0, 0, 0.95, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (25001 pts)
+        dH/dl (coul-lambda) (25001 pts)
+        dH/dl (vdw-lambda) (25001 pts)
+        dH/dl (bonded-lambda) (25001 pts)
+        dH/dl (restraint-lambda) (25001 pts)
+        delta H to (0, 0, 0.9, 0, 0) (25001 pts)
+        delta H to (0, 0, 0.95, 0, 0) (25001 pts)
+        delta H to (0, 0, 1, 0, 0) (25001 pts)
+
+
+Lambda_20/Production_MD/md20.xvg: Ignoring set 'pV (kJ/mol)'.
+Lambda_20/Production_MD/md20.xvg: 0.0 - 471.6; lambda = (0, 0, 1, 0, 0)
+    dH/dl & foreign lambdas:
+        dH/dl (mass-lambda) (2359 pts)
+        dH/dl (coul-lambda) (2359 pts)
+        dH/dl (vdw-lambda) (2359 pts)
+        dH/dl (bonded-lambda) (2359 pts)
+        dH/dl (restraint-lambda) (2359 pts)
+        delta H to (0, 0, 0.95, 0, 0) (2359 pts)
+        delta H to (0, 0, 1, 0, 0) (2359 pts)
+
+
+
+Writing histogram to histogram.xvg
+
+Temperature: 298 K
+
+Detailed results in kT (see help for explanation):
+
+ lam_A  lam_B      DG   +/-     s_A   +/-     s_B   +/-   stdev   +/- 
+     0      1    4.19  0.00    0.08  0.00    0.07  0.01    0.44  0.00
+     1      2   -3.35  0.00    0.05  0.01    0.05  0.00    0.34  0.00
+     2      3    0.42  0.00    0.00  0.00    0.00  0.00    0.04  0.00
+     3      4   15.26  0.01    0.96  0.01    1.36  0.02    1.54  0.01
+     4      5    4.02  0.00    0.09  0.00    0.10  0.00    0.42  0.00
+     5      6    3.96  0.00    0.09  0.00    0.10  0.00    0.43  0.00
+     6      7    3.91  0.00    0.09  0.00    0.10  0.00    0.44  0.00
+     7      8    3.85  0.00    0.10  0.00    0.12  0.00    0.47  0.00
+     8      9    3.78  0.00    0.10  0.00    0.12  0.00    0.47  0.00
+     9     10    3.71  0.00    0.11  0.00    0.13  0.00    0.49  0.00
+    10     11    3.63  0.01    0.12  0.00    0.14  0.00    0.51  0.00
+    11     12    3.54  0.00    0.14  0.00    0.16  0.00    0.55  0.00
+    12     13    3.42  0.00    0.16  0.00    0.20  0.00    0.59  0.00
+    13     14    3.26  0.00    0.20  0.00    0.26  0.00    0.66  0.00
+    14     15    3.00  0.01    0.29  0.00    0.39  0.01    0.79  0.00
+    15     16    2.57  0.01    0.43  0.01    0.62  0.01    1.01  0.01
+    16     17    1.59  0.03    0.91  0.03    1.43  0.04    1.53  0.02
+    17     18   -0.27  0.03    1.48  0.05    1.66  0.06    1.98  0.03
+    18     19   -1.09  0.02    0.84  0.03    0.77  0.02    1.30  0.01
+    19     20   -0.48  0.01    0.38  0.00    0.32  0.03    0.98  0.00
+
+
+Final results in kJ/mol:
+
+point      0 -      1,   DG 10.38 +/-  0.01
+point      1 -      2,   DG -8.30 +/-  0.01
+point      2 -      3,   DG  1.04 +/-  0.00
+point      3 -      4,   DG 37.82 +/-  0.03
+point      4 -      5,   DG  9.95 +/-  0.00
+point      5 -      6,   DG  9.82 +/-  0.01
+point      6 -      7,   DG  9.69 +/-  0.01
+point      7 -      8,   DG  9.54 +/-  0.01
+point      8 -      9,   DG  9.37 +/-  0.01
+point      9 -     10,   DG  9.20 +/-  0.01
+point     10 -     11,   DG  9.00 +/-  0.01
+point     11 -     12,   DG  8.77 +/-  0.01
+point     12 -     13,   DG  8.47 +/-  0.01
+point     13 -     14,   DG  8.07 +/-  0.01
+point     14 -     15,   DG  7.44 +/-  0.02
+point     15 -     16,   DG  6.36 +/-  0.02
+point     16 -     17,   DG  3.93 +/-  0.08
+point     17 -     18,   DG -0.68 +/-  0.09
+point     18 -     19,   DG -2.71 +/-  0.06
+point     19 -     20,   DG -1.19 +/-  0.03
+
+total      0 -     20,   DG 145.96 +/-  0.19
+

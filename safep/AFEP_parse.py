@@ -144,7 +144,7 @@ KILO = 1000
 COLORS = ["blue", "red", "green", "purple", "orange", "violet", "cyan"]
 
 
-def initialize_general_figure(RT_kcal_per_mol, key, feprun):
+def initialize_general_figure(RT_kcal_per_mol, key, feprun, xlim=None):
     """Create a new general figure
 
     Args:
@@ -164,6 +164,7 @@ def initialize_general_figure(RT_kcal_per_mol, key, feprun):
         hysttype="lines",
         label=key,
         color=feprun.color,
+        xlim=xlim if xlim is not None else [-1, 1],
     )
 
     return fig, axes
@@ -218,7 +219,7 @@ class AFEPArguments:
             self.replicas = natsorted([rep.stem for rep in self.dataroot.glob(self.replica_pattern)])
 
 
-def add_to_general_figure(fig, axes, args, key, feprun):
+def add_to_general_figure(fig, axes, args, key, feprun, xlim=None):
     """Add another replica to an existing figure.
 
     Args:
@@ -242,6 +243,7 @@ def add_to_general_figure(fig, axes, args, key, feprun):
         hysttype="lines",
         label=key,
         color=feprun.color,
+        xlim=xlim if xlim is not None else [-1, 1],
     )
 
     return fig, axes
@@ -374,7 +376,7 @@ def make_figures(args, fepruns, dGs, mean, sterr) -> None:
     fig.savefig(args.dataroot.joinpath("FEP_perLambda_convergence.pdf"))
 
 
-def do_general_figures_plot(args, fepruns, mean, sterr):
+def do_general_figures_plot(args, fepruns, mean, sterr, xlim=None):
     """plot general SAFEP figures
 
     Args:
@@ -389,9 +391,11 @@ def do_general_figures_plot(args, fepruns, mean, sterr):
     fig = None
     for key, feprun in fepruns.items():
         if fig is None:
-            fig, axes = initialize_general_figure(args.RT_kcal_per_mol, key, feprun)
+            fig, axes = initialize_general_figure(
+                args.RT_kcal_per_mol, key, feprun, xlim
+            )
         else:
-            fig, axes = add_to_general_figure(fig, axes, args, key, feprun)
+            fig, axes = add_to_general_figure(fig, axes, args, key, feprun, xlim)
 
         # hack to get aggregate data:
     axes = add_summary_stats(mean, sterr, axes)
